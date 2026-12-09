@@ -1000,7 +1000,7 @@
         "CL": {
           "status": "limited",
           "gapReason": "assist-only",
-          "note": "Jumbo (Cencosud) has a WhatsApp AI that builds a grocery cart. Jumbo's own page (checked Nov 2026) says the order is confirmed and paid on jumbo.cl or in its app. Press reports say it covers Santiago and the Valparaiso Region; Jumbo's page names no area. Searched Falabella, Ripley, Lider and Mercado Libre Chile (Nov 2026): no buying agent found. Alexa+ is not in Chile. Confidence stays low: no primary source covers the local players.",
+          "note": "Jumbo (Cencosud) has a WhatsApp AI that builds a grocery cart. Jumbo's own page (checked Nov 2026) says the order is confirmed and paid on jumbo.cl or in its app. Press reports say it covers Santiago and the Valparaiso Region; Jumbo's page names no area. Searched Falabella, Ripley, Lider and Mercado Libre Chile (Nov 2026): no buying agent found. Alexa+ is not in Chile.",
           "evidence": [
             {
               "title": "Compras JUMBO por WhatsApp",
@@ -1016,8 +1016,7 @@
               "date": "2026-07-16",
               "type": "news"
             }
-          ],
-          "confidence": "low"
+          ]
         },
         "CO": {
           "status": "announced",
@@ -1295,8 +1294,8 @@
           "gapReason": "assist-only"
         },
         "ID": {
-          "status": "none",
-          "note": "No marketplace agent that buys for you has launched in Indonesia. In February 2026, press reports said Google and Sea, which owns Shopee, would explore an agentic shopping prototype on Shopee, with no launch date or country named. We found nothing similar at Tokopedia or Lazada, and Alexa+ is not in Indonesia.",
+          "status": "limited",
+          "note": "Grab's Shopping Agent for GrabMart groceries is available in Indonesia. It turns a shopping list into suggested items and loads your cart, but you review the items and place the order yourself. No Indonesian marketplace agent that places and pays for orders was found. Google and Sea (Shopee) announced an agentic shopping prototype in February 2026 (press), with no launch date. Alexa+ is not offered in Indonesia.",
           "evidence": [
             {
               "title": "Google + Sea Bring Agentic AI to Shopee and Garena: What It Means for E-commerce and Gaming",
@@ -1311,14 +1310,20 @@
               "url": "https://aboutamazon.com/news/devices/alexa-plus-international-launch",
               "date": "2026-10-28",
               "type": "company"
+            },
+            {
+              "title": "Grab Shopping Agent for GrabMart groceries",
+              "publisher": "Grab",
+              "url": "https://www.grab.com/inside-grab/stories/grabx-ai-shopping-agent-grocery-list/",
+              "date": "2026-04-08",
+              "type": "company"
             }
           ],
-          "gapReason": "not-launched",
-          "confidence": "low"
+          "gapReason": "assist-only"
         },
         "IT": {
-          "status": "none",
-          "note": "We found no marketplace agent that buys for Italian shoppers today. Alexa+ has been in early access in Italy since 15 April 2026, but an April 2026 guide describes restaurant bookings and smart-home routines, not Amazon purchases. Amazon's Alexa for Shopping page (updated 13 November 2026) lists Italy, but it does not say whether Auto Buy or Buy for Me work there.",
+          "status": "limited",
+          "note": "Amazon's Alexa for Shopping is available in full in Italy (Amazon page, updated 13 Nov 2026). It finds products, compares them and builds carts; the feature text (written for the US) says it adds items to your cart for you to review and check out. The page does not describe an Italian checkout, so the assist-only reading is inferred. Alexa+ has been in early access in Italy since April 2026, but a guide found no Amazon purchases through it.",
           "evidence": [
             {
               "title": "Alexa+ Italy: Amazon AI Assistant Guide & Features",
@@ -1335,12 +1340,12 @@
               "type": "company"
             }
           ],
-          "gapReason": "not-launched",
+          "gapReason": "assist-only",
           "confidence": "low"
         },
         "NL": {
           "status": "limited",
-          "note": "bol, the Dutch online shop, has a Gift Assistant in its app where customers can order suggested gifts. Its shopping assistant, Shophulp, helps customers find and compare products. bol's partner notice (15 July 2026) describes it that way and does not mention ordering. Press says it reached all customers in mid-September 2026. Amazon's Alexa+ is not in the Netherlands, and Amazon's Alexa for Shopping page (updated 13 November 2026) does not list it either.",
+          "note": "bol, the Dutch online shop, has a Gift Assistant in its app where customers can order suggested gifts (press, Dec 2025). bol's Shop assistant, which helps customers find and compare products, started a test with a very small group of customers on 15 July 2026 (bol partner notice). The partner notice does not mention ordering. Press says the assistant reached all customers in mid-September 2026. Amazon's Alexa+ is not in the Netherlands, and Alexa for Shopping does not list it.",
           "evidence": [
             {
               "title": "Bol launches AI-powered gift suggestion tool in app",
@@ -1367,8 +1372,8 @@
           "gapReason": "assist-only"
         },
         "AE": {
-          "status": "none",
-          "note": "We found no marketplace agent that buys for you in the UAE. Amazon's Alexa for Shopping page (updated 13 November 2026) says it is in beta in the United Arab Emirates. The page does not say whether the beta includes buying, so this stays none. noon and Amazon.ae were not checked further.",
+          "status": "limited",
+          "note": "Amazon's Alexa for Shopping is in beta in the United Arab Emirates (Amazon page, updated 13 Nov 2026). The page does not say whether the beta includes purchases, so buying is unconfirmed. noon and Amazon.ae were not checked further.",
           "evidence": [
             {
               "title": "Alexa for Shopping",
@@ -1378,7 +1383,8 @@
               "type": "company"
             }
           ],
-          "confidence": "low"
+          "confidence": "low",
+          "gapReason": "pilot-only"
         },
         "SA": {
           "status": "none",
@@ -1531,7 +1537,7 @@
         "GB": {
           "status": "limited",
           "gapReason": "not-launched",
-          "note": "UK merchants can sign up for Stripe Agentic Commerce Suite and Shopify Agentic Storefronts, but the agents that buy through them serve mainly shoppers in the US, Canada and Australia, and Google UCP checkout for UK shoppers is only announced.",
+          "note": "UK merchants can sign up for Stripe Agentic Commerce Suite and Shopify Agentic Storefronts, but the agents that buy through them serve mainly shoppers in the US, Canada and Australia. Shopify's Meta channel displays agentic checkout to UK customers. Google says UCP checkout for UK shoppers is only announced, 'later to the U.K.'.",
           "evidence": [
             {
               "title": "Sell through agents with Agentic Commerce Suite",
@@ -1552,6 +1558,13 @@
               "publisher": "Google",
               "url": "https://blog.google/products-and-platforms/products/shopping/shopping-updates-google-marketing-live/",
               "date": "2026-05-20",
+              "type": "company"
+            },
+            {
+              "title": "Selling on Meta",
+              "publisher": "Shopify Help Center",
+              "url": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/meta",
+              "date": "2026-11",
               "type": "company"
             }
           ]
@@ -1608,7 +1621,7 @@
         "MX": {
           "status": "limited",
           "gapReason": "not-launched",
-          "note": "Shopify stores in Mexico, like stores anywhere, can sell through Agentic Storefronts, but its agents reach only shoppers in the US (ChatGPT) or the US, Canada and Australia (Google); Stripe Agentic Commerce Suite does not list Mexico.",
+          "note": "Shopify stores in Mexico can sell through Agentic Storefronts. Shopify's Meta channel displays Meta's agentic checkout to customers in Mexico. Google's agentic channel serves US, Canada and Australia shoppers, and ChatGPT's serves US shoppers. Stripe's Agentic Commerce Suite does not list Mexico.",
           "evidence": [
             {
               "title": "Selling on Google AI Mode and Gemini",
@@ -1629,6 +1642,13 @@
               "publisher": "Shopify Help Center",
               "url": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/chatgpt",
               "date": "2026-10",
+              "type": "company"
+            },
+            {
+              "title": "Selling on Meta",
+              "publisher": "Shopify Help Center",
+              "url": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/meta",
+              "date": "2026-11",
               "type": "company"
             }
           ]
@@ -1787,9 +1807,9 @@
           ]
         },
         "JP": {
-          "status": "none",
+          "status": "limited",
           "gapReason": "not-launched",
-          "note": "Japan is not on Stripe's country list for its Agentic Commerce Suite, and Google's UCP checkout names only the US, Canada and Australia. Shopify's direct checkout in Google AI Mode and Gemini needs a store that sells to those countries, and Japanese Shopify stores are sent to the store to buy. We found no Japanese protocol or platform that lets local merchants take agent orders. Rakuten and LINE Yahoo run AI agents for their own shoppers, and a vendor audit says some of their agents can finish a purchase, but we found no primary source for that. Searched Stripe, Shopify, Google, Rakuten and LINE Yahoo sources (Nov 2026); no primary source shows Japanese merchants taking agent orders.",
+          "note": "Japan is not on Stripe's Agentic Commerce Suite country list (US, Canada and select European countries). Google's UCP checkout names only the US, Canada and Australia. Shopify's Meta channel displays Meta's agentic checkout to customers in Japan, for eligible stores, so Japanese Shopify merchants can take agent orders on Meta surfaces. Shopify does not say how many Japanese shoppers see it. No Japanese protocol or platform was found; Rakuten and LINE Yahoo were not checked against primary sources.",
           "evidence": [
             {
               "title": "Sell through agents with Agentic Commerce Suite (supported countries)",
@@ -1817,6 +1837,13 @@
               "publisher": "Google Merchant Center Help",
               "url": "https://support.google.com/merchants/answer/16837055?hl=en",
               "date": "2026-10",
+              "type": "company"
+            },
+            {
+              "title": "Selling on Meta",
+              "publisher": "Shopify Help Center",
+              "url": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/meta",
+              "date": "2026-11",
               "type": "company"
             }
           ],
@@ -1914,8 +1941,8 @@
           "confidence": "low"
         },
         "SG": {
-          "status": "none",
-          "note": "Shopify's Singapore page says Agentic Storefronts is enabled for eligible stores and names ChatGPT, Gemini and Copilot as channels. It does not say that Singapore shoppers can buy through them. Google says agentic checkout with Google Pay works only in the US and Australia, so we found no confirmed way for a Singapore merchant to sell to agents that Singapore shoppers can use.",
+          "status": "limited",
+          "note": "Shopify's Meta channel displays Meta's agentic checkout to customers in Singapore, for eligible stores (Shopify Meta page). Shopify's Singapore page says Agentic Storefronts is enabled for eligible stores; that page returned only a heading when opened, so it is not relied on. Google says agentic checkout with Google Pay works only in the US and Australia. No Singapore-specific protocol or platform found.",
           "evidence": [
             {
               "title": "Agentic Storefronts",
@@ -1928,6 +1955,13 @@
               "title": "Use agentic checkout with Google Pay",
               "publisher": "Google Pay Help",
               "url": "https://support.google.com/googlepay/answer/16421147?hl=en",
+              "date": "2026-11",
+              "type": "company"
+            },
+            {
+              "title": "Selling on Meta",
+              "publisher": "Shopify Help Center",
+              "url": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/meta",
               "date": "2026-11",
               "type": "company"
             }
@@ -1958,7 +1992,7 @@
         },
         "IT": {
           "status": "limited",
-          "note": "Italian merchants can take part in agent-shopping pilots, but agent sales are not open to Italian shoppers yet. In March 2026 Nexi, the Italian payments group, said it is working with pilot merchants in the Nordics and Italy and is deploying infrastructure for agent payments. It said UCP support is planned, with no Italy date. Stripe's country list (checked Nov 2026) includes Italy for merchant sign-up. Stripe does not say which shoppers its agents reach in Italy, so this stays low.",
+          "note": "Italian merchants can take part in agent-shopping pilots, but agent sales are not open to Italian shoppers yet. Nexi, the Italian payments group, said in March 2026 that it is engaged with pilot merchants in the Nordics and Italy and is deploying infrastructure for agent payments. It said UCP support is planned, with no Italy date. Stripe's Agentic Commerce Suite page says it is available in the US, Canada and select European countries; it does not name Italy.",
           "evidence": [
             {
               "title": "Nexi launches new agentic commerce capabilities",
@@ -1982,12 +2016,11 @@
               "type": "company"
             }
           ],
-          "gapReason": "pilot-only",
-          "confidence": "low"
+          "gapReason": "pilot-only"
         },
         "NL": {
           "status": "none",
-          "note": "Stripe's country list (checked Nov 2026) includes the Netherlands, but the agent channels Shopify lists serve US shoppers, with Meta's checkout also covering Canada and Mexico. Google says its UCP checkout will reach Canada and Australia first and the UK later, with no date for the Netherlands. I found no agent that sells to Dutch shoppers through a merchant protocol today.",
+          "note": "No way found for a Dutch merchant to sell to AI agents that Dutch shoppers can use. Stripe's Agentic Commerce Suite page says it is available in the US, Canada and select European countries and does not name the Netherlands; Stripe's general account country list is not the ACS list. Shopify's Meta channel does not list the Netherlands; its Google and ChatGPT channels serve US, Canada and Australia shoppers. Google says UCP checkout will reach Canada and Australia first and the UK later, with no Netherlands date.",
           "evidence": [
             {
               "title": "Which Shopify AI channels work outside the US? The 2026 table",
@@ -2009,6 +2042,13 @@
               "url": "https://stripe.com/global",
               "date": "2026-11",
               "type": "company"
+            },
+            {
+              "title": "Sell through agents with Agentic Commerce Suite",
+              "publisher": "Stripe Docs",
+              "url": "https://docs.stripe.com/agentic-commerce/sellers/use-cases/retail/checkout",
+              "date": "2026-11",
+              "type": "company"
             }
           ],
           "gapReason": "not-launched",
@@ -2016,7 +2056,7 @@
         },
         "AE": {
           "status": "none",
-          "note": "Stripe's country list for its Agentic Commerce Suite (checked Nov 2026) does not include the UAE. I found no UAE launch of Shopify Agentic Storefronts. Shopify's overview names no countries, and its Google page lists only US, Canadian and Australian buyers.",
+          "note": "No UAE route found. Stripe's Agentic Commerce Suite page says it is available in the US, Canada and select European countries and does not name the UAE. Shopify's Meta channel does not list the UAE, and its Google channel serves US, Canada and Australia shoppers only. Alexa for Shopping is in beta in the UAE (buyer side), not a merchant route.",
           "evidence": [
             {
               "title": "Stripe global availability (supported countries)",
@@ -2029,6 +2069,13 @@
               "title": "Agentic storefronts",
               "publisher": "Shopify Help Center",
               "url": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts",
+              "date": "2026-11",
+              "type": "company"
+            },
+            {
+              "title": "Sell through agents with Agentic Commerce Suite",
+              "publisher": "Stripe Docs",
+              "url": "https://docs.stripe.com/agentic-commerce/sellers/use-cases/retail/checkout",
               "date": "2026-11",
               "type": "company"
             }
