@@ -74,14 +74,18 @@ Unique publishers, not stale. In brackets: how many of them are in the official 
 | MX | 1 (1) | 1 (0) | 13 (8) |
 | IN | 0 (0) | 0 (0) | 25 (16) |
 
-How the act servers log in:
+How the act servers log in, per publisher. The `login` field in `labeled.json` holds the same value per server: `user-password`, `digital-certificate` or `provider`.
 
-| Country | User's own portal password | Digital certificate | Provider API key or OAuth |
+| Country | The user's own portal password (`user-password`) | The company's own digital certificate (`digital-certificate`) | A private invoicing provider's API key or OAuth (`provider`) |
 | --- | --- | --- | --- |
 | CL | 4: albertomarturelo/sii, pabloreyespo/sii-mcp, crilam/mcp-sii, TopKreativa/sii-boletas-mcp | 0 | 4: Facturador Pulsando, SharkPOS, Wasabil, IA ERP |
-| BR | 1: emissaoja (Emissor Nacional password) | 10 | 5: Brasil NFe, usefulapi (m190), CodeSpar, Arquivix, Stackin |
+| BR | 1: emissaoja (stores the Emissor Nacional password) | 10: admnwk, DeHor-Labs, cmendezs, Corvo, cleitonleonel, saviski, caffdigitalplatform, mauricio-tonny, andrebassi, linikers | 5: Brasil NFe, usefulapi (m190), CodeSpar (NFe.io and Focus NFe), Arquivix, Stackin |
 | MX | 0 | 0 | 1: Timbrix (a PAC) |
 | IN | 0 | 0 | 0 |
+
+No act server in the four countries uses an API credential that the agency issues for API use. The certificate is the company's ICP-Brasil A1, the same one its own invoicing software uses; two of the ten (Corvo and andrebassi/nfse-digital) are hosted services that keep the certificate on their side. A provider issues the documents through its own connection to the tax authority and gives the agent a key to its API. We did not check how each provider holds the company's credentials. So the countries are not alike: half of Chile's act publishers take the user's SII password, while 10 of Brazil's 16 sign with the company's own certificate.
+
+The helper spec (`SPEC.md`) had one value, `agency-api-token`, for both an agency-issued key and a provider's key. Every act record that had it is a provider, so `corrections.json` sets those 12 records to `provider`. Read and public-data records keep the helper values.
 
 What this shows, in one line per country:
 
