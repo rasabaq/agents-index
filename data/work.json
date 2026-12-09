@@ -888,7 +888,7 @@
       "hq": "US",
       "url": "https://www.indeed.com/help/job-seekers/articles/43197872743565-about-the-indeed-app-on-chatgpt",
       "homepage": "https://www.indeed.com/",
-      "icon": "https://www.indeed.com/apple-touch-icon-precomposed.png",
+      "icon": "https://www.indeed.com/favicon.ico",
       "role": "Its ChatGPT app and Career Scout agent find jobs and pre-fill applications, but you send them on Indeed.",
       "markets": [
         "US",
@@ -918,7 +918,7 @@
       "hq": "IN",
       "url": "https://kredily.com/best-ai-payroll-software-india/",
       "homepage": "https://kredily.com/",
-      "icon": "https://kredily.com/wp-content/themes/kredily-liquidglass/assets/img/brand/favicon/favicon-192.png?ver=1785309503",
+      "icon": "https://c2650ec6.delivery.rocketcdn.me/wp-content/themes/kredily-liquidglass/assets/img/brand/favicon/favicon-192.png?ver=1785309503",
       "role": "Kai works out the month's payroll and bank file, and the owner approves payout and filing.",
       "markets": [
         "IN"
@@ -976,12 +976,12 @@
       ],
       "origin": "ES",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 7,
+        "asOf": "2026-12-09",
+        "stars": 8,
         "contributors": 10,
-        "pushedAt": "2026-11-04",
+        "pushedAt": "2026-12-08",
         "archived": false,
-        "downloadsMonth": 44443,
+        "downloadsMonth": 6947,
         "dockerPulls": null
       }
     },
@@ -1000,12 +1000,12 @@
       ],
       "origin": "JP",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 515,
-        "contributors": 41,
-        "pushedAt": "2026-11-03",
+        "asOf": "2026-12-09",
+        "stars": 533,
+        "contributors": 49,
+        "pushedAt": "2026-12-08",
         "archived": false,
-        "downloadsMonth": 44649,
+        "downloadsMonth": 99878,
         "dockerPulls": null
       }
     }
