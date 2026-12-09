@@ -77,7 +77,7 @@
         },
         "DE": {
           "status": "limited",
-          "note": "Mastercard Agent Pay completed Germany's first agent purchase with Deutsche Bank, DZ Bank and N26 cards, but only in a closed-loop pilot.",
+          "note": "Mastercard Agent Pay completed Germany's first live, authenticated agent transaction on 13 May 2026, with Deutsche Bank, DZ Bank and N26 named as partners. The release does not say the service is open to all cardholders, so the status stays limited.",
           "evidence": [
             {
               "title": "Deutschlands erste agentische Transaktion: Mastercard bringt Agentic Commerce gemeinsam mit Deutsche Bank, DZ Bank und N26 in die Praxis",
@@ -87,7 +87,8 @@
               "type": "company"
             }
           ],
-          "gapReason": "pilot-only"
+          "gapReason": "pilot-only",
+          "confidence": "low"
         },
         "BR": {
           "status": "limited",
@@ -295,7 +296,7 @@
         "AU": {
           "status": "limited",
           "gapReason": "pilot-only",
-          "note": "Mastercard Agent Pay ran Australia's first authenticated agent purchases in January 2026 with a CommBank debit card (Event Cinemas) and a Westpac card, and Visa added Australian partners to its Agentic Ready program in April 2026. We found no general rollout to all cardholders.",
+          "note": "Mastercard Agent Pay completed Australia's first authenticated agent transactions, with Westpac among the banks in the release. Visa welcomed Australian partners into its Agentic Ready program on 30 April 2026. Neither release reports a general rollout to all cardholders.",
           "evidence": [
             {
               "title": "Mastercard accelerates AI-powered commerce with Australia's first authenticated agentic transactions using Agent Pay",
@@ -329,7 +330,7 @@
         },
         "KR": {
           "status": "limited",
-          "note": "Mastercard says it completed Korea's first live agent payments in March 2026, reported as a ride booking, so the rollout is still small. Visa launched its Agentic Ready program in April 2026 with six Korean partners, including KB Kookmin Card and Samsung Card, but no live Visa agent purchase in Korea was found. A November 2026 search of Korean and Visa press found no new Korean launch.",
+          "note": "Mastercard says it completed South Korea's first live, authenticated agent transaction, a ride booking through the mobility provider hoppa, so the rollout is still small. Visa launched its Agentic Ready program in Asia-Pacific in April 2026 with six Korean partners (KB Kookmin Card, Samsung Card, Shinhan Card, KakaoBank, Hana Card and Hyundai Card), where card issuers test agent-led transactions in a controlled environment. Neither release reports a general rollout to Korean cardholders.",
           "evidence": [
             {
               "title": "Mastercard completes Korea's first live agentic transactions, unlocking trusted AI-powered commerce",
@@ -346,8 +347,7 @@
               "type": "news"
             }
           ],
-          "gapReason": "pilot-only",
-          "confidence": "low"
+          "gapReason": "pilot-only"
         },
         "SG": {
           "status": "limited",
@@ -501,7 +501,7 @@
         },
         "ZA": {
           "status": "announced",
-          "note": "Visa has started its Agentic Ready programme in South Africa and enrolled local banks, but its country head says no agent-initiated card payments have gone live yet. No banks or merchants are named, and we found no Mastercard Agent Pay or American Express agent launch here.",
+          "note": "Visa has started its Agentic Ready programme in South Africa and is enrolling local banks for agent payments, per TechCentral (10 June 2026). The article does not name the banks or merchants, and it does not say any agent-initiated card payment is live. We found no Mastercard Agent Pay or American Express agent launch in South Africa in the sources checked.",
           "evidence": [
             {
               "title": "Visa lays groundwork for AI payments in South Africa",
@@ -862,7 +862,7 @@
         "NG": {
           "status": "limited",
           "gapReason": "pilot-only",
-          "note": "Through Paystack Index (early access, Nigeria only), Claude, ChatGPT or OpenClaw can send money with Zap, Paystack's app that pays any Nigerian commercial bank account within seconds. Paystack says money moves on its existing infrastructure and does not name NIBSS Instant Payments (NIP), so NIP use is inferred. A November 2026 check of the Paystack Index home page found Nigeria marked live and an early-access sign-up. It does not name NIP or bank accounts.",
+          "note": "Paystack Index is in early access in Nigeria. Claude, ChatGPT or OpenClaw can send money for a user through it, along with airtime, data, bills and food orders. Paystack says it is launching gradually. It does not say which Nigerian payment network carries these transfers, so NIP use is not confirmed.",
           "evidence": [
             {
               "title": "What is Paystack Index?",
@@ -885,8 +885,7 @@
               "date": "2025-03",
               "type": "company"
             }
-          ],
-          "confidence": "low"
+          ]
         },
         "KR": {
           "status": "none",
@@ -1158,8 +1157,8 @@
           "confidence": "low"
         },
         "CL": {
-          "status": "live",
-          "note": "Mercado Pago's Mago agent arrived in Chile in September 2026 and pays bills and prepares transfers that the user confirms. Searched Mercado Pago Chile pages and Mercado Libre news (Nov 2026); the Chile pages returned 403 and no primary source was found. A Mercado Pago press release of 10 September 2026, repeated by Chilean press, says Mago runs an action only after the user confirms it.",
+          "status": "limited",
+          "note": "Mago, Mercado Pago's personal assistant, arrived in Chile in September 2026. It prepares payments and transfers, and the user reviews and confirms each one before it runs, so it is assist-only. Mercado Pago's own Chile pages returned 403, so this rests on press coverage.",
           "evidence": [
             {
               "title": "Mago llega a Chile: el asistente personal de Mercado Pago que simplifica el día a día de personas y negocios",
@@ -1176,7 +1175,8 @@
               "type": "news"
             }
           ],
-          "confidence": "low"
+          "confidence": "low",
+          "gapReason": "assist-only"
         },
         "CO": {
           "status": "live",
@@ -1445,7 +1445,7 @@
         },
         "AE": {
           "status": "limited",
-          "note": "Botim, a UAE fintech wallet, says its AI assistant is live and can make money transfers through conversation. I found no wallet agent that pays merchants for you and no UAE launch of Stripe agent payment tokens. The article does not say whether every Botim user has the assistant. A November 2026 check of the Zawya release found the 'now live' wording, but the release has no date.",
+          "note": "Botim, a UAE fintech app, added Microsoft Azure's Voice Live API to its AI assistant and calls this early adoption. The release does not say what the assistant can do with money or who can use it, and it does not confirm payments to merchants. No UAE launch of Stripe agent payment tokens was found.",
           "evidence": [
             {
               "title": "Botim enhances AI capabilities with Microsoft Azure's Voice Live API integration",
@@ -1455,7 +1455,7 @@
               "type": "company"
             }
           ],
-          "gapReason": "not-launched",
+          "gapReason": "pilot-only",
           "confidence": "low"
         },
         "SA": {
