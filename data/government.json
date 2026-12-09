@@ -375,7 +375,7 @@
         },
         "JP": {
           "status": "live",
-          "note": "Private companies can check identity with the My Number card's public certificates (JPKI) once a minister certifies them or through a certified platform provider, and banks and brokers use it to open accounts. The certificates also work from a smartphone. We found no agent that uses JPKI for a person, but the rail is open to private apps.",
+          "note": "Private companies can check identity with the My Number card's public certificates (JPKI). A company needs ministerial certification, or it can use a certified platform provider. The Digital Agency page (last updated 1 August 2023) says 16 companies are certified. 2023 reports said banks and brokers would use it to open accounts; we did not confirm the current list. The smartphone certificate launched on Android in May 2023, with iPhone support undecided at the time. The evidence is from 2023, so this is not a 2026 check. We found no agent that uses JPKI for a person, but the rail is open to private apps.",
           "evidence": [
             {
               "title": "民間事業者に対して公的個人認証サービスの利用に関する主務大臣認定を行いました",
@@ -518,7 +518,7 @@
         },
         "NL": {
           "status": "limited",
-          "note": "The NL Wallet is not live: the government says it is still under development and needs national implementing law first, with consultation expected at the end of 2026. Private apps can already check identity through iDIN, a bank-based service that itsme has taken over. iDIN says hundreds of organisations use it, but the person identifies through their own bank, and we found no AI agent that uses it. We kept the status limited because iDIN is not a national ID.",
+          "note": "The NL Wallet is not live. The government says it is still under development and needs national implementing law first, with consultation expected at the end of 2026. Private apps can already check identity through itsme, which is replacing iDIN, a bank-based service. itsme says hundreds of organisations already accept it. The person identifies through their own app or bank, and we found no AI agent that uses it. Limited, not live, because neither itsme nor iDIN is a national ID.",
           "evidence": [
             {
               "title": "Digital identity wallet (NL Wallet)",
@@ -540,7 +540,7 @@
         },
         "AE": {
           "status": "live",
-          "note": "UAE PASS is the UAE's national digital identity app, and banks and other private firms can offer sign-in with it, for example ADIB's mobile app. An agent can send a user to UAE PASS to prove who they are, but the user must confirm the sign-in in the app.",
+          "note": "UAE PASS is the UAE's national digital identity app. The UAE government says it is needed for government services, and semi-government and private firms use it for sign-in, including banking, money exchange and telecom services (page updated 30 December 2024). We did not confirm any AI agent using it for a person.",
           "evidence": [
             {
               "title": "The UAE Pass app",
@@ -595,7 +595,7 @@
         },
         "KE": {
           "status": "announced",
-          "note": "Kenyans already get a physical Maisha Card, but we found no way for a private app or an AI agent to check it today. On 28 June 2026 the Interior Cabinet Secretary said a digital Maisha Card on your phone would launch soon, with no timeline. The cell is announced, not live.",
+          "note": "Kenyans already get a physical Maisha Card, but we found no way for a private app or an AI agent to check it today. On 27 June 2026 the Interior Cabinet Secretary said a digital Maisha Card on your phone would launch soon, with no timeline (reported 28 June). The cell is announced, not live.",
           "evidence": [
             {
               "title": "Kenyans to Soon Access Their National IDs Electronically, Murkomen Confirms",
@@ -638,7 +638,7 @@
       "countries": {
         "US": {
           "status": "live",
-          "note": "The IRS voice bot lets taxpayers who prove who they are set up and change payment plans, and the IRS page says it answers inquiries about making payments (deployed in June 2022; the Treasury inspector general's June 2026 report describes it but tested only chat); IRS web chatbots use set answers, not generative AI, and most state chatbots only answer questions. The IRS page we checked in November 2026 is marked historical, and we could not open the 2026 TIGTA report.",
+          "note": "The IRS authenticated voice bot, deployed in June 2022, lets taxpayers who prove who they are set up, change and manage payment plans, and the IRS page says it answers questions about making payments. That IRS page is marked historical. A June 2026 IRS privacy assessment says its taxpayer chatbots use AI and natural language processing and can carry out certain procedures on a customer's behalf. The Treasury inspector general's June 2026 report reviews the IRS chat applications and describes the voice bots, but tested chat. We could not confirm the voice bot's status on a current page, so confidence stays low.",
           "evidence": [
             {
               "title": "Using voice and chat bots to improve the collection taxpayer experience",
@@ -715,7 +715,7 @@
         },
         "BR": {
           "status": "limited",
-          "note": "Chat GOV.BR, the government's AI chatbot, answers Enem and Sisu questions from links in GOV.BR inbox and WhatsApp messages, and other government chatbots answer questions on vaccines and Farmácia Popular. None of them completes a transaction.",
+          "note": "Chat GOV.BR, the government's AI chatbot launched in January 2026, answers Enem and Sisu questions. It is reached from a button in WhatsApp messages the government sends. A separate chatbot answers questions on vaccines and Farmácia Popular. None completes a transaction. The Ministry of Management says transactions through chatbots are the next step (February 2026).",
           "evidence": [
             {
               "title": "Governo do Brasil orienta estudantes sobre resultado do Enem pela Caixa Postal GOV.BR",
@@ -778,7 +778,7 @@
         },
         "CO": {
           "status": "limited",
-          "note": "Robi, the assistant on the GOV.CO portal, guides people on trámites around the clock, and MinTIC announced AI chatbots for requests and complaints in July 2026; neither completes tasks.",
+          "note": "Robi, the assistant on the GOV.CO portal, gives guidance on any trámite 24 hours a day (MinTIC, September 2025). MinTIC's July 2026 release describes an AI system for complaints and requests (PQRSD) and chatbots for frequent questions, available 24/7. It does not say these complete tasks. Neither tool completes a task.",
           "evidence": [
             {
               "title": "Ministerio TIC lanza Robi y GOV.CO 2.0",
@@ -799,7 +799,7 @@
         },
         "IN": {
           "status": "live",
-          "note": "UIDAI's Udai chatbot (Hindi and English) checks Aadhaar update status and files grievances, and Kisan e-Mitra (built on Bhashini, 11 languages) answers PM-KISAN questions and handles grievances.",
+          "note": "UIDAI's contact page (updated 3 November 2026) lists a chatbot among its Aadhaar help channels, alongside phone, email, walk-in and social media. The text we read does not name the bot 'Udai' or describe update-status checks. Kisan e-Mitra, built with Bhashini, answers PM-KISAN questions in 11 languages and handles grievances (Wadhwani AI, 2024 update). It launched in 2023 in five languages (PIB, December 2023).",
           "evidence": [
             {
               "title": "CRM Division (Udai chatbot)",
@@ -827,7 +827,7 @@
         "ES": {
           "status": "limited",
           "gapReason": "assist-only",
-          "note": "The Tax Agency (AEAT) runs virtual assistants for income tax, VAT and the SII invoice system that answer questions and help fill in forms such as VAT model 303; none files or completes the task for you, and we found no national generative AI assistant that does. The Comunidad de Madrid tested AI assistants with local information in 33 towns in December 2025.",
+          "note": "The Tax Agency (AEAT) runs virtual assistants for income tax, VAT and the SII invoice system. They answer questions, and the VAT tool also helps prepare forms 303 and 390. None files or completes the task for you, and we found no national generative AI assistant that does. The Comunidad de Madrid tested AI assistants with local information in 33 towns in December 2025.",
           "evidence": [
             {
               "title": "Los asistentes virtuales que la AEAT utiliza para gestionar el SII y el IVA",
@@ -884,7 +884,7 @@
         "JP": {
           "status": "limited",
           "gapReason": "assist-only",
-          "note": "City chatbots answer questions but do not finish tasks: Matsudo's generative AI guide chatbot started on 12 June 2026 and answers from the city's website. The Ministry of Internal Affairs set up a study group in 2026 on AI agents for short-staffed local governments, with a final report due around summer 2027, and Osaka City's trial with Hitachi on commuting-allowance forms is staff-side.",
+          "note": "City chatbots answer questions but do not finish tasks. Matsudo's generative AI guide chatbot started on 12 June 2026 and answers from the city's website. The Ministry of Internal Affairs set up a study group in 2026 on AI agents for short-staffed local governments, with an interim report due by the end of fiscal 2026 and a final report around summer 2027. AI agents are rarely used in local governments, except in some trials.",
           "evidence": [
             {
               "title": "「生成AI総合案内チャットボット」が稼働します",
@@ -953,7 +953,7 @@
         },
         "SG": {
           "status": "live",
-          "note": "The OneService Chatbot, on WhatsApp and Telegram, lets residents report municipal issues such as neighbourhood cleanliness and facility breakdowns in chat, and it routes each case to the right agency. A GovTech article from January 2024 says it handles over 30,000 cases a month. The article describes issue reports, not payments or bookings. We found no 2026 page that confirms it still runs.",
+          "note": "The OneService Chatbot, on WhatsApp and Telegram, lets residents submit municipal issues such as neighbourhood cleanliness and facility breakdowns, and routes each case to the right agency. OneService's own page, last updated 19 October 2026, confirms the chatbot is running. A GovTech article from January 2024 says it handles over 30,000 cases a month. It covers issue reports, not payments or bookings.",
           "evidence": [
             {
               "title": "How GovTech uses AI to enhance digital public services",
@@ -968,9 +968,15 @@
               "url": "https://www.mddi.gov.sg/newsroom/new-ai-powered-oneservice/",
               "date": "2021-07-15",
               "type": "company"
+            },
+            {
+              "title": "OneService App and Chatbot",
+              "publisher": "OneService Community (Municipal Services Office, Singapore)",
+              "url": "https://www.oneservice.gov.sg/oneservice/oneservice-app-and-chatbot/",
+              "date": "2026-10-19",
+              "type": "company"
             }
-          ],
-          "confidence": "low"
+          ]
         },
         "ID": {
           "status": "none",
@@ -1018,7 +1024,7 @@
         },
         "AE": {
           "status": "live",
-          "note": "In Abu Dhabi, TAMM's AutoGov feature renews licences, settles utility payments and schedules routine healthcare appointments for residents, without the resident starting each process. The government unveiled it in October 2025. The claims come from the government and press reports, with no independent audit, and we could not open TAMM's own site.",
+          "note": "In Abu Dhabi, TAMM's AutoGov feature renews licences, settles utility payments and schedules routine healthcare appointments for residents without each process being started by the resident. The Department of Government Enablement announced it on 14 October 2025. A Khaleej Times report (19 October 2026) gives usage and savings figures from the government. We found no independent audit, and we could not open TAMM's own site.",
           "evidence": [
             {
               "title": "Abu Dhabi's AI service Tamm to be made available to international governments",
@@ -1041,8 +1047,7 @@
               "date": "2025-10-14",
               "type": "company"
             }
-          ],
-          "confidence": "low"
+          ]
         },
         "SA": {
           "status": "none",
@@ -1181,7 +1186,7 @@
       "hq": "GB",
       "url": "https://www.gov.uk/government/organisations/government-digital-service",
       "homepage": "https://www.gov.uk/",
-      "icon": "https://www.gov.uk/assets/frontend/govuk-icon-180-d45a306f0549414cfa5085f16e4a3816a77558b139e5bc226f23162d1d0decb0.png",
+      "icon": "https://www.gov.uk/assets/frontend/govuk-icon-180-be61c7a71ccf37f253ddaf9fc1d6853246b36cd8a1307c9261f0c7229bb6d145.png",
       "role": "Runs GOV.UK One Login, GOV.UK Wallet and GOV.UK Chat in the GOV.UK app.",
       "markets": [
         "GB"
@@ -1210,7 +1215,7 @@
       "hq": "BR",
       "url": "https://www.serpro.gov.br",
       "homepage": "https://www.serpro.gov.br/",
-      "icon": "https://www.serpro.gov.br/favicon.ico",
+      "icon": "https://www.serpro.gov.br/++theme++serpro.portalserprotema/++resource++serpro.portalserprotema/img/capa/favico.png",
       "role": "Sells the Datavalid API that lets private apps check faces and personal data against official Brazilian records.",
       "markets": [
         "BR"
@@ -1239,7 +1244,7 @@
       "hq": "MX",
       "url": "https://www.gob.mx/atdt",
       "homepage": "https://www.gob.mx/",
-      "icon": null,
+      "icon": "https://www.gob.mx/resources/img/favicon.ico",
       "role": "Runs Llave MX and the Ventanilla 24/7 AI agent on gob.mx.",
       "markets": [
         "MX"
@@ -1268,7 +1273,7 @@
       "hq": "CL",
       "url": "https://digital.gob.cl",
       "homepage": "https://digital.gob.cl/",
-      "icon": "https://cms-dgd-prod.s3-us-west-2.amazonaws.com/static/favicon/apple-icon-57x57.png",
+      "icon": "https://static.digital.gob.cl/static/favicon/apple-icon-57x57.png",
       "role": "Runs ClaveÚnica and approves which private bodies may use it.",
       "markets": [
         "CL"
@@ -1296,7 +1301,7 @@
       "hq": "CO",
       "url": "https://www.registraduria.gov.co",
       "homepage": "https://www.registraduria.gov.co/",
-      "icon": "https://www.registraduria.gov.co/IMG/favicon.png",
+      "icon": "https://www.registraduria.gov.co/favicon.ico",
       "role": "Issues the Cédula Digital and lets certified operators check identities against its biometric database.",
       "markets": [
         "CO"
@@ -1464,13 +1469,13 @@
         "keycloak/keycloak"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 37551,
-        "contributors": 1972,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 38295,
+        "contributors": 2029,
+        "pushedAt": "2026-12-08",
         "archived": false,
-        "downloadsMonth": 1577117,
-        "dockerPulls": 19087844
+        "downloadsMonth": 1945405,
+        "dockerPulls": 20902230
       }
     },
     {
@@ -1486,13 +1491,13 @@
       ],
       "origin": "IN",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 39,
+        "asOf": "2026-12-09",
+        "stars": 44,
         "contributors": 61,
-        "pushedAt": "2026-10-27",
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 185501
+        "dockerPulls": 187914
       }
     },
     {
@@ -1507,17 +1512,17 @@
       ],
       "origin": "DE",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 782,
+        "asOf": "2026-12-09",
+        "stars": 791,
         "contributors": 20,
-        "pushedAt": "2026-10-14",
+        "pushedAt": "2026-12-01",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 12308
+        "dockerPulls": 14305
       }
     },
     {
-      "repo": "18F/identity-idp",
+      "repo": "GSA-TTS/identity-idp",
       "name": "Login.gov",
       "role": "The code behind Login.gov, the US government sign-in and identity check that agencies plug into with OpenID Connect or SAML.",
       "capabilities": [
@@ -1525,10 +1530,10 @@
       ],
       "origin": "US",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 594,
-        "contributors": 197,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 602,
+        "contributors": 200,
+        "pushedAt": "2026-12-09",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1543,10 +1548,10 @@
       ],
       "origin": "GB",
       "usage": {
-        "asOf": "2026-10-27",
+        "asOf": "2026-12-09",
         "stars": 19,
-        "contributors": 76,
-        "pushedAt": "2026-10-27",
+        "contributors": 74,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1560,10 +1565,10 @@
         "government.digital-id-api"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 229,
-        "contributors": 20,
-        "pushedAt": "2026-10-23",
+        "asOf": "2026-12-09",
+        "stars": 245,
+        "contributors": 21,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1587,12 +1592,12 @@
         }
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 493,
-        "contributors": 171,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 495,
+        "contributors": 174,
+        "pushedAt": "2026-12-08",
         "archived": false,
-        "downloadsMonth": 2159,
+        "downloadsMonth": 2739,
         "dockerPulls": null
       }
     },
@@ -1608,13 +1613,13 @@
       ],
       "origin": "EE",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 871,
-        "contributors": 106,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 883,
+        "contributors": 107,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 1418878
+        "dockerPulls": 1446703
       }
     },
     {
@@ -1626,10 +1631,10 @@
       ],
       "origin": "GB",
       "usage": {
-        "asOf": "2026-10-27",
+        "asOf": "2026-12-09",
         "stars": 16,
         "contributors": 31,
-        "pushedAt": "2026-10-27",
+        "pushedAt": "2026-12-07",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1649,13 +1654,13 @@
       ],
       "origin": "IN",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 55,
+        "asOf": "2026-12-09",
+        "stars": 58,
         "contributors": 35,
-        "pushedAt": "2026-10-26",
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 486108
+        "dockerPulls": 492523
       }
     },
     {
@@ -1670,13 +1675,13 @@
       ],
       "origin": "IN",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 27,
+        "asOf": "2026-12-09",
+        "stars": 28,
         "contributors": 55,
-        "pushedAt": "2026-10-27",
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 20772
+        "dockerPulls": 23233
       }
     },
     {
@@ -1688,10 +1693,10 @@
       ],
       "origin": "IN",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 74,
-        "contributors": 37,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 75,
+        "contributors": 41,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1706,10 +1711,10 @@
       ],
       "origin": "ES",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 345,
+        "asOf": "2026-12-09",
+        "stars": 350,
         "contributors": 38,
-        "pushedAt": "2026-10-23",
+        "pushedAt": "2026-11-27",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1724,7 +1729,7 @@
       ],
       "origin": "ES",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 47,
         "contributors": 13,
         "pushedAt": "2026-09-18",
@@ -1742,10 +1747,10 @@
       ],
       "origin": "FR",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 133,
         "contributors": 1,
-        "pushedAt": "2026-10-23",
+        "pushedAt": "2026-11-27",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1760,10 +1765,10 @@
       ],
       "origin": "FR",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 1605,
+        "asOf": "2026-12-09",
+        "stars": 1646,
         "contributors": 16,
-        "pushedAt": "2026-11-04",
+        "pushedAt": "2026-11-20",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1778,10 +1783,10 @@
       ],
       "origin": "FR",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 218,
-        "contributors": 42,
-        "pushedAt": "2026-11-04",
+        "asOf": "2026-12-09",
+        "stars": 224,
+        "contributors": 44,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1796,10 +1801,10 @@
       ],
       "origin": "CA",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 86,
+        "asOf": "2026-12-09",
+        "stars": 87,
         "contributors": 25,
-        "pushedAt": "2026-11-04",
+        "pushedAt": "2026-12-09",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1814,10 +1819,10 @@
       ],
       "origin": "CA",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 157,
         "contributors": 27,
-        "pushedAt": "2026-11-02",
+        "pushedAt": "2026-12-07",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1832,10 +1837,10 @@
       ],
       "origin": "CA",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 63,
         "contributors": 28,
-        "pushedAt": "2026-11-04",
+        "pushedAt": "2026-12-07",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1850,8 +1855,8 @@
       ],
       "origin": "JP",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 51,
+        "asOf": "2026-12-09",
+        "stars": 53,
         "contributors": 2,
         "pushedAt": "2026-04-06",
         "archived": false,
@@ -1868,10 +1873,10 @@
       ],
       "origin": "JP",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 273,
-        "contributors": 6,
-        "pushedAt": "2026-11-04",
+        "asOf": "2026-12-09",
+        "stars": 275,
+        "contributors": 7,
+        "pushedAt": "2026-12-03",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1892,12 +1897,12 @@
       ],
       "origin": "US",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 7,
         "contributors": 19,
-        "pushedAt": "2026-10-25",
+        "pushedAt": "2026-12-07",
         "archived": false,
-        "downloadsMonth": 36329,
+        "downloadsMonth": 50284,
         "dockerPulls": null
       }
     }

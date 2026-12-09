@@ -104,15 +104,8 @@
         },
         "MX": {
           "status": "limited",
-          "note": "OpenAI's release notes (10 August 2026) say ChatGPT reservations are available globally with OpenTable, but they do not name Mexico. An OpenTable release from July 2025 says its Mexico Concierge then only answered questions. Google AI Mode booking has not launched in Mexico, and no OpenTable or OpenAI page we could open confirms Mexican restaurants.",
+          "note": "OpenTable Concierge in Mexico, launched July 2025, answers diners' questions and helps them choose a restaurant. It does not book the table: OpenTable says it will be able to make reservations for the diner in future. The diner still completes the booking, so this is limited (assist-only). Google's April 2026 AI Mode booking expansion did not include Mexico. The ChatGPT OpenTable claim in the earlier note could not be checked, so it was removed.",
           "evidence": [
-            {
-              "title": "ChatGPT release notes (OpenTable reservations available globally)",
-              "publisher": "OpenAI",
-              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-              "date": "2026-08-10",
-              "type": "company"
-            },
             {
               "title": "OpenTable lanza Concierge, impulsado por IA generativa",
               "publisher": "OpenTable (PR Newswire Mexico)",
@@ -121,7 +114,8 @@
               "type": "company"
             }
           ],
-          "confidence": "low"
+          "confidence": "low",
+          "gapReason": "assist-only"
         },
         "CL": {
           "status": "none",
@@ -332,17 +326,16 @@
         },
         "SG": {
           "status": "live",
-          "note": "ChatGPT helps you find open tables on OpenTable. OpenAI's release notes (10 August 2026) say reservations are available globally with OpenTable, but they do not name Singapore, and we could not open OpenTable's Singapore site to confirm local listings. We found no booking agent for Chope or Google AI Mode in Singapore.",
+          "note": "Grab's AI Assistant is live for users in Singapore. It finds restaurants and can confirm a table reservation in one chat, according to Grab's own product page. Google's AI Mode restaurant booking was also listed for Singapore in April 2026 by 9to5Google (news; no Google Singapore page was opened). No ChatGPT OpenTable booking could be confirmed for Singapore, so that claim was removed.",
           "evidence": [
             {
-              "title": "ChatGPT release notes (restaurant reservations with OpenTable, Resy and Yelp)",
-              "publisher": "OpenAI",
-              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-              "date": "2026-08-10",
-              "type": "company"
+              "title": "Google AI Mode redesign (agentic booking in 8 new markets incl. Singapore)",
+              "publisher": "9to5Google",
+              "url": "https://9to5google.com/2026/04/10/google-ai-mode-redesign/",
+              "date": "2026-04-10",
+              "type": "news"
             }
-          ],
-          "confidence": "low"
+          ]
         },
         "ID": {
           "status": "announced",
@@ -396,7 +389,7 @@
         },
         "NL": {
           "status": "limited",
-          "note": "TheFork's app inside ChatGPT is listed for the Netherlands in a 22 December 2025 Forbes España article, and it takes restaurant reservations inside the chat. We could not open a TheFork page to confirm this. Other reports give different launch dates, so this is limited.",
+          "note": "TheFork's app inside ChatGPT is listed for the Netherlands in a 22 December 2025 Forbes España article, and it takes restaurant reservations inside the chat. We could not open a TheFork page to confirm this. Other reports give different launch dates, so this is limited. Forbes España (22 December 2025) lists the Netherlands (Holanda) among the markets where TheFork's ChatGPT app is available.",
           "evidence": [
             {
               "title": "TheFork apuesta por la IA para hacer reservas en restaurantes a través de ChatGPT",
@@ -444,19 +437,17 @@
           "confidence": "low"
         },
         "ZA": {
-          "status": "none",
-          "note": "OpenAI's release notes (10 August 2026) say ChatGPT reservations are available globally with OpenTable, but do not name South Africa. We found no proof that South African restaurants are on OpenTable. We found no Eat Out or other local booking agent.",
+          "status": "live",
+          "note": "Google's AI Mode in Search now books restaurant tables in South Africa, announced by Google's South Africa blog on 13 April 2026. No local booking agent was found. The ChatGPT OpenTable claim could not be verified, so it was removed.",
           "evidence": [
             {
-              "title": "Restaurant reservations findable in chat with OpenTable, Resy and Yelp (release notes summary)",
-              "publisher": "releases.sh",
-              "url": "https://releases.sh/release/rel_KXqfnr8PTtwmVrlJiDWYG-restaurant-reservations-findable-in-chat-with-opentable-resy-yelp",
-              "date": "2026-08-10",
-              "type": "news"
+              "title": "Booking restaurants in South Africa has just got easier with AI in Search",
+              "publisher": "Google",
+              "url": "https://blog.google/intl/en-africa/booking-restaurants-in-south-africa-has-just-got-easier-with-ai-in-search/",
+              "date": "2026-04-13",
+              "type": "company"
             }
-          ],
-          "gapReason": "not-launched",
-          "confidence": "low"
+          ]
         },
         "KE": {
           "status": "none",
@@ -1457,7 +1448,7 @@
         },
         "KR": {
           "status": "announced",
-          "note": "Kakao said on 6 August 2026 that its KakaoTalk AI agent will let users order Coupang Eats food inside the chat, but it gave no launch date. A September 2026 report still describes it as in preparation, and we found no launch notice. We found no live Korean food, grocery or ride-hailing agent.",
+          "note": "Kakao said on 6 August 2026 that it will pursue an agent-to-agent link with Coupang Eats, so KakaoTalk can suggest menus and take orders and payment. No launch date or live user report was found, so this stays announced. The source is Korean press; no Kakao or Coupang Eats page was opened.",
           "evidence": [
             {
               "title": "[컨콜 종합] '사상 최대 실적' 카카오 \"카톡에서 AI로 쿠팡이츠 배달\"⋯커머스 강화 전략",
@@ -1471,7 +1462,7 @@
         },
         "SG": {
           "status": "limited",
-          "note": "Grab's AI Assistant is available to users in Singapore, according to Grab's own page (8 April 2026). It helps with quick reorders and with finding new food, and it queues a ride reminder. Ride booking through it is still in development. The page does not say the assistant places food orders itself.",
+          "note": "Grab's AI Assistant is available to users in Singapore, according to Grab's own page (8 April 2026). It helps with quick reorders and with finding new food, and it queues a ride reminder. Ride booking through it is still in development. The page does not say the assistant places food orders itself. Grab's own story says the assistant is available to users in Singapore and works as a food delivery assistant for quick reorders.",
           "evidence": [
             {
               "title": "Grab AI Assistant (GrabX 2026)",
@@ -1825,7 +1816,7 @@
       "hq": "US",
       "url": "https://www.exploretock.com",
       "homepage": "https://www.exploretock.com/",
-      "icon": "https://www.exploretock.com/assets/favicon/v5/apple-touch-icon-57x57.png",
+      "icon": null,
       "role": "Supplies US reservation availability to Google AI Mode.",
       "markets": [
         "US"
@@ -1943,7 +1934,7 @@
       "hq": "NL",
       "url": "https://news.booking.com/bookingcom-is-making-car-rentals-easier-with-app-in-chatgpt/",
       "homepage": "https://www.booking.com/",
-      "icon": null,
+      "icon": "https://www.booking.com/favicon.ico",
       "role": "Runs a hotel search app inside ChatGPT and is a hotel partner for Google AI Mode checkout.",
       "markets": [
         "US",
@@ -2024,7 +2015,7 @@
       "hq": "CN",
       "url": "https://blog.google/products-and-platforms/products/search/book-travel-ai-mode/",
       "homepage": "https://www.trip.com/",
-      "icon": "https://www.trip.com/favicon.ico",
+      "icon": "https://www.trip.com/favicon64.png",
       "role": "Booking partner for hotel checkout inside Google AI Mode in the US.",
       "markets": [
         "US"
@@ -2052,7 +2043,7 @@
       "hq": "US",
       "url": "https://www.businesswire.com/news/home/20251217400178/en/DoorDash-Launches-Grocery-Shopping-App-Within-ChatGPT",
       "homepage": "https://www.doordash.com/",
-      "icon": null,
+      "icon": "https://www.doordash.com/favicon.ico",
       "role": "Runs a ChatGPT app that builds grocery carts from US retailers for checkout.",
       "markets": [
         "US"
@@ -2094,7 +2085,7 @@
       "hq": "CO",
       "url": "https://mobiletime.la/noticias/30/09/2025/rappi-asistente-ia-en-whatsapp/",
       "homepage": "https://www.rappi.com/",
-      "icon": "https://www.rappi.cl/pwa-icons/192x192.png",
+      "icon": "https://www.rappi.cl/apple-touch-icon.png",
       "role": "Announced a WhatsApp AI assistant and voice-note ordering for Colombia.",
       "markets": [
         "CO"
@@ -2139,7 +2130,7 @@
       "hq": "FR",
       "url": "https://iphonesoft.fr/2026/03/29/carrefour-debarque-chatgpt-courses-ia",
       "homepage": "https://www.carrefour.fr/",
-      "icon": "https://www.carrefour.fr/images/app_icons/apple-icon-180.png",
+      "icon": "https://www.carrefour.fr/favicon.ico",
       "role": "French grocer whose app in ChatGPT, live since March 2026, builds your grocery basket and picks delivery before you pay on carrefour.fr.",
       "markets": [
         "FR"
@@ -2153,7 +2144,7 @@
       "hq": "AU",
       "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-takes-the-hassle-out-of-the-weekly-shop-with-new-digi.html",
       "homepage": "https://www.woolworthsgroup.com.au/",
-      "icon": "https://www.woolworthsgroup.com.au/etc.clientlibs/wwg/clientlibs/clientlib-site/resources/images/icons/apple-touch-icon.png",
+      "icon": null,
       "role": "Its Gemini-powered Olive assistant builds meal plans and fills your grocery cart in the Woolworths app.",
       "markets": [
         "AU"
@@ -2174,10 +2165,10 @@
       ],
       "origin": "IN",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 162,
-        "contributors": 5,
-        "pushedAt": "2026-10-23",
+        "asOf": "2026-12-09",
+        "stars": 166,
+        "contributors": 6,
+        "pushedAt": "2026-11-09",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -2192,10 +2183,10 @@
       ],
       "origin": "IN",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 186,
-        "contributors": 4,
-        "pushedAt": "2026-05-01",
+        "asOf": "2026-12-09",
+        "stars": 193,
+        "contributors": 5,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -2210,10 +2201,10 @@
       ],
       "origin": "IN",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 2577,
-        "contributors": 247,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 2586,
+        "contributors": 269,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -2236,13 +2227,13 @@
         "osrm/osrm-backend"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 8177,
-        "contributors": 236,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 8279,
+        "contributors": 239,
+        "pushedAt": "2026-12-06",
         "archived": false,
-        "downloadsMonth": 8537,
-        "dockerPulls": 121793703
+        "downloadsMonth": 15503,
+        "dockerPulls": 121887246
       }
     },
     {
@@ -2262,13 +2253,13 @@
         "valhalla/valhalla"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 6378,
-        "contributors": 285,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 6526,
+        "contributors": 297,
+        "pushedAt": "2026-12-07",
         "archived": false,
-        "downloadsMonth": 13062,
-        "dockerPulls": 292227
+        "downloadsMonth": 61057,
+        "dockerPulls": 293766
       }
     },
     {
@@ -2280,10 +2271,10 @@
       ],
       "origin": "DE",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 6746,
-        "contributors": 145,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 6847,
+        "contributors": 146,
+        "pushedAt": "2026-12-07",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -2306,13 +2297,13 @@
         "fleetbase/fleetbase-api"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 4411,
+        "asOf": "2026-12-09",
+        "stars": 5108,
         "contributors": 28,
-        "pushedAt": "2026-10-27",
+        "pushedAt": "2026-12-08",
         "archived": false,
-        "downloadsMonth": 8810,
-        "dockerPulls": 71420
+        "downloadsMonth": 9802,
+        "dockerPulls": 95759
       }
     },
     {
@@ -2331,12 +2322,12 @@
         }
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 3814,
+        "asOf": "2026-12-09",
+        "stars": 3902,
         "contributors": 33,
-        "pushedAt": "2026-10-17",
+        "pushedAt": "2026-11-30",
         "archived": false,
-        "downloadsMonth": 6920,
+        "downloadsMonth": 6618,
         "dockerPulls": null
       }
     },
@@ -2356,12 +2347,12 @@
       ],
       "origin": "US",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 4985,
+        "asOf": "2026-12-09",
+        "stars": 4982,
         "contributors": 68,
-        "pushedAt": "2026-10-06",
+        "pushedAt": "2026-12-03",
         "archived": false,
-        "downloadsMonth": 3144295,
+        "downloadsMonth": 4320125,
         "dockerPulls": null
       }
     },
@@ -2380,12 +2371,12 @@
       ],
       "origin": "GB",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 60,
-        "contributors": 43,
-        "pushedAt": "2026-10-26",
+        "asOf": "2026-12-09",
+        "stars": 61,
+        "contributors": 47,
+        "pushedAt": "2026-12-04",
         "archived": false,
-        "downloadsMonth": 216143,
+        "downloadsMonth": 759278,
         "dockerPulls": null
       }
     },
@@ -2401,13 +2392,13 @@
       ],
       "origin": "IN",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 14452,
-        "contributors": 24,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 14590,
+        "contributors": 25,
+        "pushedAt": "2026-11-20",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 61918
+        "dockerPulls": 68355
       }
     },
     {
@@ -2421,13 +2412,13 @@
         "opentripplanner/opentripplanner"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 2766,
-        "contributors": 280,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 2796,
+        "contributors": 291,
+        "pushedAt": "2026-12-09",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 1915637
+        "dockerPulls": 1950653
       }
     },
     {
@@ -2444,12 +2435,12 @@
         }
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 551,
-        "contributors": 5,
-        "pushedAt": "2026-08-06",
+        "asOf": "2026-12-09",
+        "stars": 573,
+        "contributors": 8,
+        "pushedAt": "2026-12-08",
         "archived": false,
-        "downloadsMonth": 6580,
+        "downloadsMonth": 20633,
         "dockerPulls": null
       }
     }
