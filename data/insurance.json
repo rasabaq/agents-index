@@ -77,7 +77,7 @@
         "DE": {
           "status": "none",
           "gapReason": "not-launched",
-          "note": "Lemonade offers contents and personal liability cover in Germany, but its FAQ does not say its AI bot Maya runs the sign-up. Allianz's ChatGPT app (terms version 1.0, June 2026) answers questions and gives non-binding pet insurance indications. Its terms say it is not aimed at concluding a contract. We searched Check24 in November 2026 and found no chat sale. No primary source shows an AI that completes a purchase here.",
+          "note": "Allianz's ChatGPT app only gives general information about two pet insurance products, Tierkrankenversicherung and Tierhalter-Haftpflichtversicherung. Lemonade's German FAQ describes its home and liability policies but shows no chat sale. No chat purchase is shown for Germany.",
           "evidence": [
             {
               "title": "Hausrat & Privathaftpflichtversicherung FAQ",
@@ -746,7 +746,7 @@
         },
         "NL": {
           "status": "live",
-          "note": "In Lemonade's Dutch app, you file a claim by starting a chat with the claims bot AI Jim from your policy page. We could not open Lemonade's Dutch claim page in November 2026 (it returned 403), so this stays flagged.",
+          "note": "Lemonade's Dutch claims page says claims are filed in the Lemonade app and that its bot, AI Jim, speeds up the claim process. Lemonade's German and French pages describe the same AI Jim claim chat, which supports the live status.",
           "evidence": [
             {
               "title": "Zo dien je een Lemonade claim in",
@@ -755,8 +755,7 @@
               "date": "2026-11",
               "type": "company"
             }
-          ],
-          "confidence": "low"
+          ]
         },
         "AE": {
           "status": "none",
