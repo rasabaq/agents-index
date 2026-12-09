@@ -2201,7 +2201,7 @@
       "hq": "US",
       "url": "https://newsroom.paypal-corp.com/2025-11-PayPal-and-Perplexity-Launch-Instant-Buy",
       "homepage": "https://www.perplexity.ai/",
-      "icon": "https://www.perplexity.ai/favicon.svg",
+      "icon": "https://www.perplexity.ai/apple-touch-icon.png",
       "role": "Instant Buy lets US users pay merchants with PayPal inside Perplexity answers.",
       "markets": [
         "US"
@@ -2269,7 +2269,7 @@
       "hq": "IN",
       "url": "https://razorpay.com/newsroom/razorpay-npci-and-openai-come-together-to-launch-agentic-payments-ushering-in-ai-driven-commerce-at-national-scale/",
       "homepage": "https://razorpay.com/",
-      "icon": null,
+      "icon": "https://framerusercontent.com/images/CU1m0xFonUl76ZeaW0IdkQ0M.png",
       "role": "Agentic Payments lets Indian merchants take UPI payments from ChatGPT and Claude in a pilot.",
       "markets": [
         "IN"
@@ -2333,7 +2333,7 @@
       "hq": "CA",
       "url": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts",
       "homepage": "https://www.shopify.com/",
-      "icon": "https://cdn.shopify.com/b/shopify-brochure2-assets/c97c60ca19c64a8b5378d9f9e971f7bd.png",
+      "icon": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/c97c60ca19c64a8b5378d9f9e971f7bd.png",
       "role": "Agentic Storefronts puts store catalogs into ChatGPT, Google AI Mode and Gemini, Copilot and Meta's Muse; stores can be in any country, but the agents reach mainly shoppers in the US, Canada and Australia.",
       "markets": [
         "US",
@@ -2358,7 +2358,7 @@
       "hq": "US",
       "url": "https://paypal.ai/",
       "homepage": "https://www.paypal.com/",
-      "icon": "https://www.paypalobjects.com/marketing/web/icons/monogram/pp64.png",
+      "icon": "https://www.paypal.com/favicon.ico",
       "role": "Agent Ready and Store Sync let PayPal merchants be found and paid in Copilot, Perplexity and Google AI checkout.",
       "markets": [
         "US"
@@ -2414,7 +2414,7 @@
       "hq": "CO",
       "url": "https://mobiletime.la/noticias/30/09/2025/rappi-asistente-ia-en-whatsapp/",
       "homepage": "https://www.rappi.com/",
-      "icon": "https://www.rappi.cl/pwa-icons/192x192.png",
+      "icon": "https://www.rappi.cl/apple-touch-icon.png",
       "role": "Announced a WhatsApp AI assistant in Colombia that takes orders in plain language and by voice note; it has not launched yet.",
       "markets": [
         "CO"
@@ -2449,8 +2449,8 @@
         "commerce.merchant-protocol"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 1587,
+        "asOf": "2026-12-09",
+        "stars": 1615,
         "contributors": 26,
         "pushedAt": "2026-07-18",
         "archived": false,
@@ -2467,10 +2467,10 @@
         "commerce.merchant-protocol"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 3454,
-        "contributors": 67,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 3542,
+        "contributors": 73,
+        "pushedAt": "2026-12-09",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -2491,12 +2491,12 @@
       ],
       "origin": "US",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 36960,
-        "contributors": 593,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 37706,
+        "contributors": 594,
+        "pushedAt": "2026-12-08",
         "archived": false,
-        "downloadsMonth": 599677,
+        "downloadsMonth": 1556855,
         "dockerPulls": null
       }
     },
@@ -2508,10 +2508,10 @@
         "commerce.merchant-protocol"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 23485,
-        "contributors": 331,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 23643,
+        "contributors": 333,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -2525,10 +2525,10 @@
         "commerce.merchant-protocol"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 10570,
-        "contributors": 2149,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 10624,
+        "contributors": 2174,
+        "pushedAt": "2026-12-09",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -2551,13 +2551,13 @@
         "spreecommerce/spree"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 15781,
-        "contributors": 1247,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 15880,
+        "contributors": 1253,
+        "pushedAt": "2026-12-09",
         "archived": false,
-        "downloadsMonth": 2191,
-        "dockerPulls": 38530
+        "downloadsMonth": 11645,
+        "dockerPulls": 38658
       }
     },
     {
@@ -2575,12 +2575,12 @@
       ],
       "origin": "AT",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 8546,
-        "contributors": 319,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 8644,
+        "contributors": 333,
+        "pushedAt": "2026-12-08",
         "archived": false,
-        "downloadsMonth": 60150,
+        "downloadsMonth": 214790,
         "dockerPulls": null
       }
     },
@@ -2602,13 +2602,13 @@
         "webkul/bagisto"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 28279,
-        "contributors": 327,
-        "pushedAt": "2026-10-23",
+        "asOf": "2026-12-09",
+        "stars": 28497,
+        "contributors": 330,
+        "pushedAt": "2026-12-08",
         "archived": false,
-        "downloadsMonth": 3298,
-        "dockerPulls": 32427
+        "downloadsMonth": 5999,
+        "dockerPulls": 44218
       }
     },
     {
@@ -2622,13 +2622,13 @@
         "fidedocker/onix-adapter"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 100,
-        "contributors": 43,
-        "pushedAt": "2026-10-01",
+        "asOf": "2026-12-09",
+        "stars": 102,
+        "contributors": 46,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 8716
+        "dockerPulls": 40911
       }
     },
     {
@@ -2640,7 +2640,7 @@
       ],
       "origin": "IN",
       "usage": {
-        "asOf": "2026-10-27",
+        "asOf": "2026-12-09",
         "stars": 146,
         "contributors": 6,
         "pushedAt": "2025-01-31",
@@ -2664,12 +2664,12 @@
       ],
       "origin": "CA",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 11,
+        "asOf": "2026-12-09",
+        "stars": 21,
         "contributors": 1,
-        "pushedAt": "2026-10-28",
+        "pushedAt": "2026-11-10",
         "archived": false,
-        "downloadsMonth": 2204,
+        "downloadsMonth": 2496,
         "dockerPulls": null
       }
     },
@@ -2689,12 +2689,12 @@
       ],
       "origin": "CA",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 82,
+        "asOf": "2026-12-09",
+        "stars": 84,
         "contributors": 8,
-        "pushedAt": "2026-11-03",
+        "pushedAt": "2026-11-09",
         "archived": false,
-        "downloadsMonth": 1609,
+        "downloadsMonth": 2147,
         "dockerPulls": null
       }
     },
@@ -2713,12 +2713,12 @@
       ],
       "origin": "CA",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 627,
+        "asOf": "2026-12-09",
+        "stars": 664,
         "contributors": 12,
-        "pushedAt": "2026-10-27",
+        "pushedAt": "2026-12-08",
         "archived": false,
-        "downloadsMonth": 1751,
+        "downloadsMonth": 2665,
         "dockerPulls": null
       }
     }

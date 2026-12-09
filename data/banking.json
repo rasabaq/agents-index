@@ -1432,7 +1432,7 @@
       "hq": "BR",
       "url": "https://international.nubank.com.br/pt-br/consumidores/pix-com-inteligencia-artificial-agora-no-app-e-whatsapp-do-nu/",
       "homepage": "https://nubank.com.br/",
-      "icon": "https://www.datocms-assets.com/120597/1741817368-favicon.ico?auto=format&h=192&w=192",
+      "icon": "https://nubank.com.br/favicon.ico",
       "role": "Its AI sends Pix from text, photo or voice in the app and on WhatsApp.",
       "markets": [
         "BR"
@@ -1489,7 +1489,7 @@
       "hq": "GB",
       "url": "https://www.revolut.com/air-ai-by-revolut/",
       "homepage": "https://www.revolut.com/",
-      "icon": "https://assets.revolut.com/assets/favicons/apple-touch-icon.png",
+      "icon": null,
       "role": "Its AIR assistant freezes cards and buys eSIMs in the UK app.",
       "markets": [
         "GB"
@@ -1683,12 +1683,12 @@
       ],
       "origin": "US",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 588,
+        "asOf": "2026-12-09",
+        "stars": 592,
         "contributors": 106,
-        "pushedAt": "2026-10-19",
+        "pushedAt": "2026-12-01",
         "archived": false,
-        "downloadsMonth": 3261931,
+        "downloadsMonth": 6332081,
         "dockerPulls": null
       }
     },
@@ -1707,12 +1707,12 @@
       ],
       "origin": "US",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 522,
+        "asOf": "2026-12-09",
+        "stars": 521,
         "contributors": 86,
-        "pushedAt": "2026-10-19",
+        "pushedAt": "2026-12-09",
         "archived": false,
-        "downloadsMonth": 2851165,
+        "downloadsMonth": 3922277,
         "dockerPulls": null
       }
     },
@@ -1731,12 +1731,12 @@
       ],
       "origin": "BR",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 20,
+        "asOf": "2026-12-09",
+        "stars": 22,
         "contributors": 21,
-        "pushedAt": "2026-10-23",
+        "pushedAt": "2026-12-06",
         "archived": false,
-        "downloadsMonth": 72474,
+        "downloadsMonth": 387547,
         "dockerPulls": null
       }
     },
@@ -1755,12 +1755,12 @@
       ],
       "origin": "CL",
       "usage": {
-        "asOf": "2026-10-27",
+        "asOf": "2026-12-09",
         "stars": 83,
-        "contributors": 23,
-        "pushedAt": "2026-10-27",
+        "contributors": 28,
+        "pushedAt": "2026-12-08",
         "archived": false,
-        "downloadsMonth": 9798,
+        "downloadsMonth": 6977,
         "dockerPulls": null
       }
     },
@@ -1777,13 +1777,13 @@
       ],
       "origin": "DE",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 1743,
+        "asOf": "2026-12-09",
+        "stars": 1745,
         "contributors": 48,
-        "pushedAt": "2026-10-20",
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 594384
+        "dockerPulls": 633127
       }
     },
     {
@@ -1795,8 +1795,8 @@
       ],
       "origin": "GB",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 111,
+        "asOf": "2026-12-09",
+        "stars": 110,
         "contributors": 25,
         "pushedAt": "2026-10-20",
         "archived": false,
@@ -1815,13 +1815,13 @@
         "apache/fineract"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 2576,
-        "contributors": 405,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 2715,
+        "contributors": 472,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 4594765
+        "dockerPulls": 4705956
       }
     },
     {
@@ -1841,13 +1841,13 @@
         "actualbudget/actual-server"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 29797,
-        "contributors": 775,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 30774,
+        "contributors": 832,
+        "pushedAt": "2026-12-08",
         "archived": false,
-        "downloadsMonth": 66413,
-        "dockerPulls": 39908037
+        "downloadsMonth": 196046,
+        "dockerPulls": 45332538
       }
     },
     {
@@ -1862,13 +1862,13 @@
       ],
       "origin": "NL",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 25015,
-        "contributors": 204,
-        "pushedAt": "2026-10-26",
+        "asOf": "2026-12-09",
+        "stars": 25443,
+        "contributors": 206,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 31087302
+        "dockerPulls": 33097312
       }
     },
     {
@@ -1883,13 +1883,13 @@
       ],
       "origin": "NL",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 852,
-        "contributors": 46,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 869,
+        "contributors": 48,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 14005799
+        "dockerPulls": 15013183
       }
     },
     {
@@ -1900,10 +1900,10 @@
         "banking.open-finance-access"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 10695,
-        "contributors": 429,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 19371,
+        "contributors": 512,
+        "pushedAt": "2026-12-09",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1921,13 +1921,13 @@
       ],
       "origin": "FR",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 42,
         "contributors": 2,
         "pushedAt": "2026-06-22",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 15236
+        "dockerPulls": 15974
       }
     },
     {
@@ -1945,12 +1945,12 @@
       ],
       "origin": "FR",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 0,
         "contributors": 2,
-        "pushedAt": "2026-11-03",
+        "pushedAt": "2026-11-06",
         "archived": false,
-        "downloadsMonth": 255,
+        "downloadsMonth": 278,
         "dockerPulls": null
       }
     },
@@ -1963,8 +1963,8 @@
       ],
       "origin": "AU",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 341,
+        "asOf": "2026-12-09",
+        "stars": 343,
         "contributors": 27,
         "pushedAt": "2025-12-18",
         "archived": false,
@@ -1984,13 +1984,13 @@
       ],
       "origin": "AU",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 14,
+        "asOf": "2026-12-09",
+        "stars": 15,
         "contributors": 6,
         "pushedAt": "2026-10-15",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 51327
+        "dockerPulls": 52943
       }
     },
     {
@@ -2002,10 +2002,10 @@
       ],
       "origin": "AU",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 3,
         "contributors": 11,
-        "pushedAt": "2026-07-28",
+        "pushedAt": "2026-12-03",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -2026,12 +2026,12 @@
       ],
       "origin": "AU",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 7,
-        "contributors": 4,
-        "pushedAt": "2026-11-04",
+        "contributors": 6,
+        "pushedAt": "2026-11-13",
         "archived": false,
-        "downloadsMonth": 18362,
+        "downloadsMonth": 40509,
         "dockerPulls": null
       }
     },
@@ -2044,10 +2044,10 @@
       ],
       "origin": "AU",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 437,
+        "asOf": "2026-12-09",
+        "stars": 438,
         "contributors": 31,
-        "pushedAt": "2026-10-29",
+        "pushedAt": "2026-12-06",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -2068,12 +2068,12 @@
       ],
       "origin": "NG",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 9,
+        "asOf": "2026-12-09",
+        "stars": 10,
         "contributors": 2,
         "pushedAt": "2026-03-02",
         "archived": false,
-        "downloadsMonth": 548,
+        "downloadsMonth": 366,
         "dockerPulls": null
       }
     },
@@ -2092,12 +2092,12 @@
       ],
       "origin": "NG",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 19,
         "contributors": 14,
-        "pushedAt": "2026-11-04",
+        "pushedAt": "2026-11-12",
         "archived": false,
-        "downloadsMonth": 10556,
+        "downloadsMonth": 12301,
         "dockerPulls": null
       }
     }

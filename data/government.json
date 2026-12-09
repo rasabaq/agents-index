@@ -1181,7 +1181,7 @@
       "hq": "GB",
       "url": "https://www.gov.uk/government/organisations/government-digital-service",
       "homepage": "https://www.gov.uk/",
-      "icon": "https://www.gov.uk/assets/frontend/govuk-icon-180-d45a306f0549414cfa5085f16e4a3816a77558b139e5bc226f23162d1d0decb0.png",
+      "icon": "https://www.gov.uk/assets/frontend/govuk-icon-180-be61c7a71ccf37f253ddaf9fc1d6853246b36cd8a1307c9261f0c7229bb6d145.png",
       "role": "Runs GOV.UK One Login, GOV.UK Wallet and GOV.UK Chat in the GOV.UK app.",
       "markets": [
         "GB"
@@ -1210,7 +1210,7 @@
       "hq": "BR",
       "url": "https://www.serpro.gov.br",
       "homepage": "https://www.serpro.gov.br/",
-      "icon": "https://www.serpro.gov.br/favicon.ico",
+      "icon": "https://www.serpro.gov.br/++theme++serpro.portalserprotema/++resource++serpro.portalserprotema/img/capa/favico.png",
       "role": "Sells the Datavalid API that lets private apps check faces and personal data against official Brazilian records.",
       "markets": [
         "BR"
@@ -1239,7 +1239,7 @@
       "hq": "MX",
       "url": "https://www.gob.mx/atdt",
       "homepage": "https://www.gob.mx/",
-      "icon": null,
+      "icon": "https://www.gob.mx/resources/img/favicon.ico",
       "role": "Runs Llave MX and the Ventanilla 24/7 AI agent on gob.mx.",
       "markets": [
         "MX"
@@ -1268,7 +1268,7 @@
       "hq": "CL",
       "url": "https://digital.gob.cl",
       "homepage": "https://digital.gob.cl/",
-      "icon": "https://cms-dgd-prod.s3-us-west-2.amazonaws.com/static/favicon/apple-icon-57x57.png",
+      "icon": "https://static.digital.gob.cl/static/favicon/apple-icon-57x57.png",
       "role": "Runs ClaveÚnica and approves which private bodies may use it.",
       "markets": [
         "CL"
@@ -1296,7 +1296,7 @@
       "hq": "CO",
       "url": "https://www.registraduria.gov.co",
       "homepage": "https://www.registraduria.gov.co/",
-      "icon": "https://www.registraduria.gov.co/IMG/favicon.png",
+      "icon": "https://www.registraduria.gov.co/favicon.ico",
       "role": "Issues the Cédula Digital and lets certified operators check identities against its biometric database.",
       "markets": [
         "CO"
@@ -1464,13 +1464,13 @@
         "keycloak/keycloak"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 37551,
-        "contributors": 1972,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 38295,
+        "contributors": 2029,
+        "pushedAt": "2026-12-08",
         "archived": false,
-        "downloadsMonth": 1577117,
-        "dockerPulls": 19087844
+        "downloadsMonth": 1945405,
+        "dockerPulls": 20902230
       }
     },
     {
@@ -1486,13 +1486,13 @@
       ],
       "origin": "IN",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 39,
+        "asOf": "2026-12-09",
+        "stars": 44,
         "contributors": 61,
-        "pushedAt": "2026-10-27",
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 185501
+        "dockerPulls": 187914
       }
     },
     {
@@ -1507,17 +1507,17 @@
       ],
       "origin": "DE",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 782,
+        "asOf": "2026-12-09",
+        "stars": 791,
         "contributors": 20,
-        "pushedAt": "2026-10-14",
+        "pushedAt": "2026-12-01",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 12308
+        "dockerPulls": 14305
       }
     },
     {
-      "repo": "18F/identity-idp",
+      "repo": "GSA-TTS/identity-idp",
       "name": "Login.gov",
       "role": "The code behind Login.gov, the US government sign-in and identity check that agencies plug into with OpenID Connect or SAML.",
       "capabilities": [
@@ -1525,10 +1525,10 @@
       ],
       "origin": "US",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 594,
-        "contributors": 197,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 602,
+        "contributors": 200,
+        "pushedAt": "2026-12-09",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1543,10 +1543,10 @@
       ],
       "origin": "GB",
       "usage": {
-        "asOf": "2026-10-27",
+        "asOf": "2026-12-09",
         "stars": 19,
-        "contributors": 76,
-        "pushedAt": "2026-10-27",
+        "contributors": 74,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1560,10 +1560,10 @@
         "government.digital-id-api"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 229,
-        "contributors": 20,
-        "pushedAt": "2026-10-23",
+        "asOf": "2026-12-09",
+        "stars": 245,
+        "contributors": 21,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1587,12 +1587,12 @@
         }
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 493,
-        "contributors": 171,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 495,
+        "contributors": 174,
+        "pushedAt": "2026-12-08",
         "archived": false,
-        "downloadsMonth": 2159,
+        "downloadsMonth": 2739,
         "dockerPulls": null
       }
     },
@@ -1608,13 +1608,13 @@
       ],
       "origin": "EE",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 871,
-        "contributors": 106,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 883,
+        "contributors": 107,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 1418878
+        "dockerPulls": 1446703
       }
     },
     {
@@ -1626,10 +1626,10 @@
       ],
       "origin": "GB",
       "usage": {
-        "asOf": "2026-10-27",
+        "asOf": "2026-12-09",
         "stars": 16,
         "contributors": 31,
-        "pushedAt": "2026-10-27",
+        "pushedAt": "2026-12-07",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1649,13 +1649,13 @@
       ],
       "origin": "IN",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 55,
+        "asOf": "2026-12-09",
+        "stars": 58,
         "contributors": 35,
-        "pushedAt": "2026-10-26",
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 486108
+        "dockerPulls": 492523
       }
     },
     {
@@ -1670,13 +1670,13 @@
       ],
       "origin": "IN",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 27,
+        "asOf": "2026-12-09",
+        "stars": 28,
         "contributors": 55,
-        "pushedAt": "2026-10-27",
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 20772
+        "dockerPulls": 23233
       }
     },
     {
@@ -1688,10 +1688,10 @@
       ],
       "origin": "IN",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 74,
-        "contributors": 37,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 75,
+        "contributors": 41,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1706,10 +1706,10 @@
       ],
       "origin": "ES",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 345,
+        "asOf": "2026-12-09",
+        "stars": 350,
         "contributors": 38,
-        "pushedAt": "2026-10-23",
+        "pushedAt": "2026-11-27",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1724,7 +1724,7 @@
       ],
       "origin": "ES",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 47,
         "contributors": 13,
         "pushedAt": "2026-09-18",
@@ -1742,10 +1742,10 @@
       ],
       "origin": "FR",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 133,
         "contributors": 1,
-        "pushedAt": "2026-10-23",
+        "pushedAt": "2026-11-27",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1760,10 +1760,10 @@
       ],
       "origin": "FR",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 1605,
+        "asOf": "2026-12-09",
+        "stars": 1646,
         "contributors": 16,
-        "pushedAt": "2026-11-04",
+        "pushedAt": "2026-11-20",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1778,10 +1778,10 @@
       ],
       "origin": "FR",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 218,
-        "contributors": 42,
-        "pushedAt": "2026-11-04",
+        "asOf": "2026-12-09",
+        "stars": 224,
+        "contributors": 44,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1796,10 +1796,10 @@
       ],
       "origin": "CA",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 86,
+        "asOf": "2026-12-09",
+        "stars": 87,
         "contributors": 25,
-        "pushedAt": "2026-11-04",
+        "pushedAt": "2026-12-09",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1814,10 +1814,10 @@
       ],
       "origin": "CA",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 157,
         "contributors": 27,
-        "pushedAt": "2026-11-02",
+        "pushedAt": "2026-12-07",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1832,10 +1832,10 @@
       ],
       "origin": "CA",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 63,
         "contributors": 28,
-        "pushedAt": "2026-11-04",
+        "pushedAt": "2026-12-07",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1850,8 +1850,8 @@
       ],
       "origin": "JP",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 51,
+        "asOf": "2026-12-09",
+        "stars": 53,
         "contributors": 2,
         "pushedAt": "2026-04-06",
         "archived": false,
@@ -1868,10 +1868,10 @@
       ],
       "origin": "JP",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 273,
-        "contributors": 6,
-        "pushedAt": "2026-11-04",
+        "asOf": "2026-12-09",
+        "stars": 275,
+        "contributors": 7,
+        "pushedAt": "2026-12-03",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -1892,12 +1892,12 @@
       ],
       "origin": "US",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 7,
         "contributors": 19,
-        "pushedAt": "2026-10-25",
+        "pushedAt": "2026-12-07",
         "archived": false,
-        "downloadsMonth": 36329,
+        "downloadsMonth": 50284,
         "dockerPulls": null
       }
     }

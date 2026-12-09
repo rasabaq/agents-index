@@ -1825,7 +1825,7 @@
       "hq": "US",
       "url": "https://www.exploretock.com",
       "homepage": "https://www.exploretock.com/",
-      "icon": "https://www.exploretock.com/assets/favicon/v5/apple-touch-icon-57x57.png",
+      "icon": null,
       "role": "Supplies US reservation availability to Google AI Mode.",
       "markets": [
         "US"
@@ -1943,7 +1943,7 @@
       "hq": "NL",
       "url": "https://news.booking.com/bookingcom-is-making-car-rentals-easier-with-app-in-chatgpt/",
       "homepage": "https://www.booking.com/",
-      "icon": null,
+      "icon": "https://www.booking.com/favicon.ico",
       "role": "Runs a hotel search app inside ChatGPT and is a hotel partner for Google AI Mode checkout.",
       "markets": [
         "US",
@@ -2024,7 +2024,7 @@
       "hq": "CN",
       "url": "https://blog.google/products-and-platforms/products/search/book-travel-ai-mode/",
       "homepage": "https://www.trip.com/",
-      "icon": "https://www.trip.com/favicon.ico",
+      "icon": "https://www.trip.com/favicon64.png",
       "role": "Booking partner for hotel checkout inside Google AI Mode in the US.",
       "markets": [
         "US"
@@ -2052,7 +2052,7 @@
       "hq": "US",
       "url": "https://www.businesswire.com/news/home/20251217400178/en/DoorDash-Launches-Grocery-Shopping-App-Within-ChatGPT",
       "homepage": "https://www.doordash.com/",
-      "icon": null,
+      "icon": "https://www.doordash.com/favicon.ico",
       "role": "Runs a ChatGPT app that builds grocery carts from US retailers for checkout.",
       "markets": [
         "US"
@@ -2094,7 +2094,7 @@
       "hq": "CO",
       "url": "https://mobiletime.la/noticias/30/09/2025/rappi-asistente-ia-en-whatsapp/",
       "homepage": "https://www.rappi.com/",
-      "icon": "https://www.rappi.cl/pwa-icons/192x192.png",
+      "icon": "https://www.rappi.cl/apple-touch-icon.png",
       "role": "Announced a WhatsApp AI assistant and voice-note ordering for Colombia.",
       "markets": [
         "CO"
@@ -2139,7 +2139,7 @@
       "hq": "FR",
       "url": "https://iphonesoft.fr/2026/03/29/carrefour-debarque-chatgpt-courses-ia",
       "homepage": "https://www.carrefour.fr/",
-      "icon": "https://www.carrefour.fr/images/app_icons/apple-icon-180.png",
+      "icon": "https://www.carrefour.fr/favicon.ico",
       "role": "French grocer whose app in ChatGPT, live since March 2026, builds your grocery basket and picks delivery before you pay on carrefour.fr.",
       "markets": [
         "FR"
@@ -2153,7 +2153,7 @@
       "hq": "AU",
       "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-takes-the-hassle-out-of-the-weekly-shop-with-new-digi.html",
       "homepage": "https://www.woolworthsgroup.com.au/",
-      "icon": "https://www.woolworthsgroup.com.au/etc.clientlibs/wwg/clientlibs/clientlib-site/resources/images/icons/apple-touch-icon.png",
+      "icon": null,
       "role": "Its Gemini-powered Olive assistant builds meal plans and fills your grocery cart in the Woolworths app.",
       "markets": [
         "AU"
@@ -2174,10 +2174,10 @@
       ],
       "origin": "IN",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 162,
-        "contributors": 5,
-        "pushedAt": "2026-10-23",
+        "asOf": "2026-12-09",
+        "stars": 166,
+        "contributors": 6,
+        "pushedAt": "2026-11-09",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -2192,10 +2192,10 @@
       ],
       "origin": "IN",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 186,
-        "contributors": 4,
-        "pushedAt": "2026-05-01",
+        "asOf": "2026-12-09",
+        "stars": 193,
+        "contributors": 5,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -2210,10 +2210,10 @@
       ],
       "origin": "IN",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 2577,
-        "contributors": 247,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 2586,
+        "contributors": 269,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -2236,13 +2236,13 @@
         "osrm/osrm-backend"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 8177,
-        "contributors": 236,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 8279,
+        "contributors": 239,
+        "pushedAt": "2026-12-06",
         "archived": false,
-        "downloadsMonth": 8537,
-        "dockerPulls": 121793703
+        "downloadsMonth": 15503,
+        "dockerPulls": 121887246
       }
     },
     {
@@ -2262,13 +2262,13 @@
         "valhalla/valhalla"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 6378,
-        "contributors": 285,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 6526,
+        "contributors": 297,
+        "pushedAt": "2026-12-07",
         "archived": false,
-        "downloadsMonth": 13062,
-        "dockerPulls": 292227
+        "downloadsMonth": 61057,
+        "dockerPulls": 293766
       }
     },
     {
@@ -2280,10 +2280,10 @@
       ],
       "origin": "DE",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 6746,
-        "contributors": 145,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 6847,
+        "contributors": 146,
+        "pushedAt": "2026-12-07",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -2306,13 +2306,13 @@
         "fleetbase/fleetbase-api"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 4411,
+        "asOf": "2026-12-09",
+        "stars": 5108,
         "contributors": 28,
-        "pushedAt": "2026-10-27",
+        "pushedAt": "2026-12-08",
         "archived": false,
-        "downloadsMonth": 8810,
-        "dockerPulls": 71420
+        "downloadsMonth": 9802,
+        "dockerPulls": 95759
       }
     },
     {
@@ -2331,12 +2331,12 @@
         }
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 3814,
+        "asOf": "2026-12-09",
+        "stars": 3902,
         "contributors": 33,
-        "pushedAt": "2026-10-17",
+        "pushedAt": "2026-11-30",
         "archived": false,
-        "downloadsMonth": 6920,
+        "downloadsMonth": 6618,
         "dockerPulls": null
       }
     },
@@ -2356,12 +2356,12 @@
       ],
       "origin": "US",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 4985,
+        "asOf": "2026-12-09",
+        "stars": 4982,
         "contributors": 68,
-        "pushedAt": "2026-10-06",
+        "pushedAt": "2026-12-03",
         "archived": false,
-        "downloadsMonth": 3144295,
+        "downloadsMonth": 4320125,
         "dockerPulls": null
       }
     },
@@ -2380,12 +2380,12 @@
       ],
       "origin": "GB",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 60,
-        "contributors": 43,
-        "pushedAt": "2026-10-26",
+        "asOf": "2026-12-09",
+        "stars": 61,
+        "contributors": 47,
+        "pushedAt": "2026-12-04",
         "archived": false,
-        "downloadsMonth": 216143,
+        "downloadsMonth": 759278,
         "dockerPulls": null
       }
     },
@@ -2401,13 +2401,13 @@
       ],
       "origin": "IN",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 14452,
-        "contributors": 24,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 14590,
+        "contributors": 25,
+        "pushedAt": "2026-11-20",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 61918
+        "dockerPulls": 68355
       }
     },
     {
@@ -2421,13 +2421,13 @@
         "opentripplanner/opentripplanner"
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 2766,
-        "contributors": 280,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 2796,
+        "contributors": 291,
+        "pushedAt": "2026-12-09",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 1915637
+        "dockerPulls": 1950653
       }
     },
     {
@@ -2444,12 +2444,12 @@
         }
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 551,
-        "contributors": 5,
-        "pushedAt": "2026-08-06",
+        "asOf": "2026-12-09",
+        "stars": 573,
+        "contributors": 8,
+        "pushedAt": "2026-12-08",
         "archived": false,
-        "downloadsMonth": 6580,
+        "downloadsMonth": 20633,
         "dockerPulls": null
       }
     }

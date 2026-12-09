@@ -1654,7 +1654,7 @@
       "hq": "US",
       "url": "https://paypal.ai/",
       "homepage": "https://www.paypal.com/",
-      "icon": "https://www.paypalobjects.com/marketing/web/icons/monogram/pp64.png",
+      "icon": "https://www.paypal.com/favicon.ico",
       "role": "PayPal agentic commerce services power checkout inside Perplexity and Microsoft Copilot.",
       "markets": [
         "US"
@@ -1668,7 +1668,7 @@
       "hq": "AR",
       "url": "https://www.mercadopago.com.br/assistente-pessoal",
       "homepage": "https://www.mercadopago.com.br/",
-      "icon": "https://http2.mlstatic.com/frontend-assets/mp-web-navigation/ui-navigation/7.8.2/mercadopago/favicon.svg",
+      "icon": "https://http2.mlstatic.com/frontend-assets/mp-web-navigation/ui-navigation/7.9.0/mercadopago/favicon.svg",
       "role": "The Mago AI agent makes payments and transfers (including Pix in Brazil) for users after they confirm.",
       "markets": [
         "BR",
@@ -1758,7 +1758,7 @@
       "hq": "IN",
       "url": "https://razorpay.com/newsroom/razorpay-npci-and-openai-come-together-to-launch-agentic-payments-ushering-in-ai-driven-commerce-at-national-scale/",
       "homepage": "https://razorpay.com/",
-      "icon": null,
+      "icon": "https://framerusercontent.com/images/CU1m0xFonUl76ZeaW0IdkQ0M.png",
       "role": "Runs the Agentic Payments beta that lets ChatGPT pay merchants over UPI, and was one of the payment aggregators in Mastercard's Indian agent demo.",
       "markets": [
         "IN"
@@ -1879,12 +1879,12 @@
         }
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 6764,
-        "contributors": 369,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 6860,
+        "contributors": 413,
+        "pushedAt": "2026-12-08",
         "archived": false,
-        "downloadsMonth": 1153250,
+        "downloadsMonth": 2849393,
         "dockerPulls": null
       }
     },
@@ -1898,8 +1898,8 @@
       ],
       "origin": "US",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 3250,
+        "asOf": "2026-12-09",
+        "stars": 3297,
         "contributors": 19,
         "pushedAt": "2026-06-17",
         "archived": false,
@@ -1929,12 +1929,12 @@
         }
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 1976,
-        "contributors": 41,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 2123,
+        "contributors": 42,
+        "pushedAt": "2026-12-09",
         "archived": false,
-        "downloadsMonth": 100448,
+        "downloadsMonth": 116075,
         "dockerPulls": null
       }
     },
@@ -1952,12 +1952,12 @@
         }
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 188,
-        "contributors": 32,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 197,
+        "contributors": 33,
+        "pushedAt": "2026-12-09",
         "archived": false,
-        "downloadsMonth": 200334,
+        "downloadsMonth": 2091345,
         "dockerPulls": null
       }
     },
@@ -1979,12 +1979,12 @@
         }
       ],
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 1340,
+        "asOf": "2026-12-09",
+        "stars": 1368,
         "contributors": 90,
-        "pushedAt": "2026-10-14",
+        "pushedAt": "2026-12-07",
         "archived": false,
-        "downloadsMonth": 39858,
+        "downloadsMonth": 16725,
         "dockerPulls": null
       }
     },
@@ -2003,13 +2003,13 @@
       ],
       "origin": "IN",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 45421,
-        "contributors": 264,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 46186,
+        "contributors": 266,
+        "pushedAt": "2026-12-09",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 252503
+        "dockerPulls": 324234
       }
     },
     {
@@ -2024,13 +2024,13 @@
       ],
       "origin": "IN",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 231,
-        "contributors": 17,
-        "pushedAt": "2026-10-27",
+        "asOf": "2026-12-09",
+        "stars": 233,
+        "contributors": 20,
+        "pushedAt": "2026-12-08",
         "archived": false,
         "downloadsMonth": null,
-        "dockerPulls": 68953
+        "dockerPulls": 111377
       }
     },
     {
@@ -2042,10 +2042,10 @@
       ],
       "origin": "BR",
       "usage": {
-        "asOf": "2026-10-27",
-        "stars": 2992,
+        "asOf": "2026-12-09",
+        "stars": 3019,
         "contributors": 3,
-        "pushedAt": "2026-08-19",
+        "pushedAt": "2026-10-29",
         "archived": false,
         "downloadsMonth": null,
         "dockerPulls": null
@@ -2061,7 +2061,7 @@
       ],
       "origin": "ES",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 0,
         "contributors": 2,
         "pushedAt": "2026-09-15",
@@ -2085,12 +2085,12 @@
       ],
       "origin": "ES",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 7,
         "contributors": 1,
-        "pushedAt": "2026-10-02",
+        "pushedAt": "2026-12-02",
         "archived": false,
-        "downloadsMonth": 2948,
+        "downloadsMonth": 6465,
         "dockerPulls": null
       }
     },
@@ -2109,12 +2109,12 @@
       ],
       "origin": "JP",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 39,
         "contributors": 25,
         "pushedAt": "2026-06-05",
         "archived": false,
-        "downloadsMonth": 22355,
+        "downloadsMonth": 24306,
         "dockerPulls": null
       }
     },
@@ -2133,12 +2133,12 @@
       ],
       "origin": "JP",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 34,
         "contributors": 21,
         "pushedAt": "2026-06-16",
         "archived": false,
-        "downloadsMonth": 5185,
+        "downloadsMonth": 5540,
         "dockerPulls": null
       }
     },
@@ -2151,7 +2151,7 @@
       ],
       "origin": "AU",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 2,
         "contributors": 3,
         "pushedAt": "2026-02-23",
@@ -2175,12 +2175,12 @@
       ],
       "origin": "NG",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 56,
         "contributors": 5,
         "pushedAt": "2026-06-29",
         "archived": false,
-        "downloadsMonth": 256,
+        "downloadsMonth": 527,
         "dockerPulls": null
       }
     },
@@ -2199,12 +2199,12 @@
       ],
       "origin": "NG",
       "usage": {
-        "asOf": "2026-11-04",
-        "stars": 31,
+        "asOf": "2026-12-09",
+        "stars": 33,
         "contributors": 2,
         "pushedAt": "2026-10-21",
         "archived": false,
-        "downloadsMonth": 7518,
+        "downloadsMonth": 13682,
         "dockerPulls": null
       }
     },
@@ -2223,12 +2223,12 @@
       ],
       "origin": "US",
       "usage": {
-        "asOf": "2026-11-04",
+        "asOf": "2026-12-09",
         "stars": 49,
         "contributors": 15,
         "pushedAt": "2026-06-17",
         "archived": false,
-        "downloadsMonth": 33511,
+        "downloadsMonth": 45386,
         "dockerPulls": null
       }
     }
