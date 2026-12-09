@@ -149,17 +149,17 @@
               "type": "regulation"
             },
             {
-              "title": "Belvo rolls out Pix Automático",
-              "publisher": "The Paypers",
-              "url": "https://thepaypers.com/online-payments/belvo-rolls-out-pix-automatico--1274088",
-              "date": "2025-06",
-              "type": "news"
-            },
-            {
               "title": "Pluggy · Infraestrutura de Open Finance para o Brasil",
               "publisher": "Pluggy",
               "url": "https://pluggy.ai/",
               "date": "2026-10",
+              "type": "company"
+            },
+            {
+              "title": "Belvo lança Pix Automático com funcionalidades do Open Finance",
+              "publisher": "Belvo",
+              "url": "https://belvo.com/pt-br/blog/belvo-lanca-pix-automatico-open-finance/",
+              "date": "2025-06",
               "type": "company"
             }
           ]
