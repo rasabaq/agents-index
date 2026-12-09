@@ -920,7 +920,7 @@
         },
         "CO": {
           "status": "limited",
-          "note": "dale!, Grupo Aval's digital wallet, lets its customers pay utility and other bills they have enrolled in the app from its WhatsApp channel, and send Bre-B transfers there, since October 2026. It works only for dale! customers and enrolled bills, and only the press covers the bill payments so far. WhatsApp's own payments are still not offered in Colombia.",
+          "note": "dale!, Grupo Aval's digital wallet, lets its customers pay public and private utility bills they have already enrolled in the app, from its WhatsApp channel. Announced 6 October 2026, available 24/7. It works only for dale! customers with enrolled bills. Transfers through Bre-B were enabled from WhatsApp before this. WhatsApp's own payments are still not offered in Colombia. Only press coverage so far.",
           "evidence": [
             {
               "title": "dale! evoluciona su experiencia financiera en WhatsApp: ahora suma el pago de servicios públicos y privados",
@@ -1132,7 +1132,7 @@
         "NG": {
           "status": "limited",
           "gapReason": "pilot-only",
-          "note": "Paystack Index (early access, June 2026, Nigeria only) lets ChatGPT or Claude start payments for selected Zap users, but coverage does not say where the final approval happens. Payaza's Chat & Pay (April 2026) gives merchants a WhatsApp number where buyers pay in the chat, according to launch coverage; Payaza's own page was not opened. WhatsApp's own payments are not offered in Nigeria. We searched Paystack, Payaza and WhatsApp payments (Nov 2026); Paystack's site blocks scripts.",
+          "note": "Paystack Index is in early access, live in Nigeria only (June 2026). Users of ChatGPT, Claude or OpenClaw can ask the AI client to buy airtime or data, send money through Zap or order food from Chowdeck. Paystack curates the merchants. The payment happens inside the AI client, not in a WhatsApp chat with the business. Payaza's Chat & Pay (April 2026) gives merchants a WhatsApp number where buyers pay in the chat, according to launch coverage; Payaza's own page was not opened. WhatsApp's own payments are not offered in Nigeria. Paystack's site blocks scripts, so its own pages were not read.",
           "evidence": [
             {
               "title": "Paystack launches AI checkout Index",

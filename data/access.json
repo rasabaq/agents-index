@@ -947,7 +947,7 @@
         },
         "IN": {
           "status": "live",
-          "note": "Hindi is the most spoken language. Alexa+ has run in English, Hindi and Hinglish since September 2026 (free Early Access). The Gemini mobile app lists Hindi, and its connected apps, such as WhatsApp, Phone and Messages, work in every language and country of the mobile app. Chrome auto browse in India is English only.",
+          "note": "Alexa+ launched in India with English, Hindi and Hinglish support, free in Early Access since September 2026. The Gemini mobile app lists Hindi, and its connected apps, such as WhatsApp, Phone and Messages, work in every language and country of the mobile app. Chrome auto browse is available on desktop and Android for AI Pro and AI Ultra subscribers in India, but Gemini in Chrome on Android is initially in US-English and UK-English.",
           "evidence": [
             {
               "title": "Alexa+ launches in India",
@@ -1082,7 +1082,7 @@
         },
         "ES": {
           "status": "live",
-          "note": "Spanish is the main language. Alexa+ works in Spanish in Early Access since April 2026 and books tables through TheFork; the Gemini mobile app lists Spanish, and its connected apps such as Phone, Messages and WhatsApp follow the app's languages and countries. ChatGPT's TheFork app also takes bookings in Spanish.",
+          "note": "Spanish is the main language. Alexa+ works in Spanish in Early Access since April 2026 and books tables through TheFork. The Gemini mobile app lists Spanish, and its connected apps such as Phone, Messages and WhatsApp follow the app's languages and countries.",
           "evidence": [
             {
               "title": "Alexa+ ya disponible en España: la nueva generación de Alexa",
@@ -1157,7 +1157,7 @@
         },
         "CA": {
           "status": "live",
-          "note": "English and French are the main languages. Alexa+ is generally available in both English and French, and it books OpenTable tables and buys on Amazon. The Gemini mobile app lists French among its full-feature languages, and its connected apps such as WhatsApp, Phone and Messages work in every country and language of the mobile app.",
+          "note": "English and French are the main languages. Alexa+ is generally available in both English and French, and it books OpenTable tables and buys on Amazon. The Gemini mobile app lists French, and its connected apps, such as WhatsApp, Phone and Messages, work in every country and language of the mobile app.",
           "evidence": [
             {
               "title": "Alexa+ now available to everyone in Canada and free for Prime members",

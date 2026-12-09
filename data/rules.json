@@ -8,7 +8,7 @@
       "countries": {
         "US": {
           "status": "limited",
-          "note": "There is no federal AI law. Texas's Responsible AI Governance Act has applied since 1 January 2026. Colorado signed an automated decision-making law, SB 26-189, on 14 May 2026. Other states have their own AI rules. Executive Order 14365 (December 2025) tells federal agencies to challenge state AI laws. These are binding AI rules, but they cover specific harms and uses, not agents acting for you, so it counts as limited.",
+          "note": "There is no federal AI law. Texas's Responsible AI Governance Act has applied since 1 January 2026. Colorado's automated decision-making law, SB 26-189, became session law (chapter 131) effective 14 May 2026. Other states have their own AI rules. Executive Order 14365 (December 2025) tells federal agencies to challenge state AI laws. These are binding AI rules, but they cover specific harms and uses, not agents acting for you, so it counts as limited.",
           "gapReason": "no-rule",
           "evidence": [
             {
@@ -140,7 +140,7 @@
         },
         "MX": {
           "status": "none",
-          "note": "Mexico has no AI law and no binding AI rules. Congress has AI bills pending: a constitutional reform to let Congress legislate on AI (filed April 2026), a general AI law proposal from PRI deputies (June 2026) and a federal AI law bill (24 July 2026). Searched Congress records and Mexican press (Nov 2026): none has passed either chamber. The October 2026 gazette entry could not be opened, and the gazette site would not connect when we tried again in November 2026, so its date is not confirmed. As in Colombia, only lawmakers' proposals are pending, so it counts as none.",
+          "note": "Mexico has no AI law and no binding AI rules. Congress has AI bills pending: a constitutional reform proposal to let Congress legislate on AI (listed in the Chamber of Deputies gazette of 7 October 2026, submitted by a Morena deputy and referred to the Constitutional Points committee), a general AI law proposal from PRI deputies (June 2026) and a federal AI law bill (24 July 2026). Searched Congress records and Mexican press (Nov 2026): none has passed either chamber. Only lawmakers' proposals are pending, so it counts as none.",
           "gapReason": "no-rule",
           "confidence": "low",
           "evidence": [
@@ -155,7 +155,7 @@
         },
         "CL": {
           "status": "announced",
-          "note": "The AI bill (boletín 16821-19) passed the Chamber of Deputies in October 2025 and is in its second step in the Senate. It sorts AI systems by risk and gives oversight to the data protection agency. It passed one chamber but is not law yet, so it counts as announced.",
+          "note": "The AI bill (boletin 16821-19) passed the Chamber of Deputies in October 2025 and is in its second step in the Senate, where the committee issued its first report on 10 November 2026. It sorts AI systems by risk and gives oversight to the data protection agency. It passed one chamber but is not law yet, so it counts as announced.",
           "gapReason": "no-rule",
           "evidence": [
             {
@@ -294,7 +294,7 @@
         "AU": {
           "status": "none",
           "gapReason": "no-rule",
-          "note": "Australia has no AI law. The National AI Plan (December 2025) dropped the proposed mandatory guardrails and ruled out a standalone AI Act, relying on existing privacy, consumer and other laws.",
+          "note": "Australia has no AI law. The National AI Plan (December 2025) put the proposed mandatory guardrails on hold and will not introduce a standalone AI Act. It relies on existing privacy, consumer and other laws.",
           "evidence": [
             {
               "title": "Australia introduces a national AI plan: four things leaders need to know",
@@ -384,7 +384,7 @@
         },
         "ID": {
           "status": "none",
-          "note": "Indonesia has no AI law in force. The government's AI rules are still drafts: a presidential regulation on AI ethics dated 27 January 2026 was still a draft in June 2026, and the national AI roadmap was in public consultation in August 2025. The 2022 data protection law gives a right to object to decisions made only by automated processing (Article 10, per a search summary). It is a general data law. The official PDF had no readable text when we checked in November 2026, so confidence stays low.",
+          "note": "Indonesia has no AI law in force. The government's AI rules are still drafts. Two draft presidential regulations (on AI ethics, and on the 2026-2029 national AI roadmap) finished inter-ministry review on 5 May 2026 and were due to go to the President for signing (Komdigi, 6 May 2026). We did not find a signed version. The 2022 data protection law gives a right to object to decisions made only by automated processing (Article 10, per a search summary). It is a general data law. The official PDF had no readable text when we checked in November 2026, so confidence stays low.",
           "evidence": [
             {
               "title": "Draft presidential regulation on AI ethics (dated 27 January 2026)",
@@ -399,6 +399,13 @@
               "url": "https://www.fortuneidn.com/tech/komdigi-buka-konsultasi-publik-peta-jalan-ai-minta-masukan-hingga-22-agustus-00-6cmtl-l3dzfx",
               "date": "2025-08-11",
               "type": "news"
+            },
+            {
+              "title": "Bangun Tata Kelola AI yang Etis dan Bertanggung Jawab, Pemerintah Rampungkan Pembahasan RPerpres",
+              "publisher": "Kemkomdigi (JDIH)",
+              "url": "https://jdih.komdigi.go.id/berita/view/116",
+              "date": "2026-05-06",
+              "type": "regulation"
             }
           ],
           "gapReason": "no-rule",
@@ -482,14 +489,22 @@
         },
         "SA": {
           "status": "none",
-          "note": "We found no AI law in force in Saudi Arabia. SDAIA's AI Ethics Principles are guidance, and the Personal Data Protection Law covers personal data, not AI agents acting for users.",
-          "evidence": [],
+          "note": "We found no AI law in force in Saudi Arabia. SDAIA's AI Ethics Principles are guidance, and the Personal Data Protection Law covers personal data, not AI agents acting for users. SDAIA's laws and regulations index lists the PDPL and AI guidance documents (ethics principles, generative AI and deepfakes guidelines, AI adoption framework) and no AI-specific law.",
+          "evidence": [
+            {
+              "title": "SDAIA Laws & Regulations",
+              "publisher": "Saudi Data & AI Authority (SDAIA)",
+              "url": "https://sdaia.gov.sa/en/SDAIA/about/Pages/RegulationsAndPolicies.aspx",
+              "date": "2026-12-08",
+              "type": "regulation"
+            }
+          ],
           "gapReason": "no-rule",
           "confidence": "low"
         },
         "ZA": {
           "status": "limited",
-          "note": "South Africa has no AI law in force, and its draft national AI policy was withdrawn in April 2026. But section 20 of the Electronic Communications and Transactions Act already covers automated electronic agents that form contracts for a party, so it reaches AI agents acting for users in part. We read section 20 on acts.co.za, which presumes a party using an electronic agent is bound. We did not read the definition of 'electronic agent', so the AI point stays flagged.",
+          "note": "South Africa has no AI law in force. Its draft national AI policy was released in April 2026 for public comment and was withdrawn by late May 2026 after it was found to cite fictitious references; a revised draft is targeted for public comment in January 2027. But section 20 of the Electronic Communications and Transactions Act already covers automated electronic agents that form contracts for a party, so it reaches AI agents acting for users in part. We read section 20 on acts.co.za, which presumes a party using an electronic agent is bound. We did not read the definition of 'electronic agent', so the AI point stays flagged.",
           "evidence": [
             {
               "title": "Electronic Communications and Transactions Act 2002, section 20: Automated transactions",
@@ -639,7 +654,7 @@
         },
         "BR": {
           "status": "limited",
-          "note": "Brazil's consumer code gives seven days to withdraw from a distance purchase (Article 49, checked on the Planalto site in November 2026). The central bank's Pix refund scheme (MED) returns money after fraud or a bank error. The MED guide v4.3 covers fraud and payment-provider failures, and its table of contents shows no case for a purchase that went wrong. Version 4.4 (in force from 1 September and 26 October 2026) was not read. No rule names agents, so the flag stays.",
+          "note": "Brazil's consumer code gives seven days to withdraw from a distance purchase (Article 49, checked on the Planalto site in November 2026). The central bank's Pix refund scheme (MED) returns money after fraud or a bank error. The MED guide, version 4.4, covers fraud, payment-provider failures and Pix Automatico errors; its table of contents shows no case for a purchase that went wrong. The guide's effective dates were not checked. No rule names agents, so the flag stays.",
           "gapReason": "no-rule",
           "confidence": "low",
           "evidence": [
@@ -661,7 +676,7 @@
         },
         "MX": {
           "status": "limited",
-          "note": "Condusef, the national commission that protects users of financial services, says a bank must credit a charge you do not recognize while it investigates for up to 45 days. Press reports of Condusef's guidance disagree on the credit time (about 48 hours, or the second business day), so the cell stays limited and the flag stays. The Condusef page would not load in our fetch in November 2026. A search snippet of it confirms the 45-day investigation. Searches found no rule on online authentication, so that claim is removed. The consumer protection law (LFPC) covers online sales. None of it names agents, and an agent's order is one you asked for.",
+          "note": "Condusef, the national commission that protects users of financial services, says that after a complaint about an unrecognized charge the bank generally must credit the amount within 48 hours, and its investigation can take up to 45 days. Searches found no rule on online authentication, so that claim is removed. The consumer protection law (LFPC) covers online sales. None of it names agents, and an agent's order is one you asked for.",
           "gapReason": "no-rule",
           "confidence": "low",
           "evidence": [
@@ -719,7 +734,7 @@
         "ES": {
           "status": "limited",
           "gapReason": "no-rule",
-          "note": "Spanish law (Real Decreto-ley 19/2018, article 45) makes the bank refund payments you did not authorize, and the consumer law gives a 14-day right to withdraw from online purchases. Neither mentions agents. The EU's new payment rules (PSD3 and the Payment Services Regulation), agreed in November 2025, are not yet applying and do not mention agents either.",
+          "note": "Spanish law (Real Decreto-ley 19/2018, article 45) makes the bank refund payments you did not authorize, and the consumer law gives a 14-day right to withdraw from online purchases. Neither mentions agents. The EU's payment services regulation and amended PSD2, provisionally agreed by the Council and Parliament on 27 November 2025 and not yet adopted, are not yet applying. The Council's press release does not mention agents.",
           "evidence": [
             {
               "title": "Real Decreto-ley 19/2018, de servicios de pago (PSD2 in Spain: payment initiation and account information services; article 45 refunds unauthorised payments)",
@@ -984,7 +999,7 @@
         },
         "KE": {
           "status": "none",
-          "note": "We found no Kenyan rule that clearly covers purchases an AI agent makes for you. A 2025 analysis says Kenya has no set duty to refund mobile money payments, and the Central Bank's 2025 inclusion strategy only committed to drafting a refund policy. We could not confirm the Consumer Protection Act 2012 or any final Central Bank rules.",
+          "note": "We found no Kenyan rule that clearly covers purchases an AI agent makes for you. A 2025 analysis says Kenya has no set duty to refund mobile money payments. The Central Bank of Kenya is laying groundwork for a fraud compensation framework within the National Financial Inclusion Strategy 2025–2028, targeting rollout in 2026; whether refunds would be compulsory is still open. We could not confirm the Consumer Protection Act 2012 or any final Central Bank rules.",
           "evidence": [
             {
               "title": "CBK digital fraud compensation plan mobile money",
