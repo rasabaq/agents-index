@@ -104,15 +104,8 @@
         },
         "MX": {
           "status": "limited",
-          "note": "OpenAI's release notes (10 August 2026) say ChatGPT reservations are available globally with OpenTable, but they do not name Mexico. An OpenTable release from July 2025 says its Mexico Concierge then only answered questions. Google AI Mode booking has not launched in Mexico, and no OpenTable or OpenAI page we could open confirms Mexican restaurants.",
+          "note": "OpenTable Concierge in Mexico, launched July 2025, answers diners' questions and helps them choose a restaurant. It does not book the table: OpenTable says it will be able to make reservations for the diner in future. The diner still completes the booking, so this is limited (assist-only). Google's April 2026 AI Mode booking expansion did not include Mexico. The ChatGPT OpenTable claim in the earlier note could not be checked, so it was removed.",
           "evidence": [
-            {
-              "title": "ChatGPT release notes (OpenTable reservations available globally)",
-              "publisher": "OpenAI",
-              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-              "date": "2026-08-10",
-              "type": "company"
-            },
             {
               "title": "OpenTable lanza Concierge, impulsado por IA generativa",
               "publisher": "OpenTable (PR Newswire Mexico)",
@@ -121,7 +114,8 @@
               "type": "company"
             }
           ],
-          "confidence": "low"
+          "confidence": "low",
+          "gapReason": "assist-only"
         },
         "CL": {
           "status": "none",
@@ -332,17 +326,16 @@
         },
         "SG": {
           "status": "live",
-          "note": "ChatGPT helps you find open tables on OpenTable. OpenAI's release notes (10 August 2026) say reservations are available globally with OpenTable, but they do not name Singapore, and we could not open OpenTable's Singapore site to confirm local listings. We found no booking agent for Chope or Google AI Mode in Singapore.",
+          "note": "Grab's AI Assistant is live for users in Singapore. It finds restaurants and can confirm a table reservation in one chat, according to Grab's own product page. Google's AI Mode restaurant booking was also listed for Singapore in April 2026 by 9to5Google (news; no Google Singapore page was opened). No ChatGPT OpenTable booking could be confirmed for Singapore, so that claim was removed.",
           "evidence": [
             {
-              "title": "ChatGPT release notes (restaurant reservations with OpenTable, Resy and Yelp)",
-              "publisher": "OpenAI",
-              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-              "date": "2026-08-10",
-              "type": "company"
+              "title": "Google AI Mode redesign (agentic booking in 8 new markets incl. Singapore)",
+              "publisher": "9to5Google",
+              "url": "https://9to5google.com/2026/04/10/google-ai-mode-redesign/",
+              "date": "2026-04-10",
+              "type": "news"
             }
-          ],
-          "confidence": "low"
+          ]
         },
         "ID": {
           "status": "announced",
@@ -396,7 +389,7 @@
         },
         "NL": {
           "status": "limited",
-          "note": "TheFork's app inside ChatGPT is listed for the Netherlands in a 22 December 2025 Forbes España article, and it takes restaurant reservations inside the chat. We could not open a TheFork page to confirm this. Other reports give different launch dates, so this is limited.",
+          "note": "TheFork's app inside ChatGPT is listed for the Netherlands in a 22 December 2025 Forbes España article, and it takes restaurant reservations inside the chat. We could not open a TheFork page to confirm this. Other reports give different launch dates, so this is limited. Forbes España (22 December 2025) lists the Netherlands (Holanda) among the markets where TheFork's ChatGPT app is available.",
           "evidence": [
             {
               "title": "TheFork apuesta por la IA para hacer reservas en restaurantes a través de ChatGPT",
@@ -444,19 +437,17 @@
           "confidence": "low"
         },
         "ZA": {
-          "status": "none",
-          "note": "OpenAI's release notes (10 August 2026) say ChatGPT reservations are available globally with OpenTable, but do not name South Africa. We found no proof that South African restaurants are on OpenTable. We found no Eat Out or other local booking agent.",
+          "status": "live",
+          "note": "Google's AI Mode in Search now books restaurant tables in South Africa, announced by Google's South Africa blog on 13 April 2026. No local booking agent was found. The ChatGPT OpenTable claim could not be verified, so it was removed.",
           "evidence": [
             {
-              "title": "Restaurant reservations findable in chat with OpenTable, Resy and Yelp (release notes summary)",
-              "publisher": "releases.sh",
-              "url": "https://releases.sh/release/rel_KXqfnr8PTtwmVrlJiDWYG-restaurant-reservations-findable-in-chat-with-opentable-resy-yelp",
-              "date": "2026-08-10",
-              "type": "news"
+              "title": "Booking restaurants in South Africa has just got easier with AI in Search",
+              "publisher": "Google",
+              "url": "https://blog.google/intl/en-africa/booking-restaurants-in-south-africa-has-just-got-easier-with-ai-in-search/",
+              "date": "2026-04-13",
+              "type": "company"
             }
-          ],
-          "gapReason": "not-launched",
-          "confidence": "low"
+          ]
         },
         "KE": {
           "status": "none",
@@ -1457,7 +1448,7 @@
         },
         "KR": {
           "status": "announced",
-          "note": "Kakao said on 6 August 2026 that its KakaoTalk AI agent will let users order Coupang Eats food inside the chat, but it gave no launch date. A September 2026 report still describes it as in preparation, and we found no launch notice. We found no live Korean food, grocery or ride-hailing agent.",
+          "note": "Kakao said on 6 August 2026 that it will pursue an agent-to-agent link with Coupang Eats, so KakaoTalk can suggest menus and take orders and payment. No launch date or live user report was found, so this stays announced. The source is Korean press; no Kakao or Coupang Eats page was opened.",
           "evidence": [
             {
               "title": "[컨콜 종합] '사상 최대 실적' 카카오 \"카톡에서 AI로 쿠팡이츠 배달\"⋯커머스 강화 전략",
@@ -1471,7 +1462,7 @@
         },
         "SG": {
           "status": "limited",
-          "note": "Grab's AI Assistant is available to users in Singapore, according to Grab's own page (8 April 2026). It helps with quick reorders and with finding new food, and it queues a ride reminder. Ride booking through it is still in development. The page does not say the assistant places food orders itself.",
+          "note": "Grab's AI Assistant is available to users in Singapore, according to Grab's own page (8 April 2026). It helps with quick reorders and with finding new food, and it queues a ride reminder. Ride booking through it is still in development. The page does not say the assistant places food orders itself. Grab's own story says the assistant is available to users in Singapore and works as a food delivery assistant for quick reorders.",
           "evidence": [
             {
               "title": "Grab AI Assistant (GrabX 2026)",
