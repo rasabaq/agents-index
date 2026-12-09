@@ -96,9 +96,9 @@
           "note": "No AI agent that books a doctor was found: Practo, Apollo 24|7, Tata 1mg and Eka Care book through ordinary apps. A Ringg AI case study says its voice agent takes Practo's booking calls. Practo has not confirmed this, so the cell stays none (searched Nov 2026)."
         },
         "BR": {
-          "status": "none",
+          "status": "announced",
           "gapReason": "not-launched",
-          "note": "No AI agent that books a doctor was found: no Doctoralia booking agent has launched here, and the SUS WhatsApp pilot only confirms or moves visits, with no AI named.",
+          "note": "No AI agent that books a doctor was found in Brazil. Docplanner said in March 2026 that it plans to expand its Noa Booking AI phone agent to Brazil, with no launch date given. No Brazilian Noa Booking page was opened. The SUS WhatsApp pilot only confirms or moves visits, with no AI named.",
           "evidence": [
             {
               "title": "SUS ganha marcação de consultas pelo WhatsApp; como vai funcionar e quando começa?",
@@ -106,8 +106,16 @@
               "url": "https://canaltech.com.br/apps/sus-ganha-marcacao-de-consultas-pelo-whatsapp-como-vai-funcionar-e-quando-comeca",
               "date": "2026-09-01",
               "type": "news"
+            },
+            {
+              "title": "Docplanner expands patient access with voice AI agent powered by Twilio (plans to expand Noa Booking to Spain and Brazil)",
+              "publisher": "Twilio",
+              "url": "https://www.twilio.com/en-us/press/releases/docplanner-expands-patient-access-with-voice-ai-agent-powered-by",
+              "date": "2026-03-24",
+              "type": "company"
             }
-          ]
+          ],
+          "confidence": "low"
         },
         "MX": {
           "status": "none",
@@ -159,7 +167,7 @@
         "FR": {
           "status": "limited",
           "gapReason": "not-launched",
-          "note": "Doctolib's AI phone assistant answers patient calls at any hour and writes the appointment straight into the practice calendar, starting with GPs and dentists that pay for it, with other specialties due by the end of 2026. We found no patient-side booking agent from Doctolib in production.",
+          "note": "Doctolib's AI phone assistant answers patients' calls and can book appointments into the practice calendar. It rolled out first to GPs and dentists, with other specialties due by the end of 2026. Doctolib's October 2026 community post says the assistant now asks booking questions by phone, and does not book when an answer blocks the visit. We found no separate patient booking app from Doctolib.",
           "evidence": [
             {
               "title": "Fini les appels sans réponse chez le médecin grâce à l'assistant intelligent de Doctolib",
@@ -167,6 +175,13 @@
               "url": "https://www.clubic.com/actualite-589885-fini-les-appels-sans-reponse-chez-le-medecin-grace-a-l-assistant-intelligent-de-doctolib.html",
               "date": "2025-12-03",
               "type": "news"
+            },
+            {
+              "title": "Assistant téléphonique : Découvrez les nouvelles fonctionnalités d'octobre 2026",
+              "publisher": "Doctolib Communauté",
+              "url": "https://community.doctolib.fr/t/assistant-telephonique-decouvrez-les-nouvelles-fonctionnalites-doctobre-2026/205281",
+              "date": "2026-10-26",
+              "type": "company"
             }
           ]
         },
@@ -300,7 +315,7 @@
               "title": "Halodoc perkenalkan AIDA, AI Doctor Assistant untuk memberdayakan layanan kesehatan dan dokter Indonesia",
               "publisher": "Halodoc",
               "url": "https://www.halodoc.com/artikel/halodoc-perkenalkan-aida-ai-doctor-assistant-untuk-memberdayakan-layanan-kesehatan-dan-dokter-indonesia",
-              "date": "2025-08-21",
+              "date": "2025-08-28",
               "type": "company"
             }
           ],
@@ -621,7 +636,7 @@
               "title": "Halodoc perkenalkan AIDA, AI Doctor Assistant untuk memberdayakan layanan kesehatan dan dokter Indonesia",
               "publisher": "Halodoc",
               "url": "https://www.halodoc.com/artikel/halodoc-perkenalkan-aida-ai-doctor-assistant-untuk-memberdayakan-layanan-kesehatan-dan-dokter-indonesia",
-              "date": "2025-08-21",
+              "date": "2025-08-28",
               "type": "company"
             }
           ],
@@ -774,7 +789,7 @@
         "IN": {
           "status": "limited",
           "confidence": "low",
-          "note": "ICICI Lombard launched an AI voice agent in 2022 to tell customers the status of their claims. A 2026 Business Today piece says its bots answer about 70% of inbound calls, but no source says the agent still gives health claim status. No other insurer was confirmed: nothing customer-facing was found at Star Health or ACKO (searched Nov 2026).",
+          "note": "ICICI Lombard's voice agent for tracking claim status was announced in September 2022. Its release says the agent helps customers seeking claim status for health and motor policies. A 2026 Business Today piece says 70% of inbound calls go to a bot or WhatsApp chatbot, but it does not name health claim status. Nothing customer-facing was found at Star Health or ACKO (searched Nov 2026). Kept at limited, low, because no 2026 source confirms the health claim agent is running.",
           "evidence": [
             {
               "title": "ICICI Lombard and Skit.ai partner to launch an AI-powered digital voice agent to track claim status",
@@ -850,7 +865,7 @@
         },
         "FR": {
           "status": "limited",
-          "note": "Alan's AI health companion Mo is live for over 500,000 members in France (Q1 2026 letter). The letter says Mo \"understands your coverage\", but it does not say Mo shows reimbursements or claim status. Alan's Nov 2024 article describes Mo as a health-advice assistant. ameliBot, the public insurer's chatbot, exists, but ameli.fr blocked our fetch and its AI features and refund tracking are not confirmed.",
+          "note": "Alan's AI health companion, Mo, is live for over 500,000 members in France, per Alan's Q1 2026 letter. The letter says Mo \"understands your coverage\", but it does not say Mo shows reimbursements or claim status. Alan's Nov 2024 article describes Mo as a health-advice assistant. ameliBot, the public insurer's chatbot, is not confirmed: ameli.fr blocked our fetch.",
           "evidence": [
             {
               "title": "Alan - 2026 Q1 Letter to shareholders (Mo live for 500k+ members in France)",
