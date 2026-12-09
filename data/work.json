@@ -373,7 +373,7 @@
         },
         "ZA": {
           "status": "limited",
-          "note": "No big South African job board has an agent that applies for you: Pnet and CareerJunction show no such feature, and LoopCV does not search South African boards. A small app, Career Agent, said in July 2025 that it sends applications for paying users when a listing has a contact email; otherwise you apply by hand. We could not confirm that it still runs. A November 2026 search found no newer report on Career Agent.",
+          "note": "A job-search app built by one developer at Stellenbosch, reported in July 2025, searches for jobs, matches them to the user's CV and sends applications itself when the listing has a contact e-mail. It is a news report and its availability is unclear, so it stays limited.",
           "evidence": [
             {
               "title": "Stellenbosch PhD student's app applies for jobs while users sleep",
@@ -634,9 +634,9 @@
           ]
         },
         "JP": {
-          "status": "none",
+          "status": "announced",
           "gapReason": "not-launched",
-          "note": "We found no Japanese payroll or HR product whose AI agent runs payroll or files a form on its own. freee said in June 2026 that it is building AI agents into its accounting and HR services, but it named no live payroll agent, and Money Forward and SmartHR showed none.",
+          "note": "freee, a Japanese accounting and HR cloud, is building AI agent functions into its service, according to a June 2026 briefing reported by IT Leaders (Impress). The AI agent functions are still being implemented, so nothing is usable yet.",
           "evidence": [
             {
               "title": "freee, AIエージェント機能の実装を推進",
@@ -658,7 +658,7 @@
         "AU": {
           "status": "limited",
           "gapReason": "assist-only",
-          "note": "Employment Hero's HeroForce (launched in Australia, April 2026) uses Hero AI to process payroll in seconds. It flags anomalies for the business to approve, and Employment Hero says a payroll agent is still in development. We found no Xero or MYOB agent that runs payroll. Xero's JAX covers reconciliation and reporting, and Xero Payroll (powered by Gusto) was announced for US customers only. MYOB's AI covers bookkeeping and BAS; the only payroll agent we found was Beryl, a third-party product.",
+          "note": "Employment Hero's HeroAI has two live agents: an HR Agent that gives policy-aware guidance and a Recruitment Agent that screens candidates and runs AI-led interviews. Its Payroll Agent is still in development, so people still run payroll and file the HR steps themselves. Xero's JAX agents are for accounting, not payroll, and are no longer cited for this cell.",
           "evidence": [
             {
               "title": "HeroForce: AI fixing Australian employment complexity and tax",
@@ -666,16 +666,8 @@
               "url": "https://employmenthero.com/news/heroforce-ai-fixing-australian-employment-complexity-tax/",
               "date": "2026-04-21",
               "type": "company"
-            },
-            {
-              "title": "Xero Announces New AI Innovations for Small Businesses and Accountants at Xerocon US",
-              "publisher": "Xero",
-              "url": "https://www.xero.com/ca/media-releases/new-ai-innovations-xerocon-denver/",
-              "date": "2026-08-20",
-              "type": "company"
             }
-          ],
-          "confidence": "low"
+          ]
         },
         "NG": {
           "status": "none",
@@ -751,10 +743,10 @@
           "confidence": "low"
         },
         "NL": {
-          "status": "announced",
+          "status": "none",
           "gapReason": "not-launched",
           "confidence": "low",
-          "note": "SD Worx runs AI payroll agents for small-business payroll teams in Belgium, with human experts checking the work. It says agents for the Netherlands are being developed, with no launch date, so Dutch small businesses cannot use one yet.",
+          "note": "SD Worx's June 2026 press release describes a multi-agent payroll AI that is being rolled out to Belgian SME payroll teams after pilot testing. It does not name the Netherlands, so no Dutch rollout is confirmed.",
           "evidence": [
             {
               "title": "SD Worx introduces agentic AI payroll to enhance customer engagement",
@@ -820,8 +812,7 @@
         "KE": {
           "status": "limited",
           "gapReason": "assist-only",
-          "confidence": "low",
-          "note": "PaySpace's Kenya product includes AI Assist, which answers payroll questions in plain language for employees and payroll admins. It does not run payroll or file PAYE returns with the KRA, so a person still does the last step.",
+          "note": "PaySpace's Kenya page says its AI Assist tool is built into every edition. It is an assistant, not an agent that runs payroll or files forms unaided, so the person still completes the task.",
           "evidence": [
             {
               "title": "PaySpace Kenya: AI Assist",
@@ -833,10 +824,17 @@
           ]
         },
         "AR": {
-          "status": "none",
-          "note": "We found no payroll or HR agent for small businesses in Argentina. Searches for Xubio, Tango and Bejerman, the local payroll software, turned up no AI agent that runs payroll.",
-          "evidence": [],
-          "gapReason": "not-launched",
+          "status": "limited",
+          "note": "Employ's NÓMINAS IA is an AI agent that runs salary processing from start to finish in Argentina, generating payslips, according to its own October 2026 article. The article says businesses can try it at payroll.employ.digital and buy it with a 30-day refund. The page says the agent supports (acompaña) signing and sending, not that it sends payslips on its own, and the only source is Employ's own article, so the cell stays Limited with low confidence.",
+          "evidence": [
+            {
+              "title": "NÓMINAS IA EMPLOY: el primer liquidador de sueldos con inteligencia artificial en Argentina",
+              "publisher": "Employ",
+              "url": "https://employ.digital/articulos/nominas-ia-primer-liquidador-sueldos-argentina",
+              "date": "2026-10-26",
+              "type": "company"
+            }
+          ],
           "confidence": "low"
         }
       }
