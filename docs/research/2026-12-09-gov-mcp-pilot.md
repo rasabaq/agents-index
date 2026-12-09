@@ -27,7 +27,7 @@ In each country, which MCP servers let an AI agent use a government service, and
 | MX | cfdi, mexico, curp, imss, infonavit, sat-mx, sat-mexico, rfc |
 | IN | aadhaar, digilocker, gst, gstn, incometax, income-tax-india, india, uidai, epfo, umang, mca21 |
 
-The run found 2,477 candidates (CL 475, BR 942, MX 380, IN 680). A keyword pre-filter kept the 787 that name an agency or the country. The exact pre-filter regex was not saved, so this step cannot be rerun as is; the 787 kept groups are in `gov-mcp/raw-labels.json`.
+The run found 2,477 candidates (CL 475, BR 942, MX 380, IN 680). A keyword pre-filter (`gov-mcp/prefilter.mjs`) kept the candidates whose name or description names an agency or the country, and grouped them by repo: 787 groups (CL 83, BR 415, MX 72, IN 217). Rerun over the same `candidates.json`, it reproduces exactly the 787 groups in `gov-mcp/raw-labels.json`, none missing and none extra. `candidates.json` (1 MB) is not committed; a new `collect.mjs` run returns a newer set.
 
 ## Labels and rules
 
@@ -56,7 +56,7 @@ This check added one label, `sandbox-only`: a server that files only against a t
 | `iamafsheenn/itcguard-coderelay5` (IN) | act | sandbox-only | Hackathon prototype on a sandbox |
 | FOX NF-e (BR) | act | read | Its site says a person approves the transmission in the portal; the MCP server prepares the note |
 | `thiagopatzdorf/nota-aberta` (BR) | act | public-data | The app issues NFS-e, but its MCP server has 4 read-only tax calculator tools |
-| `DeHor-Labs/mcp-fiscal-brasil` (BR) | public-data | act | `manifestar_nfe` sends the recipient's manifest event to SEFAZ with the company's A1 certificate, production by default |
+| `DeHor-Labs/mcp-fiscal-brasil` (BR) | public-data | act | `manifestar_nfe` sends the recipient's manifest event to SEFAZ with the company's A1 certificate. The certificate tools are opt-in; the README's `NFE_AMBIENTE` setting defaults to `producao` |
 | `nwerp/…`, `johnmasieroad/…`, `nikolasdehor/mcp-fiscal-brasil` (BR) | 3 publishers | 1 (DeHor-Labs) | Copies of the DeHor-Labs repo, or its old name |
 | `bperezpereira/mcp`, `Wasabil-llc/wasabil-claude-plugin` (CL) | 2 publishers | 1 (Wasabil) | Both connect to `mcp.wasabil.com` |
 | `nso-india/esankhyiki-mcp` (IN) | missing | public-data | Added by hand; published by the agency |
@@ -100,7 +100,7 @@ A server that logs in with the user's own tax password is a risk to that user. T
 
 - The registry search matches names only, and GitHub search returns 50 results per term. A server whose name and description avoid every term is missed; the MoSPI server is one example.
 - PyPI has no search API, so Python-only servers are found only through GitHub.
-- The pre-filter regex was not saved.
+- Two servers file only against a test system and are left out of the counts: `vishnu27597/gstr1-mcp-server` (GSTR-1 on the GST sandbox) and `iamafsheenn/itcguard-coderelay5` (a hackathon prototype). Either becomes act if it points at the live system; the monthly snapshot should check them.
 - `public-data` and `own-account-read` records were labeled by helpers. Only the act records, the registry flag, four mcp-dir servers and the two junter1989k-ai repos were checked by hand.
 - A server counts when it exists and is maintained. We did not measure installs or use.
 
@@ -109,6 +109,7 @@ A server that logs in with the user's own tax password is a risk to that user. T
 | File | What it holds |
 | --- | --- |
 | `gov-mcp/collect.mjs` | The search over the registry, npm and GitHub |
+| `gov-mcp/prefilter.mjs` | The keyword pre-filter and grouping rule; run it to compare with `raw-labels.json` |
 | `gov-mcp/SPEC.md` | The labeling rules the helpers followed |
 | `gov-mcp/raw-labels.json` | The 787 helper-labeled groups, noise included |
 | `gov-mcp/corrections.json` | The hand checks: label and group changes, each with a reason |

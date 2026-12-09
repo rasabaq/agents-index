@@ -1672,7 +1672,7 @@
     "evidence": "manifestar_nfe sends the recipient manifest event to SEFAZ via NFeRecepcaoEvento with the company A1 certificate; NFE_AMBIENTE defaults to producao.",
     "group": "DeHor-Labs",
     "checkedByHand": true,
-    "correction": "manifestar_nfe sends the recipient's manifest event to SEFAZ with the company's A1 certificate (production by default). Was public-data.",
+    "correction": "manifestar_nfe sends the recipient's manifest event to SEFAZ with the company's A1 certificate. The certificate tools are opt-in; NFE_AMBIENTE defaults to producao. Was public-data.",
     "registryName": "io.github.DeHor-Labs/mcp-fiscal-brasil",
     "registryMatch": "repo"
   },
