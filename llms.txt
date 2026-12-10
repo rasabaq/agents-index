@@ -28,6 +28,7 @@ The data is plain JSON on this site. Start with `data/meta.json`: it lists the c
 - [adoption.json](https://agentindex.art/data/adoption.json): how many people use AI in each country (Microsoft, Anthropic). Context only, never scored
 - [assistants.json](https://agentindex.art/data/assistants.json): which agent features of the big AI assistants (Alexa+, Gemini, Claude, ChatGPT) work in each country, with the same cells. It has its own `asOf`. A country with no cell is not checked yet. Never scored
 - [gov-mcp.json](https://agentindex.art/data/gov-mcp.json): open-source MCP servers that let an agent use a government service in Chile, Brazil, Mexico and India, counted by builder, with how the ones that act for you log in. Frozen at its `collectedAt` date. Never scored
+- [agent-rules.json](https://agentindex.art/data/agent-rules.json): what companies' own terms, statements and court filings say about third-party AI agents (blocks or allows, how far the rule reaches, what kind of text it is), each with an exact quote and its source. Never scored
 
 ## Method and code
 

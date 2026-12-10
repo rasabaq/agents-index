@@ -7,6 +7,7 @@ import { checkCrew } from '../src/crew.js';
 import { checkAdoption } from '../src/adoption.js';
 import { checkAssistants } from '../src/assistants.js';
 import { checkGovMcp } from '../src/gov-mcp.js';
+import { checkAgentRules } from '../src/agent-rules.js';
 
 const read = async (name) => JSON.parse(await readFile(new URL(`../data/${name}.json`, import.meta.url), 'utf8'));
 
@@ -17,6 +18,8 @@ const adoption = await read('adoption');
 const assistants = await read('assistants');
 // Government MCP servers in the pilot countries (data/gov-mcp.json): cards on the countries page, never scored.
 const gov = await read('gov-mcp');
+// Company rules on AI agents (data/agent-rules.json): cards on the companies page, never scored.
+const rules = await read('agent-rules');
 const categories = await Promise.all(meta.categories.map((c) => read(c.id).catch(() => ({ category: c.id, capabilities: [] }))));
 // The errands (src/errands.js) name capabilities by id, so a renamed capability shows here too. The themes
 // (THEMES in src/observatory.js) name categories, so a new category shows here until it is in one.
@@ -29,6 +32,7 @@ const errors = [
   ...checkAdoption(meta, adoption),
   ...checkAssistants(meta, assistants),
   ...checkGovMcp(meta, gov),
+  ...checkAgentRules(meta, rules),
 ];
 
 if (errors.length) {

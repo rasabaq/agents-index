@@ -417,3 +417,23 @@
   .repos td.num { margin-top: 4px; text-align: left; }
   .repos td.num::before { content: attr(data-label); display: block; font: 500 9px/1.4 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
 }
+
+/* Data cards: black 3:4 cards with a diagram in each, used by "Agents and the state" (countries page) and "Rules on
+   agents" (companies page). Drawn by src/cards.js. Animated dots stop when the system asks for reduced motion. */
+.dc-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+@media (max-width: 1100px) { .dc-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .dc-cards { grid-template-columns: 1fr; gap: 16px; } }
+.dc-card { position: relative; display: flex; flex-direction: column; min-height: 500px; border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px; background: #000; overflow: hidden; }
+.dc-card::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(255, 255, 255, 0.07) 1px, transparent 1.4px); background-size: 9px 9px; mask-image: linear-gradient(180deg, transparent 0, #000 40%, #000 80%, transparent); pointer-events: none; }
+.dc-head { position: relative; display: flex; justify-content: space-between; gap: 12px; padding: 22px 22px 0; }
+.dc-head h3 { margin: 0; font: 400 22px/1.15 var(--font); letter-spacing: -0.01em; color: var(--ink); text-wrap: balance; }
+.dc-i { padding-top: 4px; font: 400 12px/1 var(--mono); color: var(--muted); }
+.dc-sub { position: relative; margin: 8px 0 0; padding: 0 22px; font-size: 14px; line-height: 1.4; color: var(--ink-2); }
+.dc-viz { position: relative; flex: 1; display: flex; align-items: center; justify-content: center; padding: 14px; }
+.dc-viz svg { width: 100%; height: auto; overflow: visible; }
+.dc-viz svg text { font-family: var(--font); }
+.dc-foot { position: relative; display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; margin: 0; padding: 0 22px 18px; font: 400 10.5px/1.4 var(--mono); color: var(--muted); }
+.dc-foot span:first-child { white-space: nowrap; }
+.dc-foot span:last-child { text-align: right; }
+.dc-foot a { color: var(--ink-2); }
+@media (prefers-reduced-motion: reduce) { .dc-move { display: none; } }
