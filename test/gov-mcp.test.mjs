@@ -46,5 +46,5 @@ test('the card titles follow the data', () => {
   const html = govCards(gov, { CL: 'Chile', BR: 'Brazil', MX: 'Mexico', IN: 'India' });
   assert.equal((html.match(/class="gm-card/g) ?? []).length, 6);
   assert.match(html, /Folio 18342/);
-  assert.match(html, /not a full count/);
+  assert.match(html, /None in Chile, Brazil or Mexico. Not a full count/);
 });

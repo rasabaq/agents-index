@@ -24,7 +24,8 @@ const gov = {
     IN: { short: 'GSTN', long: 'the GST network' },
   },
   countries: summarize(labeled, PILOT),
-  // Quoted from the README of the server, word for word (checked 2026-12-09).
+  // The turns are quoted word for word from the server's README (read 2026-12-09); the caption and chips are ours,
+  // and each says only what the README says (it asks for a "sí" before issuing; it stores your RUT and clave).
   example: {
     name: 'TopKreativa/sii-boletas-mcp',
     url: 'https://github.com/TopKreativa/sii-boletas-mcp',
