@@ -1,0 +1,18 @@
+[
+  {
+    "key": "gh:nso-india/esankhyiki-mcp",
+    "country": "IN",
+    "label": "public-data",
+    "publisher": "nso-india",
+    "repoUrl": "https://github.com/nso-india/esankhyiki-mcp",
+    "agency": "MoSPI (National Statistics Office)",
+    "services": ["eSankhyiki official statistics"],
+    "lastCommit": "2026-12-09",
+    "stale": false,
+    "login": "none",
+    "inRegistry": false,
+    "evidence": "Published by the agency itself: PIB release 2224472, 'NSO Launches MCP Server to Make Government Data AI Ready' (beta, seven datasets).",
+    "agencyPublished": true,
+    "foundBy": "hand"
+  }
+]

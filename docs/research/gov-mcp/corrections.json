@@ -1,0 +1,203 @@
+{
+  "gh:albertomarturelo/sii": {
+    "checked": true
+  },
+  "https://www.npmjs.com/package/@facturador-mcp-sii.cl/mcp": {
+    "checked": true,
+    "set": {
+      "group": "Facturador Pulsando",
+      "login": "provider"
+    }
+  },
+  "gh:notzeiro/sharkpos-api-ejemplos": {
+    "checked": true,
+    "set": {
+      "group": "SharkPOS",
+      "login": "provider"
+    }
+  },
+  "gh:bperezpereira/mcp": {
+    "checked": true,
+    "set": {
+      "group": "Wasabil",
+      "login": "provider"
+    },
+    "reason": "Same provider as Wasabil-llc/wasabil-claude-plugin: both connect to mcp.wasabil.com. Counted once."
+  },
+  "gh:pabloreyespo/sii-mcp": {
+    "checked": true
+  },
+  "gh:crilam/mcp-sii": {
+    "checked": true
+  },
+  "gh:kss-develop/ia-erp-claude-plugin": {
+    "checked": true,
+    "set": {
+      "group": "IA ERP",
+      "login": "provider"
+    },
+    "registry": "cl.ia-erp/ia-erp",
+    "reason": "The plugin points at mcp.ia-erp.cl/mcp, the remote of cl.ia-erp/ia-erp, which lists no repo; matched by hand."
+  },
+  "gh:wasabil-llc/wasabil-claude-plugin": {
+    "checked": true,
+    "set": {
+      "group": "Wasabil",
+      "login": "provider"
+    },
+    "registry": "com.wasabil/mcp",
+    "reason": "Same provider as bperezpereira/mcp: both connect to mcp.wasabil.com (com.wasabil/mcp in the registry). Counted once."
+  },
+  "gh:topkreativa/sii-boletas-mcp": {
+    "checked": true
+  },
+  "gh:admnwk/rustnf": {
+    "checked": true
+  },
+  "gh:brasilnfe/brasilnfe-mcp": {
+    "checked": true,
+    "set": {
+      "login": "provider"
+    }
+  },
+  "https://www.foxnfe.com.br": {
+    "checked": true,
+    "set": {
+      "label": "own-account-read",
+      "evidence": "Site: the MCP server reads notes and prepares them; a person approves the transmission in the portal."
+    },
+    "reason": "The FOX NF-e site says the MCP server reads notes and prepares them, and a person approves the transmission in the portal. The agent does not submit."
+  },
+  "gh:cmendezs/mcp-nfe-br": {
+    "checked": true
+  },
+  "gh:m190/usefulapi-mcp": {
+    "checked": true,
+    "reason": "A hosted bundle of many MCP servers; its NFe.io and Focus NFe servers issue and cancel notes through those providers.",
+    "set": {
+      "login": "provider"
+    }
+  },
+  "https://www.npmjs.com/package/@codespar/mcp-nfe-io": {
+    "checked": true,
+    "set": {
+      "login": "provider"
+    }
+  },
+  "https://www.npmjs.com/package/@codespar/mcp-focus-nfe": {
+    "checked": true,
+    "set": {
+      "login": "provider"
+    }
+  },
+  "gh:corvo-technology/corvo-nfse": {
+    "checked": true
+  },
+  "https://emissaoja.com.br/emitir-nota-fiscal-por-ia": {
+    "checked": true,
+    "reason": "Issues and cancels NFS-e at the Emissor Nacional with the company's CNPJ and Emissor Nacional password, stored by emissaoja."
+  },
+  "https://notas.arquivix.com/pt/docs/mcp": {
+    "checked": true,
+    "set": {
+      "login": "provider"
+    }
+  },
+  "gh:cleitonleonel/nfse_manager": {
+    "checked": true,
+    "reason": "Its README says 'Servidor MCP Oficial': official for its own app, not published by the government."
+  },
+  "gh:saviski/nfse-nacional-mcp": {
+    "checked": true
+  },
+  "gh:caffdigitalplatform/fiscal-nfe-nfse": {
+    "checked": true
+  },
+  "gh:mauricio-tonny/nfse-nacional-local": {
+    "checked": true,
+    "reason": "Act by cancellation only: it queries and cancels NFS-e in production, with a local password prompt."
+  },
+  "gh:andrebassi/nfse-digital": {
+    "checked": true
+  },
+  "gh:dehor-labs/mcp-fiscal-brasil": {
+    "checked": true,
+    "set": {
+      "label": "own-account-act",
+      "group": "DeHor-Labs",
+      "login": "digital-certificate",
+      "evidence": "manifestar_nfe sends the recipient manifest event to SEFAZ via NFeRecepcaoEvento with the company A1 certificate; NFE_AMBIENTE defaults to producao."
+    },
+    "reason": "manifestar_nfe sends the recipient's manifest event to SEFAZ with the company's A1 certificate. The certificate tools are opt-in; NFE_AMBIENTE defaults to producao. Was public-data."
+  },
+  "gh:nikolasdehor/mcp-fiscal-brasil": {
+    "checked": true,
+    "set": {
+      "label": "own-account-act",
+      "group": "DeHor-Labs",
+      "login": "digital-certificate",
+      "evidence": "manifestar_nfe sends the recipient manifest event to SEFAZ via NFeRecepcaoEvento with the company A1 certificate; NFE_AMBIENTE defaults to producao."
+    },
+    "reason": "Old name of DeHor-Labs/mcp-fiscal-brasil (GitHub redirects). Counted once with it. Was public-data."
+  },
+  "gh:nwerp/mcp-fiscal-brasil": {
+    "checked": true,
+    "set": {
+      "group": "DeHor-Labs"
+    },
+    "reason": "A copy of DeHor-Labs/mcp-fiscal-brasil (its README carries mcp-name io.github.DeHor-Labs/mcp-fiscal-brasil). Counted once with it."
+  },
+  "gh:johnmasieroad/mcp-fiscal-brasil": {
+    "checked": true,
+    "set": {
+      "group": "DeHor-Labs"
+    },
+    "reason": "A copy of DeHor-Labs/mcp-fiscal-brasil (same README). Counted once with it."
+  },
+  "gh:linikers/nfe-brasil": {
+    "checked": true,
+    "reason": "Built on DeHor-Labs/mcp-fiscal-brasil but published and extended separately (WhatsApp bot); counted as its own publisher."
+  },
+  "gh:stackin-io/stackin-mcp-plugin": {
+    "checked": true,
+    "set": {
+      "login": "provider"
+    }
+  },
+  "gh:thiagopatzdorf/nota-aberta": {
+    "checked": true,
+    "set": {
+      "label": "public-data",
+      "evidence": "MCP exposes 4 read-only tools: calcular_cbs_ibs, tabelas_cbs_ibs, aliquotas_referencia, versao_motor."
+    },
+    "reason": "The app issues NFS-e, but its MCP server has 4 read-only tax calculator tools. The agent cannot issue through MCP."
+  },
+  "gh:timbrix/mcp": {
+    "checked": true,
+    "registry": "mx.timbrix/mcp",
+    "reason": "Listed in the registry as mx.timbrix/mcp under another repo (Timbrix/timbrix-platform), so the exact repo match misses it; matched by hand.",
+    "set": {
+      "login": "provider"
+    }
+  },
+  "gh:vishnu27597/gstr1-mcp-server": {
+    "checked": true,
+    "set": {
+      "label": "sandbox-only"
+    },
+    "reason": "Files GSTR-1 only against the GST sandbox, not the live GST portal."
+  },
+  "gh:iamafsheenn/itcguard-coderelay5": {
+    "checked": true,
+    "set": {
+      "label": "sandbox-only"
+    },
+    "reason": "A hackathon prototype that runs against a sandbox."
+  },
+  "gh:junter1989k-ai/india-invoice-mcp": {
+    "reason": "Not verifiable: the repo returns 404 and the endpoint inv-in.wishpool.app did not answer on 2026-12-09. Registry text claims IRN generation; the lower class stays."
+  },
+  "gh:junter1989k-ai/mexico-invoice-mcp": {
+    "reason": "Not verifiable: the repo returns 404 and the endpoint inv-mx.wishpool.app did not answer on 2026-12-09. Registry text claims CFDI through Facturapi; the lower class stays."
+  }
+}
