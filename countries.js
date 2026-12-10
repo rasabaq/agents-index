@@ -266,6 +266,7 @@ function renderGov() {
   if (!gov) return;
   const names = Object.fromEntries(meta.countries.map((c) => [c.code, c.name]));
   $('[data-gov]').innerHTML = govCards(gov, names);
+  $('[data-gov-date]').textContent = gov.collectedAt;
   $('#state').hidden = false;
 }
 

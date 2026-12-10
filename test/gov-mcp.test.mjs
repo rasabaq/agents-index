@@ -33,7 +33,7 @@ test('logins that do not add up, unknown countries and a late date are errors', 
   const bad = structuredClone(gov);
   bad.countries.CL.actLogin.provider = 5;
   bad.countries.XX = bad.countries.MX;
-  bad.checked = '2099-01-01';
+  bad.collectedAt = '2099-01-01';
   const errors = checkGovMcp(meta, bad);
   assert.ok(errors.some((e) => /CL: the logins add up to 9, not the 8/.test(e)));
   assert.ok(errors.some((e) => /unknown country "XX"/.test(e)));

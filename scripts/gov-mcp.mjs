@@ -12,7 +12,9 @@ const PILOT = ['CL', 'BR', 'MX', 'IN'];
 
 const gov = {
   about: 'Open-source MCP servers that let an AI agent use a government service, counted by builder (unique publisher), for the pilot countries. Context beside the index: it never changes a score.',
-  checked: '2026-12-09',
+  // The day the candidates were collected and labeled (the pilot report's date). The counts stay frozen at this
+  // date while asOf in meta.json moves with the weekly updates, so the page shows it next to the numbers.
+  collectedAt: '2026-12-09',
   report: 'docs/research/2026-12-09-gov-mcp-pilot.md',
   // The government systems the servers that act for you reach: a short name for the diagram, a long one for the text.
   agency: {

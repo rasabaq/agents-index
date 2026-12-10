@@ -1,6 +1,6 @@
 {
   "about": "Open-source MCP servers that let an AI agent use a government service, counted by builder (unique publisher), for the pilot countries. Context beside the index: it never changes a score.",
-  "checked": "2026-12-09",
+  "collectedAt": "2026-12-09",
   "report": "docs/research/2026-12-09-gov-mcp-pilot.md",
   "agency": {
     "CL": {

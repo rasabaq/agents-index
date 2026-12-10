@@ -41,8 +41,8 @@ export function checkGovMcp(meta, gov) {
   const errors = [];
   const where = 'gov-mcp.json';
   if (!gov) return [`${where}: missing`];
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(gov.checked ?? '')) errors.push(`${where}: "checked" must be a YYYY-MM-DD date`);
-  else if (gov.checked > meta.asOf) errors.push(`${where}: "checked" ${gov.checked} is after asOf ${meta.asOf}`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(gov.collectedAt ?? '')) errors.push(`${where}: "collectedAt" must be a YYYY-MM-DD date`);
+  else if (gov.collectedAt > meta.asOf) errors.push(`${where}: "collectedAt" ${gov.collectedAt} is after asOf ${meta.asOf}`);
   if (!gov.about || !gov.report) errors.push(`${where}: needs "about" and "report"`);
   const codes = meta.countries.map((c) => c.code);
   for (const [code, c] of Object.entries(gov.countries ?? {})) {
@@ -161,7 +161,7 @@ function chat(ex) {
 export function govCards(gov, names) {
   n = 0;
   const rows = Object.entries(gov.countries).map(([code, c]) => ({ code, name: names[code] ?? code, ...c }));
-  const src = `Checked ${gov.checked}`;
+  const src = `Counted ${gov.collectedAt}`;
   const out = [];
   for (const r of rows.filter((x) => x.act >= 5).sort((a, b) => a.act - b.act)) {
     const top = topDoor(r.actLogin);
