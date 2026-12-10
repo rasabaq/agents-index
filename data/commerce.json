@@ -203,7 +203,7 @@
         "CL": {
           "status": "limited",
           "gapReason": "assist-only",
-          "note": "Jumbo's WhatsApp AI (since June 2026, in Santiago and the Valparaiso Region, per press) builds a grocery cart in the chat, but you confirm and pay on jumbo.cl or in its app, as Jumbo's own page says. Gemini lists Chile for shopping, but its Buy button needs Google Pay agentic checkout (US and Australia only). Copilot Checkout is US-only, and Alexa+ is not in Chile. No ChatGPT or Perplexity checkout for Chile was found.",
+          "note": "Jumbo's WhatsApp AI (started in the Santiago region; nationwide from Arica to Puerto Montt since July 2026, per Cencosud) builds a grocery cart in the chat, but you confirm and pay on jumbo.cl or in its app, as Jumbo's own page says. Gemini lists Chile for shopping, but its Buy button needs Google Pay agentic checkout (US and Australia only). Copilot Checkout is US-only, and Alexa+ is not in Chile. No ChatGPT or Perplexity checkout for Chile was found.",
           "evidence": [
             {
               "title": "Use agentic checkout with Google Pay",
@@ -231,6 +231,13 @@
               "publisher": "Jumbo",
               "url": "https://www.jumbo.cl/oferta/compra-whatsapp",
               "date": "2026-06",
+              "type": "company"
+            },
+            {
+              "title": "Cencosud potencia la experiencia de Jumbo mediante WhatsApp",
+              "publisher": "Cencosud",
+              "url": "https://www.cencosud.com/centro-de-medios/supermercados/cencosud-potencia-la-experiencia-de-jumbo-mediante-whatsapp",
+              "date": "2026-07-15",
               "type": "company"
             },
             {
@@ -1000,13 +1007,20 @@
         "CL": {
           "status": "limited",
           "gapReason": "assist-only",
-          "note": "Jumbo (Cencosud) has a WhatsApp AI that builds a grocery cart. Jumbo's own page (checked Nov 2026) says the order is confirmed and paid on jumbo.cl or in its app. Press reports say it covers Santiago and the Valparaiso Region; Jumbo's page names no area. Searched Falabella, Ripley, Lider and Mercado Libre Chile (Nov 2026): no buying agent found. Alexa+ is not in Chile.",
+          "note": "Jumbo (Cencosud) has a WhatsApp AI that builds a grocery cart. Jumbo's own page (checked Nov 2026) says the order is confirmed and paid on jumbo.cl or in its app. Cencosud says it covers the country from Arica to Puerto Montt (July 2026). Searched Falabella, Ripley, Lider and Mercado Libre Chile (Nov 2026): no buying agent found. Alexa+ is not in Chile.",
           "evidence": [
             {
               "title": "Compras JUMBO por WhatsApp",
               "publisher": "Jumbo",
               "url": "https://www.jumbo.cl/oferta/compra-whatsapp",
               "date": "2026-06",
+              "type": "company"
+            },
+            {
+              "title": "Cencosud potencia la experiencia de Jumbo mediante WhatsApp",
+              "publisher": "Cencosud",
+              "url": "https://www.cencosud.com/centro-de-medios/supermercados/cencosud-potencia-la-experiencia-de-jumbo-mediante-whatsapp",
+              "date": "2026-07-15",
               "type": "company"
             },
             {
