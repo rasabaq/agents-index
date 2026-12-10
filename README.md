@@ -52,10 +52,12 @@ The site has no build step and no dependencies. Node 20 or later runs the checks
 | `data/meta.json` | Countries, categories and the `asOf` date |
 | `data/adoption.json` | How many people use AI in each country, from Microsoft and Anthropic. Shown beside the index, never scored |
 | `data/assistants.json` | Which agent features of the big AI assistants work in each country, with its own `asOf`. Shown on the countries page, never scored |
+| `data/gov-mcp.json` | Government MCP servers in the pilot countries, counted by builder, written by `scripts/gov-mcp.mjs` from `docs/research/gov-mcp/labeled.json`. Shown on the countries page, never scored |
 | `data/<category>.json` | Capabilities, the status in each country with sources, and the companies that enable them |
 | `src/observatory.js` | Scoring and validation, shared by the site and Node |
 | `src/adoption.js` | Checks `data/adoption.json`, ranks the countries on it, and writes the "agents vs people" sentence |
 | `src/assistants.js` | Checks `data/assistants.json`: the same cell rules as the category files |
+| `src/gov-mcp.js` | Counts `labeled.json` into `data/gov-mcp.json`, checks it, and draws the "Agents and the state" cards |
 | `src/feed.js`, `src/csv.js` | What changed, one row per move for the home page; and every cell as a CSV file for the footer's Download CSV |
 | `src/errands.js`, `src/icons.js` | The everyday errands (the checks each step uses) and the twelve pixel icons, one per category |
 | `docs/methodology.md` | How the data is collected and scored |

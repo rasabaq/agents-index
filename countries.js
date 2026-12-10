@@ -6,6 +6,7 @@ import { ERRANDS, BUSINESS_ERRANDS } from './src/errands.js';
 import { pix } from './src/icons.js';
 import { data, getJson } from './data.js';
 import { useRanks, useLine, fmtUse } from './src/adoption.js';
+import { govCards } from './src/gov-mcp.js';
 import { liveCount } from './src/assistants.js';
 import { $, esc, flag, chip, logo, wireLogos, wireNav, wireCsv, fmtDate, scrollBehavior } from './ui.js';
 import { openDetail, openFeatureDetail, siteOf } from './detail.js';
@@ -16,7 +17,7 @@ const ORDER = Object.keys(STATUSES);
 let meta, categories, site, ranking, byCode, companies, code;
 // adoption: how many people use AI in each country (data/adoption.json); assistants: the big assistants' agent
 // features by country (data/assistants.json). Either is null when it did not load.
-let adoption, assistants;
+let adoption, assistants, gov;
 
 // One country's cells in category order, as { cap, cell } pairs.
 const cellsOf = (c) => categories.flatMap((cat) => cat.capabilities.map((cap) => ({ cap: site.capIndex[cap.id], cell: cap.countries[c] })));
@@ -257,11 +258,23 @@ function show(next) {
   if (scrollY > top) scrollTo({ top, behavior: 'instant' });
 }
 
+// A hash that names an element on the page (#state), not a country.
+const isAnchor = (hash) => /^#[a-z][a-z-]*$/.test(hash) && !!document.getElementById(hash.slice(1));
+
+// Agents and the state (data/gov-mcp.json): shown only when the file loads.
+function renderGov() {
+  if (!gov) return;
+  const names = Object.fromEntries(meta.countries.map((c) => [c.code, c.name]));
+  $('[data-gov]').innerHTML = govCards(gov, names);
+  $('#state').hidden = false;
+}
+
 function wire() {
   // The rail links change the hash, which adds a history entry, so back and forward work. A link to a country we do
   // not track keeps the one on show; either way the URL gets the code in capitals. Going to another country closes
   // the detail.
   addEventListener('hashchange', () => {
+    if (isAnchor(location.hash)) return;
     const asked = readHash(location.hash).country;
     const next = byCode[asked] ? asked : code;
     if (location.hash !== writeHash(next)) history.replaceState(null, '', writeHash(next));
@@ -295,19 +308,23 @@ wireCsv(data);
 wireLogos();
 try {
   // adoption.json and assistants.json are extra: if one fails to load, the page still works without its block.
-  [{ meta, categories }, adoption, assistants] = await Promise.all([data, getJson('adoption').catch(() => null), getJson('assistants').catch(() => null)]);
+  [{ meta, categories }, adoption, assistants, gov] = await Promise.all([data, getJson('adoption').catch(() => null), getJson('assistants').catch(() => null), getJson('gov-mcp').catch(() => null)]);
   useCategoryWords(meta.categories);
   site = siteOf(meta, categories);
   ({ ranking, byCode } = site);
   companies = mergeCompanies(categories);
   // Same start as the home page: the link, else the visitor's own country, else the United States.
   code = startCountry(meta.countries.map((c) => c.code), location.hash, navigator.languages ?? [navigator.language], Intl.DateTimeFormat().resolvedOptions().timeZone);
-  if (location.hash !== writeHash(code)) history.replaceState(null, '', writeHash(code));
+  // A link to a section of the page (#state) keeps its hash, so a reload or a shared link lands there again.
+  const anchor = isAnchor(location.hash);
+  if (!anchor && location.hash !== writeHash(code)) history.replaceState(null, '', writeHash(code));
   document.querySelectorAll('[data-asof]').forEach((el) => (el.textContent = fmtDate(meta.asOf)));
   renderRail();
   renderProfile();
+  renderGov();
   centrePill();
   wire();
+  if (anchor) document.getElementById(location.hash.slice(1)).scrollIntoView();
 } catch (err) {
   $('main').insertAdjacentHTML('afterbegin', `<p class="wrap error">Could not load the data (${esc(err.message)}). Serve the folder over HTTP, for example with <code>npm start</code>.</p>`);
 }

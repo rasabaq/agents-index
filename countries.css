@@ -266,3 +266,28 @@
 @media (max-width: 380px) {
   .p-legend { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; justify-items: start; }
 }
+
+/* Agents and the state (data/gov-mcp.json): six cards, black on the page, a diagram in each. Outside the score. */
+.gm .gm-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+@media (max-width: 1100px) { .gm .gm-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .gm .gm-cards { grid-template-columns: 1fr; gap: 16px; } }
+.gm-card { position: relative; display: flex; flex-direction: column; min-height: 500px; border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px; background: #000; overflow: hidden; }
+.gm-card::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(255, 255, 255, 0.07) 1px, transparent 1.4px); background-size: 9px 9px; mask-image: linear-gradient(180deg, transparent 0, #000 40%, #000 80%, transparent); pointer-events: none; }
+.gm-head { position: relative; display: flex; justify-content: space-between; gap: 12px; padding: 22px 22px 0; }
+.gm-head h3 { margin: 0; font: 400 22px/1.15 var(--font); letter-spacing: -0.01em; color: var(--ink); text-wrap: balance; }
+.gm-i { padding-top: 4px; font: 400 12px/1 var(--mono); color: var(--muted); }
+.gm-sub { position: relative; margin: 8px 0 0; padding: 0 22px; font-size: 14px; line-height: 1.4; color: var(--ink-2); }
+.gm-viz { position: relative; flex: 1; display: flex; align-items: center; justify-content: center; padding: 14px; }
+.gm-viz svg { width: 100%; height: auto; overflow: visible; }
+.gm-viz svg text { font-family: var(--font); }
+.gm-foot { position: relative; display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; margin: 0; padding: 0 22px 18px; font: 400 10.5px/1.4 var(--mono); color: var(--muted); }
+.gm-foot span:last-child { text-align: right; }
+.gm-foot a { color: var(--ink-2); }
+.gm-chat { display: flex; flex-direction: column; gap: 9px; width: 100%; font-size: 13px; }
+.gm-bub { max-width: 86%; margin: 0; padding: 9px 12px; border-radius: 14px; line-height: 1.35; }
+.gm-bub.you { align-self: flex-end; border: 1px solid #2a2b38; border-bottom-right-radius: 4px; background: #17181f; }
+.gm-bub.ai { align-self: flex-start; border: 1px solid #23242f; border-bottom-left-radius: 4px; background: #0b0c13; color: #ddd; }
+.gm-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.gm-chip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px; border: 1px solid #33343f; border-radius: 999px; font-size: 11.5px; color: #ccc; }
+.gm-chip i { width: 7px; height: 7px; border-radius: 50%; }
+@media (prefers-reduced-motion: reduce) { .gm-move { display: none; } }

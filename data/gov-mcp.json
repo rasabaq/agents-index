@@ -1,0 +1,117 @@
+{
+  "about": "Open-source MCP servers that let an AI agent use a government service, counted by builder (unique publisher), for the pilot countries. Context beside the index: it never changes a score.",
+  "checked": "2026-12-09",
+  "report": "docs/research/2026-12-09-gov-mcp-pilot.md",
+  "agency": {
+    "CL": {
+      "short": "SII",
+      "long": "the SII"
+    },
+    "BR": {
+      "short": "Fisco",
+      "long": "SEFAZ, the Receita Federal or a city NFS-e system"
+    },
+    "MX": {
+      "short": "SAT",
+      "long": "the SAT"
+    },
+    "IN": {
+      "short": "GSTN",
+      "long": "the GST network"
+    }
+  },
+  "countries": {
+    "CL": {
+      "act": 8,
+      "read": 1,
+      "publicData": 27,
+      "actServers": 9,
+      "actLogin": {
+        "user-password": 4,
+        "digital-certificate": 0,
+        "provider": 4,
+        "agency-api": 0
+      },
+      "statePublished": []
+    },
+    "BR": {
+      "act": 16,
+      "read": 5,
+      "publicData": 48,
+      "actServers": 20,
+      "actLogin": {
+        "user-password": 1,
+        "digital-certificate": 10,
+        "provider": 5,
+        "agency-api": 0
+      },
+      "statePublished": []
+    },
+    "MX": {
+      "act": 1,
+      "read": 1,
+      "publicData": 13,
+      "actServers": 1,
+      "actLogin": {
+        "user-password": 0,
+        "digital-certificate": 0,
+        "provider": 1,
+        "agency-api": 0
+      },
+      "statePublished": []
+    },
+    "IN": {
+      "act": 0,
+      "read": 0,
+      "publicData": 25,
+      "actServers": 0,
+      "actLogin": {
+        "user-password": 0,
+        "digital-certificate": 0,
+        "provider": 0,
+        "agency-api": 0
+      },
+      "statePublished": [
+        {
+          "publisher": "nso-india",
+          "label": "public-data",
+          "url": "https://github.com/nso-india/esankhyiki-mcp",
+          "agency": "MoSPI (National Statistics Office)"
+        }
+      ]
+    }
+  },
+  "example": {
+    "name": "TopKreativa/sii-boletas-mcp",
+    "url": "https://github.com/TopKreativa/sii-boletas-mcp",
+    "caption": "A Chilean server issues a real SII receipt from a chat. It asks before each one, but it logs in with your tax password.",
+    "turns": [
+      {
+        "who": "you",
+        "text": "Emite una boleta por 3 cafés de $3.000, pagados con transferencia."
+      },
+      {
+        "who": "agent",
+        "text": "Revisé con el SII: boleta afecta, 3 × Café a $3.000, total $9.000, transferencia. ¿La emito?"
+      },
+      {
+        "who": "you",
+        "text": "Sí."
+      },
+      {
+        "who": "agent",
+        "text": "✅ Boleta emitida. Folio 18342 · Total $9.000 · PDF guardado en Boletas SII."
+      }
+    ],
+    "chips": [
+      {
+        "text": "your RUT and tax password",
+        "tone": "risk"
+      },
+      {
+        "text": "never issues without your \"sí\"",
+        "tone": "safe"
+      }
+    ]
+  }
+}
