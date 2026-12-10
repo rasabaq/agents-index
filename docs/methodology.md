@@ -113,6 +113,11 @@ Rules:
 
 We dropped two features: ChatGPT agent (OpenAI retired it for ChatGPT Work and its cloud browser) and ChatGPT Instant Checkout (OpenAI moved checkout to merchant apps in March 2026). `npm run validate` checks the file.
 
+
+## Agents and the state
+
+`data/gov-mcp.json` counts the open-source MCP servers that let an agent use a government service, in the pilot countries (Chile, Brazil, Mexico and India). It counts builders (unique publishers), not servers, and splits them three ways: the server acts for you (files or issues something), reads your account, or reads public data only. For the servers that act, it also records how they log in: your own password, the company's digital certificate, a private provider, or access the agency issues for agents. The method, the search terms and every label are in `docs/research/2026-12-09-gov-mcp-pilot.md`; `scripts/gov-mcp.mjs` writes the counts from `docs/research/gov-mcp/labeled.json`. The countries page shows them as cards under "Agents and the state". They never change a score.
+
 ## Known limits
 
 - Availability changes every week. Each dataset carries an `asOf` date.
