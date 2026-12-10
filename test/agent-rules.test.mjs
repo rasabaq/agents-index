@@ -27,7 +27,7 @@ test('a bad stance is an error', () => {
   s.markets = ['XX'];
   s.date = '2099-01-01';
   const errors = checkAgentRules(meta, bad).join('\n');
-  for (const want of [/goes with "blocks", not "allows"/, /"how" must list/, /https url/, /tracked country codes/, /after asOf/]) assert.match(errors, want);
+  for (const want of [/goes with "blocks", not "allows"/, /"how" must list/, /https url/, /tracked country codes/, /after checkedAt 2026-12-10/]) assert.match(errors, want);
 });
 
 test('the cards: one per channel list or timeline, then the ladder; every source listed once', () => {

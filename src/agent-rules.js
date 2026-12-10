@@ -28,10 +28,12 @@ export function checkAgentRules(meta, rules) {
   if (!rules) return [`${where}: missing`];
   const errors = [];
   const codes = new Set(meta.countries.map((c) => c.code));
-  const late = (d) => d > meta.asOf;
+  // The file has its own checkedAt (the day its sources were opened); asOf in meta.json dates the cells and only
+  // moves with a recheck of them. So a source may not be newer than the file's own check.
+  const checked = DATE.test(rules.checkedAt ?? '') ? rules.checkedAt : null;
+  const late = (d) => checked && d > checked;
   if (!rules.about) errors.push(`${where}: needs "about"`);
-  if (!DATE.test(rules.checkedAt ?? '')) errors.push(`${where}: "checkedAt" must be a YYYY-MM-DD date`);
-  else if (late(rules.checkedAt)) errors.push(`${where}: "checkedAt" ${rules.checkedAt} is after asOf ${meta.asOf}`);
+  if (!checked) errors.push(`${where}: "checkedAt" must be a YYYY-MM-DD date`);
   const names = new Set();
   for (const c of rules.companies ?? []) {
     const at = `${where}/${c.company ?? '?'}`;
@@ -49,7 +51,7 @@ export function checkAgentRules(meta, rules) {
       if (!s.quote || s.quote.length > 400) errors.push(`${sat}: needs a quote of 400 characters or fewer, copied from the source`);
       if (!/^https:\/\//.test(s.url ?? '') || !s.title) errors.push(`${sat}: needs an https url and the page title`);
       if (!DATE.test(s.date ?? '')) errors.push(`${sat}: "date" must be a YYYY-MM-DD date`);
-      else if (late(s.date)) errors.push(`${sat}: date ${s.date} is after asOf ${meta.asOf}`);
+      else if (late(s.date)) errors.push(`${sat}: date ${s.date} is after checkedAt ${checked}`);
       if (!s.markets?.length || s.markets.some((m) => !codes.has(m))) errors.push(`${sat}: "markets" must list tracked country codes the source covers`);
       for (const e of s.events ?? []) if (!DATE.test(e.date ?? '') || !e.what || !HOW.includes(e.how)) errors.push(`${sat}: each event needs a date, what and how`);
     }
