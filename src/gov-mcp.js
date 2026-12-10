@@ -4,6 +4,7 @@
 // scripts/gov-mcp.mjs writes them. Shared by the countries page and Node (validate, tests).
 import { esc, flag } from '../ui.js';
 import { join } from './observatory.js';
+import { card, box, agentBox, MUTED, GREY, AMBER } from './cards.js';
 
 export const LABELS = ['own-account-act', 'own-account-read', 'public-data'];
 // How a server that acts for you logs in. "agency-api" is a credential the agency itself issues for agents; no
@@ -70,15 +71,9 @@ const DOOR = {
   provider: { c: '#5ec8ff', label: 'Private provider', note: "the provider's own link" },
   'agency-api': { c: '#7cf29a', label: 'Official agent access', note: 'issued by the state' },
 };
-const GREY = '#3a3b47', MUTED = '#7e8192', AMBER = '#ffb672';
-
 // Card number (001, 002 …) in the order govCards draws them.
 let cardNo = 0;
-const card = ({ title, sub, viz, src }) => {
-  cardNo += 1;
-  return `<article class="gm-card"><div class="gm-head"><h3>${title}</h3><span class="gm-i" aria-hidden="true">${String(cardNo).padStart(3, '0')}</span></div>${sub ? `<p class="gm-sub">${sub}</p>` : ''}<div class="gm-viz">${viz}</div><p class="gm-foot"><span>Agent Index</span><span>${src}</span></p></article>`;
-};
-const box = (x, y, w, h, inner, { stroke = '#2a2b38', dash = false } = {}) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="9" fill="#0b0c13" stroke="${stroke}"${dash ? ' stroke-dasharray="3 3"' : ''}/>${inner}`;
+const next = (parts) => card(++cardNo, parts);
 
 // An agent on the left, the four doors in the middle (line width by count), the agency on the right.
 function flow(name, agency, login) {
@@ -90,11 +85,11 @@ function flow(name, agency, login) {
     s += `<path d="${curve('M')}" fill="none" stroke="${col}" stroke-opacity="${v ? 0.55 : 1}" stroke-width="${w}"${v ? '' : ' stroke-dasharray="3 4"'}/>`;
     if (v) {
       // Up to six dots run along the line, through the door (L) instead of jumping over it (M).
-      for (let k = 0; k < Math.min(v, 6); k++) s += `<circle class="gm-move" r="2.4" fill="${d.c}"><animateMotion dur="${3.2 + i * 0.3}s" begin="${(-k * 3.2) / Math.min(v, 6)}s" repeatCount="indefinite" path="${curve('L')}"/></circle>`;
+      for (let k = 0; k < Math.min(v, 6); k++) s += `<circle class="dc-move" r="2.4" fill="${d.c}"><animateMotion dur="${3.2 + i * 0.3}s" begin="${(-k * 3.2) / Math.min(v, 6)}s" repeatCount="indefinite" path="${curve('L')}"/></circle>`;
     }
     s += box(dx, y0, dw, 38, `<text x="${dx + 10}" y="${y0 + 16}" font-size="11" fill="${v ? '#ddd' : MUTED}">${d.label}</text><text x="${dx + 10}" y="${y0 + 30}" font-size="9.5" fill="${MUTED}">${d.note}</text><text x="${dx + dw - 10}" y="${y0 + 26}" text-anchor="end" font-size="18" fill="${v ? d.c : MUTED}">${v}</text>`, { stroke: v ? `${d.c}66` : '#2a2b38', dash: !v });
   });
-  s += box(0, cy - 20, aw, 40, `<text x="${aw / 2}" y="${cy - 3}" text-anchor="middle" font-size="11" fill="#eee">AI</text><text x="${aw / 2}" y="${cy + 11}" text-anchor="middle" font-size="11" fill="#eee">agent</text>`);
+  s += agentBox(0, cy, aw);
   s += box(gx, cy - 20, gw, 40, `<text x="${gx + gw / 2}" y="${cy + 4}" text-anchor="middle" font-size="11" fill="#eee">${esc(agency)}</text>`, { stroke: '#444' });
   return `${s}</svg>`;
 }
@@ -167,14 +162,14 @@ export function govCards(gov, names) {
   const out = [];
   for (const r of rows.filter((x) => x.act >= 5).sort((a, b) => a.act - b.act)) {
     const top = topDoor(r.actLogin);
-    out.push(card({
+    out.push(next({
       title: esc(flowTitle(r.name, r.actLogin)),
       sub: `${r.act} builders whose agent files or issues at ${esc(gov.agency[r.code].long)} for you. ${r.actLogin[top]} log in ${doorWords[top]}.${r.actLogin['agency-api'] ? '' : ' None uses a door the state built for agents.'}`,
       viz: flow(r.name, gov.agency[r.code].short, r.actLogin),
       src: `${flag(r.code)}${src} · by builder`,
     }));
   }
-  out.push(card({
+  out.push(next({
     title: 'Most builders stop at public data',
     sub: rows.map((r) => `${esc(r.name)} ${r.act} of ${r.act + r.read + r.publicData}`).join(' · ') + ' act for you.',
     viz: rings(rows),
@@ -183,13 +178,13 @@ export function govCards(gov, names) {
   const published = rows.reduce((a, r) => a + r.statePublished.length, 0);
   const none = rows.filter((r) => !r.statePublished.length).map((r) => esc(r.name));
   const month = new Date(`${gov.collectedAt}T12:00:00`).toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
-  out.push(card({
+  out.push(next({
     title: 'The state barely shows up',
     sub: `Servers published by a government agency that we found (web search, ${month}): ${published}. None in ${join(none, 'or')}. Not a full count.`,
     viz: stateRows(rows),
     src: `${src} · web search`,
   }));
-  if (gov.example) out.push(card({ title: 'What “acts for you” looks like', sub: esc(gov.example.caption), viz: chat(gov.example), src: `<a href="${esc(gov.example.url)}" rel="noopener">${esc(gov.example.name)}</a> · README read ${gov.collectedAt}` }));
-  out.push(card({ title: 'Different countries, different doors', sub: 'One dot per builder that acts for you, coloured by how it logs in. The doors differ, so the counts are not comparable as a score.', viz: mix(rows), src: `${src} · login field` }));
+  if (gov.example) out.push(next({ title: 'What “acts for you” looks like', sub: esc(gov.example.caption), viz: chat(gov.example), src: `<a href="${esc(gov.example.url)}" rel="noopener">${esc(gov.example.name)}</a> · README read ${gov.collectedAt}` }));
+  out.push(next({ title: 'Different countries, different doors', sub: 'One dot per builder that acts for you, coloured by how it logs in. The doors differ, so the counts are not comparable as a score.', viz: mix(rows), src: `${src} · login field` }));
   return out.join('');
 }

@@ -44,7 +44,7 @@ test('the card titles follow the data', () => {
   assert.equal(flowTitle('Chile', gov.countries.CL.actLogin), 'In Chile, half get in with your own password');
   assert.equal(flowTitle('Brazil', gov.countries.BR.actLogin), "In Brazil, most get in with the company's certificate");
   const html = govCards(gov, { CL: 'Chile', BR: 'Brazil', MX: 'Mexico', IN: 'India' });
-  assert.equal((html.match(/class="gm-card/g) ?? []).length, 6);
+  assert.equal((html.match(/class="dc-card/g) ?? []).length, 6);
   assert.match(html, /Folio 18342/);
   assert.match(html, /None in Chile, Brazil or Mexico. Not a full count/);
 });

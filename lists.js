@@ -1,7 +1,8 @@
 // The companies page: the companies table and the open-source table, each with filters and Show all.
 // The home page links here; #market=CL opens the companies already filtered to one country.
 import { REPO_USE, scoreCountries, mergeCompanies, rankRepos, shortName, useCategoryWords, writeHash } from './src/observatory.js';
-import { data } from './data.js';
+import { data, getJson } from './data.js';
+import { rulesCards, sources } from './src/agent-rules.js';
 import { $, esc, flag, logo, wireLogos, wireNav, wireCsv, fmtDate, scrollBehavior } from './ui.js';
 
 const fmtMonth = (d) => new Date(`${d}T12:00:00`).toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
@@ -101,6 +102,16 @@ function wire() {
   });
 }
 
+// Rules on agents (data/agent-rules.json): shown only when the file loads. The section is drawn after the page
+// loads, so a link to #rules-on-agents scrolls there once it is in place.
+function renderRules(rules) {
+  if (!rules) return;
+  $('[data-rules]').innerHTML = rulesCards(rules);
+  $('[data-rules-sources]').innerHTML = `Sources (${rules.companies.length} companies, checked ${rules.checkedAt}): ${sources(rules).map((s) => `<a href="${esc(s.url)}" rel="noopener">${esc(s.company)}, ${esc(s.title)}</a> (${s.date})`).join('; ')}.`;
+  $('#rules-on-agents').hidden = false;
+  if (location.hash === '#rules-on-agents') $('#rules-on-agents').scrollIntoView();
+}
+
 wireNav();
 wireCsv(data);
 wireLogos();
@@ -118,6 +129,7 @@ try {
   renderCompanies();
   renderRepoFilters();
   renderRepos();
+  renderRules(await getJson('agent-rules').catch(() => null));
   wire();
 } catch (err) {
   $('main').insertAdjacentHTML('afterbegin', `<p class="wrap error">Could not load the data (${esc(err.message)}). Serve the folder over HTTP, for example with <code>npm start</code>.</p>`);

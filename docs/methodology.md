@@ -118,6 +118,11 @@ We dropped two features: ChatGPT agent (OpenAI retired it for ChatGPT Work and i
 
 `data/gov-mcp.json` counts the open-source MCP servers that let an agent use a government service, in the pilot countries (Chile, Brazil, Mexico and India). It counts builders (unique publishers), not servers, and splits them three ways: the server acts for you (files or issues something), reads your account, or reads public data only. For the servers that act, it also records how they log in: your own password, the company's digital certificate, a private provider, or access the agency issues for agents. The method, the search terms and every label are in `docs/research/2026-12-09-gov-mcp-pilot.md`; `scripts/gov-mcp.mjs` writes the counts from `docs/research/gov-mcp/labeled.json`. The countries page shows them as cards under "Agents and the state". They never change a score.
 
+
+## Rules on agents
+
+`data/agent-rules.json` records what a company says about third-party AI agents acting on its service: whether it blocks them or lets them in, and on what conditions. Each stance quotes the company's own text (its terms, a statement or help page) or a court filing, word for word, with the date and the markets the source covers. News is never the source. Two fields keep unlike rules apart: `scope` (how far the rule reaches: no agent at all, only agents the company approves, checkout only through the company's own channel, any agent that identifies itself, plus extra rules such as "don't give agents your login") and `how` (`terms`, `technical`, `lawsuit` or `statement`), because a contract clause and a press release are not the same strength. The ladder on the companies page places a company only by its terms. A company can block and allow at once. Companies we checked and found no stance for are not listed. The companies page shows it under "Rules on agents". It never changes a score.
+
 ## Known limits
 
 - Availability changes every week. Each dataset carries an `asOf` date.

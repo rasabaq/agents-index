@@ -1,0 +1,131 @@
+{
+  "about": "Company rules on third-party AI agents, from each company's own terms or a court filing. A list beside the index: it never changes a score. Each stance records how far the rule reaches (scope) and what kind of text it is (how).",
+  "checkedAt": "2026-12-10",
+  "companies": [
+    {
+      "company": "United Airlines",
+      "hq": "US",
+      "stances": [
+        {
+          "stance": "blocks",
+          "scope": "unauthorized-only",
+          "how": ["terms"],
+          "quote": "User may not use an Automated Agent, and no Automated Agent may access or use this website or United's mobile app, without United's prior written permission.",
+          "url": "https://www.united.com/en/us/fly/legal.html",
+          "title": "Terms, Conditions and Legal Notices for united.com",
+          "date": "2026-11-11",
+          "markets": ["US"]
+        },
+        {
+          "stance": "blocks",
+          "scope": "unauthorized-only",
+          "how": ["statement"],
+          "quote": "United is taking steps to restrict access - directly within our digital platforms and indirectly via travel agencies and aggregators - to prohibit use by unauthorized, third-party personal AI agents or assistants.",
+          "url": "https://united.mediaroom.com/news-releases?item=125496",
+          "title": "United Restricts Access for Third-Party AI Agents",
+          "date": "2026-11-11",
+          "markets": ["US"],
+          "channels": ["united.com and app", "Travel agencies", "Aggregators"]
+        },
+        {
+          "stance": "blocks",
+          "scope": "login-only",
+          "how": ["statement"],
+          "quote": "Providing your MileagePlus account numbers, passwords or any sign in information to a third party",
+          "url": "https://www.united.com/en/us/fly/help-center/digital-trust-center/artificial-intelligence/third-party-ai-agents.html",
+          "title": "Unauthorized third-party AI agents or assistants",
+          "date": "2026-11-11",
+          "markets": ["US"],
+          "note": "Listed under \"Try to avoid\" in United's advice on AI agents."
+        }
+      ]
+    },
+    {
+      "company": "eBay",
+      "hq": "US",
+      "stances": [
+        {
+          "stance": "blocks",
+          "scope": "unauthorized-only",
+          "how": ["terms"],
+          "quote": "use any robot, spider, scraper, data mining tools, data gathering and extraction tools, or other automated means (including, without limitation buy-for-me agents, LLM-driven bots, or any end-to-end flow that attempts to place orders without human review) to access our Services for any purpose, except with the prior express permission of eBay",
+          "url": "https://www.ebay.com/help/policies/member-behaviour-policies/user-agreement?id=4259",
+          "title": "User Agreement (section 3, Using eBay)",
+          "date": "2026-06-28",
+          "markets": ["US"],
+          "note": "The version in force for existing users since 2026-06-28. The clause may be older; that version is the one we read."
+        }
+      ]
+    },
+    {
+      "company": "Amazon",
+      "hq": "US",
+      "stances": [
+        {
+          "stance": "allows",
+          "scope": "identified",
+          "how": ["terms"],
+          "quote": "No Agent may access, use, or interact with Amazon Services unless, at all times, it identifies itself and operates in strict accordance with the requirements in section 3 of these Agent Terms.",
+          "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GLSBYFE9MGKKQXXM",
+          "title": "Conditions of Use, Agents",
+          "date": "2026-08-14",
+          "markets": ["US"]
+        },
+        {
+          "stance": "blocks",
+          "scope": "on-request",
+          "how": ["terms"],
+          "quote": "no Agent may access, use, or interact with Amazon Services if we have requested that the Agent refrain from accessing, using, or interacting with any Amazon Service.",
+          "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GLSBYFE9MGKKQXXM",
+          "title": "Conditions of Use, Agents",
+          "date": "2026-08-14",
+          "markets": ["US"]
+        },
+        {
+          "stance": "blocks",
+          "scope": "undisclosed-only",
+          "how": ["lawsuit"],
+          "quote": "Amazon reasonably requires automated AI agents—that is, AI tools (like Comet) that access Amazon’s Store and private account information on behalf of registered Amazon customers—to transparently identify themselves.",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.459191/gov.uscourts.cand.459191.1.0.pdf",
+          "title": "Amazon.com Services LLC v. Perplexity AI, Inc., 3:25-cv-09514 (N.D. Cal.), complaint",
+          "date": "2025-11-04",
+          "markets": ["US"],
+          "pending": true,
+          "note": "Pending. The complaint says Perplexity's Comet agent used Amazon customer accounts without identifying itself as an agent.",
+          "events": [
+            { "date": "2024-11-19", "what": "First of at least five warnings", "how": "statement" },
+            { "date": "2025-08-19", "what": "Blocks Comet; evaded within 24 hours", "how": "technical" },
+            { "date": "2025-10-31", "what": "Cease-and-desist letter", "how": "statement" },
+            { "date": "2025-11-04", "what": "Sues Perplexity", "how": "lawsuit" }
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Walmart",
+      "hq": "US",
+      "stances": [
+        {
+          "stance": "allows",
+          "scope": "identified",
+          "how": ["terms"],
+          "quote": "Upon request by the Walmart Sites, an Agent must identify itself as an Agent",
+          "url": "https://www.walmart.com/help/article/walmart-agentic-access-terms/d048fc229d7549738d7c05a4317e24d7",
+          "title": "Walmart Agentic Access Terms",
+          "date": "2026-10-21",
+          "markets": ["US"]
+        },
+        {
+          "stance": "allows",
+          "scope": "own-channel",
+          "how": ["terms"],
+          "quote": "Agents may not check out autonomously unless they comply with the requirements for the Walmart Agent Gateway set forth in Addendum 1.",
+          "url": "https://www.walmart.com/help/article/walmart-agentic-access-terms/d048fc229d7549738d7c05a4317e24d7",
+          "title": "Walmart Agentic Access Terms",
+          "date": "2026-10-21",
+          "markets": ["US"]
+        }
+      ]
+    }
+  ]
+}
