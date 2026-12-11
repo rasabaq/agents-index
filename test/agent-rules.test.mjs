@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { checkAgentRules, ladder, tags, rulesCards, sources } from '../src/agent-rules.js';
+import { checkAgentRules, ladder, tags, rulesCards, sources, chipRows } from '../src/agent-rules.js';
 
 const read = (path) => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.url), 'utf8'));
 const rules = read('data/agent-rules.json');
@@ -13,9 +13,15 @@ test('agent-rules.json passes its checks', () => {
 
 test('the ladder places companies by their terms only', () => {
   const by = Object.fromEntries(ladder(rules).map((r) => [r.scope, r.who.map((w) => w.company)]));
-  assert.deepEqual(by, { 'all-agents': [], 'unauthorized-only': ['United Airlines', 'eBay'], 'own-channel': ['Walmart'], identified: ['Amazon', 'Walmart'] });
+  // Zocdoc, Swiggy and Lemonade allow agents only in a statement, so they sit on no rung.
+  assert.deepEqual(by, { 'all-agents': [], 'unauthorized-only': ['United Airlines', 'eBay', 'Instacart'], 'own-channel': ['Walmart', 'Magalu'], identified: ['Amazon', 'Walmart'] });
   // Amazon's lawsuit stance (undisclosed-only) is not a rung; its veto is a tag.
-  assert.deepEqual(tags(rules).map((t) => `${t.company}: ${t.tag}`), ["United Airlines: don't give agents your login", 'Amazon: can bar any single agent on request']);
+  assert.deepEqual(tags(rules).map((t) => `${t.company}: ${t.tag}`), [
+    "United Airlines: don't give agents your login",
+    'Amazon: can bar any single agent on request',
+    'Delta Air Lines: can bar any single agent on request',
+    'Etsy: can bar any single agent on request',
+  ]);
 });
 
 test('a bad stance is an error', () => {
@@ -27,7 +33,7 @@ test('a bad stance is an error', () => {
   s.markets = ['XX'];
   s.date = '2099-01-01';
   const errors = checkAgentRules(meta, bad).join('\n');
-  for (const want of [/goes with "blocks", not "allows"/, /"how" must list/, /https url/, /tracked country codes/, /after checkedAt 2026-12-10/]) assert.match(errors, want);
+  for (const want of [/goes with "blocks", not "allows"/, /"how" must list/, /https url/, /tracked country codes/, new RegExp(`after checkedAt ${rules.checkedAt}`)]) assert.match(errors, want);
 });
 
 test('the cards: one per channel list or timeline, then the ladder; every source listed once', () => {
@@ -38,4 +44,10 @@ test('the cards: one per channel list or timeline, then the ladder; every source
   assert.match(html, /Case pending/);
   assert.match(html, /Walmart sits on two rungs/);
   assert.equal(sources(rules).length, new Set(rules.companies.flatMap((c) => c.stances.map((s) => s.url))).size);
+});
+
+test('ladder chips wrap to a new row instead of running off the rung', () => {
+  const rows = chipRows(['United Airlines', 'eBay', 'Delta Air Lines', 'Instacart'].map((company) => ({ company, stance: 'blocks' })));
+  assert.deepEqual(rows.map((r) => r.map((w) => w.company)), [['United Airlines', 'eBay', 'Delta Air Lines'], ['Instacart']]);
+  for (const w of rows.flat()) assert.ok(w.x + w.wd <= 306);
 });
