@@ -433,7 +433,7 @@
 .dc-viz svg { width: 100%; height: auto; overflow: visible; }
 .dc-viz svg text { font-family: var(--font); }
 .dc-foot { position: relative; display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; margin: 0; padding: 0 22px 18px; font: 400 10.5px/1.4 var(--mono); color: var(--muted); }
-.dc-foot span:first-child { white-space: nowrap; }
+.dc-foot span:first-child, .dc-foot .nw { white-space: nowrap; }
 .dc-foot span:last-child { text-align: right; }
 .dc-foot a { color: var(--ink-2); }
 @media (prefers-reduced-motion: reduce) { .dc-move { display: none; } }

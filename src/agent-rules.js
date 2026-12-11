@@ -109,29 +109,54 @@ function timeline(s) {
   return `${out}</svg>`;
 }
 
+// Lays a rung's company chips out in rows that fit the rung's width: [[{ company, stance, x, wd }], ...].
+export function chipRows(who, left = 38, right = 306) {
+  const rows = [[]];
+  let x = left;
+  for (const w of who) {
+    const wd = w.company.length * 5.4 + 24;
+    if (x + wd > right && rows.at(-1).length) { rows.push([]); x = left; }
+    rows.at(-1).push({ ...w, x, wd });
+    x += wd + 6;
+  }
+  return rows;
+}
+
+// One company chip: a pill with the stance's colour dot and the name, its top edge at y.
+const chip = (w, y) => `<rect x="${w.x}" y="${y}" width="${w.wd}" height="14" rx="7" fill="none" stroke="#444"/><circle cx="${w.x + 8}" cy="${y + 7}" r="3" fill="${dot(w.stance)}"/><text x="${w.x + 15}" y="${y + 10.5}" font-size="9.5" fill="#ccc">${esc(w.company)}</text>`;
+
 function ladderSvg(rules) {
-  const rungs = ladder(rules), extra = tags(rules), top = 22, step = 53, foot = top + rungs.length * step + 14;
-  let s = `<svg viewBox="0 0 320 ${foot + 26 + extra.length * 22}" role="img" aria-label="${esc(rungs.map((r) => `${r.label}: ${r.who.map((w) => w.company).join(', ') || 'no case yet'}`).join('; '))}">`;
+  const rungs = ladder(rules).map((r) => ({ ...r, rows: chipRows(r.who) })), extra = tags(rules), top = 22, gap = 9, line = 19;
+  // Each extra row of chips makes its rung taller.
+  const height = (r) => 44 + (r.rows.length - 1) * line;
+  const tops = rungs.reduce((acc, r, i) => [...acc, i ? acc[i - 1] + height(rungs[i - 1]) + gap : top], []);
+  const bottom = tops.at(-1) + height(rungs.at(-1)), foot = bottom + 23;
+  let s = `<svg viewBox="0 0 320 __H__" role="img" aria-label="${esc(rungs.map((r) => `${r.label}: ${r.who.map((w) => w.company).join(', ') || 'no case yet'}`).join('; '))}">`;
   s += `<defs><linearGradient id="dc-ladder" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${PINK}"/><stop offset="1" stop-color="${GREEN}"/></linearGradient></defs>`;
-  s += `<rect x="10" y="${top - 6}" width="5" height="${rungs.length * step}" rx="2.5" fill="url(#dc-ladder)" opacity=".8"/>`;
+  s += `<rect x="10" y="${top - 6}" width="5" height="${bottom - top + gap}" rx="2.5" fill="url(#dc-ladder)" opacity=".8"/>`;
   s += `<text x="24" y="12" font-size="9.5" fill="${PINK}">more closed</text><text x="24" y="${foot}" font-size="9.5" fill="${GREEN}">more open</text>`;
   rungs.forEach((r, i) => {
-    const y = top + i * step;
-    s += `<rect x="26" y="${y}" width="290" height="44" rx="10" fill="#0b0c13" stroke="#1f202b"/><text x="38" y="${y + 18}" font-size="12" fill="#ddd">${esc(r.label)}</text>`;
+    const y = tops[i];
+    s += `<rect x="26" y="${y}" width="290" height="${height(r)}" rx="10" fill="#0b0c13" stroke="#1f202b"/><text x="38" y="${y + 18}" font-size="12" fill="#ddd">${esc(r.label)}</text>`;
     if (!r.who.length) s += `<text x="38" y="${y + 35}" font-size="10" fill="${MUTED}">no case yet</text>`;
-    let x = 38;
-    for (const w of r.who) {
-      const wd = w.company.length * 5.4 + 24;
-      s += `<rect x="${x}" y="${y + 25}" width="${wd}" height="14" rx="7" fill="none" stroke="#444"/><circle cx="${x + 8}" cy="${y + 32}" r="3" fill="${dot(w.stance)}"/><text x="${x + 15}" y="${y + 35.5}" font-size="9.5" fill="#ccc">${esc(w.company)}</text>`;
-      x += wd + 6;
-    }
+    r.rows.forEach((row, j) => {
+      const cy = y + 25 + j * line;
+      for (const w of row) s += chip(w, cy);
+    });
   });
   if (extra.length) s += `<path d="M26 ${foot + 8} H316" stroke="#1f202b"/><text x="26" y="${foot + 22}" font-size="10" fill="${MUTED}">Extra rules, not on the ladder:</text>`;
-  extra.forEach((t, i) => {
-    const y = foot + 30 + i * 22, label = `${t.company} · ${t.tag}`;
-    s += `<rect x="26" y="${y}" width="${label.length * 5.4 + 22}" height="16" rx="8" fill="none" stroke="#444"/><circle cx="35" cy="${y + 8}" r="3" fill="${dot(t.stance)}"/><text x="43" y="${y + 11.5}" font-size="9.5" fill="#ccc">${esc(label)}</text>`;
-  });
-  return `${s}</svg>`;
+  // Extra rules, grouped by rule so a long company name never runs off the card: the rule, then its companies.
+  const groups = [...new Set(extra.map((t) => t.tag))].map((tag) => ({ tag, rows: chipRows(extra.filter((t) => t.tag === tag), 26, 316) }));
+  let y = foot + 34;
+  for (const g of groups) {
+    s += `<text x="26" y="${y + 9}" font-size="9.5" fill="#bbb">${esc(g.tag[0].toUpperCase() + g.tag.slice(1))}</text>`;
+    g.rows.forEach((row, j) => {
+      const cy = y + 16 + j * line;
+      for (const w of row) s += chip(w, cy);
+    });
+    y += 16 + g.rows.length * line + 8;
+  }
+  return `${s.replace('__H__', extra.length ? y : foot + 26)}</svg>`;
 }
 
 const titles = {
@@ -149,14 +174,15 @@ export function rulesCards(rules) {
       if (s.events) out.push(card(++no, { title: esc((titles[s.scope] ?? ((x) => x))(c.company)), sub: `“${esc(short(s.quote))}”`, viz: timeline(s), src: cite(s) }));
     }
   }
-  const markets = [...new Set(rules.companies.flatMap((c) => c.stances.flatMap((s) => s.markets)))];
+  // The ladder places companies by their terms only, so its footer lists the markets of those terms.
+  const markets = [...new Set(rules.companies.flatMap((c) => c.stances.filter((s) => s.how.includes('terms')).flatMap((s) => s.markets)))];
   const rungs = ladder(rules);
   const twice = rules.companies.filter((c) => rungs.filter((r) => r.who.some((w) => w.company === c.company)).length > 1).map((c) => esc(c.company));
   out.push(card(++no, {
     title: 'Not every “block” blocks the same thing',
     sub: `Each company placed by its own terms. Pink blocks, green allows with conditions.${twice.length ? ` ${join(twice, 'and')} ${twice.length > 1 ? 'sit' : 'sits'} on two rungs.` : ''}`,
     viz: ladderSvg(rules),
-    src: `Own terms · ${markets.join(', ')} · checked ${rules.checkedAt}`,
+    src: `Own terms · ${markets.join(', ')} · <span class="nw">checked ${rules.checkedAt}</span>`,
   }));
   return out.join('');
 }
