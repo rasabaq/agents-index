@@ -182,7 +182,7 @@ export function rulesCards(rules) {
     title: 'Not every “block” blocks the same thing',
     sub: `Each company placed by its own terms. Pink blocks, green allows with conditions.${twice.length ? ` ${join(twice, 'and')} ${twice.length > 1 ? 'sit' : 'sits'} on two rungs.` : ''}`,
     viz: ladderSvg(rules),
-    src: `Own terms · ${markets.join(', ')} · <span class="nw">checked ${rules.checkedAt}</span>`,
+    src: `Own terms · ${esc(markets.join(', '))} · <span class="nw">checked ${esc(rules.checkedAt)}</span>`,
   }));
   return out.join('');
 }

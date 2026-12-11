@@ -133,17 +133,6 @@
       "stances": [
         {
           "stance": "blocks",
-          "scope": "unauthorized-only",
-          "how": ["terms"],
-          "quote": "use any deep-link, crawler, indexer, robot, spider, scraper, or other automated device, software, algorithm, or means to access, monitor, collect information from, or otherwise use the site without the express written permission of Delta",
-          "url": "https://www.delta.com/us/en/legal/terms-of-use",
-          "title": "Terms of Use",
-          "date": "2026-12-11",
-          "markets": ["US"],
-          "note": "One of the things a user shall not do on delta.com. It names automated means in general, not AI agents; the same terms define AI assistants as a Third-Party Agent. The page carries no date; the date is the day we read it."
-        },
-        {
-          "stance": "blocks",
           "scope": "on-request",
           "how": ["terms"],
           "quote": "Delta reserves the right to refuse to recognize, interact with, or service any Third-Party Agent or any request or transaction initiated through one.",
@@ -190,33 +179,6 @@
       ]
     },
     {
-      "company": "Gusto",
-      "hq": "US",
-      "stances": [
-        {
-          "stance": "allows",
-          "scope": "own-channel",
-          "how": ["terms"],
-          "quote": "Access the Gusto Platform or Services by automated means, or harvest or scrape them, other than through the Gusto MCP or other means Gusto makes available for that purpose",
-          "url": "https://gusto.com/legal/terms/gusto-mcp",
-          "title": "Gusto MCP Terms of Service",
-          "date": "2026-12-10",
-          "markets": ["US"],
-          "note": "Listed among the things you may not do: agents reach Gusto through its own MCP server. The employer must have a person review and approve every agent action that changes data, such as running or cancelling a payroll."
-        },
-        {
-          "stance": "blocks",
-          "scope": "on-request",
-          "how": ["terms"],
-          "quote": "at any time block or limit access to the Gusto MCP Tools from any User AI Tool, limit the categories of Employer Data available through the Gusto MCP, or limit, change or decline to support any Agentic Action",
-          "url": "https://gusto.com/legal/terms/gusto-mcp",
-          "title": "Gusto MCP Terms of Service",
-          "date": "2026-12-10",
-          "markets": ["US"]
-        }
-      ]
-    },
-    {
       "company": "Magalu",
       "hq": "BR",
       "stances": [
@@ -246,7 +208,7 @@
           "title": "Welcome, Agents: Book Trusted Appointments with Zocdoc",
           "date": "2026-10-28",
           "markets": ["US"],
-          "note": "A letter from Zocdoc's CEO to AI agents, published with Zocdoc's release of 2026-10-28. Agents register and get credentials to Zocdoc's MCP server; agents that misuse it may lose access."
+          "note": "A letter to AI agents signed by Zocdoc's founder and CEO. The page carries no date; the date is that of Zocdoc's release announcing it. Agents register and get credentials to Zocdoc's MCP server; agents that misuse it may lose access."
         }
       ]
     },

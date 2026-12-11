@@ -14,14 +14,13 @@ test('agent-rules.json passes its checks', () => {
 test('the ladder places companies by their terms only', () => {
   const by = Object.fromEntries(ladder(rules).map((r) => [r.scope, r.who.map((w) => w.company)]));
   // Zocdoc, Swiggy and Lemonade allow agents only in a statement, so they sit on no rung.
-  assert.deepEqual(by, { 'all-agents': [], 'unauthorized-only': ['United Airlines', 'eBay', 'Delta Air Lines', 'Instacart'], 'own-channel': ['Walmart', 'Gusto', 'Magalu'], identified: ['Amazon', 'Walmart'] });
+  assert.deepEqual(by, { 'all-agents': [], 'unauthorized-only': ['United Airlines', 'eBay', 'Instacart'], 'own-channel': ['Walmart', 'Magalu'], identified: ['Amazon', 'Walmart'] });
   // Amazon's lawsuit stance (undisclosed-only) is not a rung; its veto is a tag.
   assert.deepEqual(tags(rules).map((t) => `${t.company}: ${t.tag}`), [
     "United Airlines: don't give agents your login",
     'Amazon: can bar any single agent on request',
     'Delta Air Lines: can bar any single agent on request',
     'Etsy: can bar any single agent on request',
-    'Gusto: can bar any single agent on request',
   ]);
 });
 
